@@ -1,0 +1,10 @@
+{
+  "total_input_records": 25,
+  "verified_records": 25,
+  "rejected_records": 0,
+  "ungrounded_field_counts": {
+    "record_id": 25,
+    "notes": 25
+  },
+  "failures": []
+}

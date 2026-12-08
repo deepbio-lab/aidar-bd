@@ -1,0 +1,50 @@
+{
+  "merged_output": "/Users/jubayer/BioFM/aidar-bd/curation_outputs/aidar_bd_pilot1_biomedical.json",
+  "source_files": [
+    "PMC11813092.json",
+    "PMC9477272.json",
+    "PMC9678309.json"
+  ],
+  "total_records": 60,
+  "per_paper_record_counts": {
+    "PMC11813092": 5,
+    "PMC9477272": 25,
+    "PMC9678309": 30
+  },
+  "verification_reports_found": 3,
+  "total_verified_records": 60,
+  "total_rejected_records": 0,
+  "ungrounded_field_counts": {
+    "record_id": 60,
+    "notes": 60
+  },
+  "per_paper_verification": {
+    "PMC11813092": {
+      "verified_records": 5,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 5,
+        "notes": 5
+      },
+      "failure_count": 0
+    },
+    "PMC9477272": {
+      "verified_records": 25,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 25,
+        "notes": 25
+      },
+      "failure_count": 0
+    },
+    "PMC9678309": {
+      "verified_records": 30,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 30,
+        "notes": 30
+      },
+      "failure_count": 0
+    }
+  }
+}

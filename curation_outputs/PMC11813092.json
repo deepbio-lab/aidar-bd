@@ -1,0 +1,637 @@
+[
+  {
+    "record_id": "PMC11813092-001",
+    "paper_id": "PMC11813092",
+    "doi": "10.1371/journal.pntd.0012866",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Zika virus",
+    "target_feature": "ZIKV RNA positivity (all RT-PCR tested febrile cases)",
+    "metric_type": "prevalence",
+    "metric_value": 3.3,
+    "metric_unit": "%",
+    "n_positive": 5,
+    "sample_size": 152,
+    "specimen_or_source": "Serum",
+    "population_group": "Febrile patients aged 5-65 years presenting for dengue testing",
+    "assay_or_method": "Multiplex real-time RT-PCR (VIASURE Zika/Dengue/Chikungunya)",
+    "location_site": "icddr,b diagnostic facility, Mohakhali, Dhaka",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2023,
+    "study_period_end_year": 2023,
+    "notes": "All 5 cases were male, median age 24 years, living within a 1-km radius in Dhaka with no recent international travel.",
+    "provenance": {
+      "id": "prov-PMC11813092-001",
+      "paper_id": "PMC11813092",
+      "pmcid": "PMC11813092",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC11813092/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-1-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pntd.0012866"
+        },
+        "specimen_or_source": {
+          "id": "prov-1-specimen_or_source",
+          "page_number": 1,
+          "target_text": "Serum samples",
+          "normalized": "Serum"
+        },
+        "population_group": {
+          "id": "prov-1-population_group",
+          "page_number": 1,
+          "target_text": "suspected individuals aged between 5 and 65 years",
+          "normalized": "Febrile patients aged 5-65 years presenting for dengue testing"
+        },
+        "assay_or_method": {
+          "id": "prov-1-assay_or_method",
+          "page_number": 1,
+          "target_text": "VIASURE Zika, Dengue & Chikungunya Real Time RT-PCR Detection Kit",
+          "normalized": "Multiplex real-time RT-PCR (VIASURE Zika/Dengue/Chikungunya)"
+        },
+        "location_site": {
+          "id": "prov-1-location_site",
+          "page_number": 1,
+          "target_text": "diagnostic facility of icddr,b at Mohakhali, Dhaka",
+          "normalized": "icddr,b diagnostic facility, Mohakhali, Dhaka"
+        },
+        "bangladesh_division": {
+          "id": "prov-1-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka, Bangladesh",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-1-study_period_start_year",
+          "page_number": 1,
+          "target_text": "between July and December in 2023",
+          "normalized": 2023
+        },
+        "study_period_end_year": {
+          "id": "prov-1-study_period_end_year",
+          "page_number": 1,
+          "target_text": "between July and December in 2023",
+          "normalized": 2023
+        },
+        "study_domain": {
+          "id": "prov-1-study_domain",
+          "page_number": 1,
+          "target_text": "Concurrent transmission of Zika virus during the 2023 dengue outbreak",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-1-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "five ZIKV-positive samples (3.3%)",
+          "normalized": "Zika virus"
+        },
+        "target_feature": {
+          "id": "prov-1-target_feature",
+          "page_number": 1,
+          "target_text": "five ZIKV-positive samples (3.3%) were identified out of the 152 PCR samples",
+          "normalized": "ZIKV RNA positivity (all RT-PCR tested febrile cases)"
+        },
+        "metric_type": {
+          "id": "prov-1-metric_type",
+          "page_number": 1,
+          "target_text": "five ZIKV-positive samples (3.3%) were identified out of the 152 PCR samples",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-1-metric_value",
+          "page_number": 1,
+          "target_text": "3.3%",
+          "normalized": 3.3
+        },
+        "metric_unit": {
+          "id": "prov-1-metric_unit",
+          "page_number": 1,
+          "target_text": "3.3%",
+          "normalized": "%"
+        },
+        "n_positive": {
+          "id": "prov-1-n_positive",
+          "page_number": 1,
+          "target_text": "five ZIKV-positive samples",
+          "normalized": 5
+        },
+        "sample_size": {
+          "id": "prov-1-sample_size",
+          "page_number": 1,
+          "target_text": "152 PCR samples",
+          "normalized": 152
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC11813092-002",
+    "paper_id": "PMC11813092",
+    "doi": "10.1371/journal.pntd.0012866",
+    "study_domain": "Dengue",
+    "pathogen_or_condition": "Dengue virus",
+    "target_feature": "DENV RNA positivity (RT-PCR tested febrile cases)",
+    "metric_type": "prevalence",
+    "metric_value": 50,
+    "metric_unit": "count",
+    "n_positive": 50,
+    "sample_size": 152,
+    "specimen_or_source": "Serum",
+    "population_group": "Febrile patients aged 5-65 years presenting for dengue testing",
+    "assay_or_method": "Multiplex real-time RT-PCR (VIASURE Zika/Dengue/Chikungunya)",
+    "location_site": "icddr,b diagnostic facility, Mohakhali, Dhaka",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2023,
+    "study_period_end_year": 2023,
+    "notes": "Exact count reported; 50 of 152 RT-PCR tested febrile patients were DENV-positive.",
+    "provenance": {
+      "id": "prov-PMC11813092-002",
+      "paper_id": "PMC11813092",
+      "pmcid": "PMC11813092",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC11813092/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-2-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pntd.0012866"
+        },
+        "specimen_or_source": {
+          "id": "prov-2-specimen_or_source",
+          "page_number": 1,
+          "target_text": "Serum samples",
+          "normalized": "Serum"
+        },
+        "population_group": {
+          "id": "prov-2-population_group",
+          "page_number": 1,
+          "target_text": "suspected individuals aged between 5 and 65 years",
+          "normalized": "Febrile patients aged 5-65 years presenting for dengue testing"
+        },
+        "assay_or_method": {
+          "id": "prov-2-assay_or_method",
+          "page_number": 1,
+          "target_text": "VIASURE Zika, Dengue & Chikungunya Real Time RT-PCR Detection Kit",
+          "normalized": "Multiplex real-time RT-PCR (VIASURE Zika/Dengue/Chikungunya)"
+        },
+        "location_site": {
+          "id": "prov-2-location_site",
+          "page_number": 1,
+          "target_text": "diagnostic facility of icddr,b at Mohakhali, Dhaka",
+          "normalized": "icddr,b diagnostic facility, Mohakhali, Dhaka"
+        },
+        "bangladesh_division": {
+          "id": "prov-2-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka, Bangladesh",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-2-study_period_start_year",
+          "page_number": 1,
+          "target_text": "between July and December in 2023",
+          "normalized": 2023
+        },
+        "study_period_end_year": {
+          "id": "prov-2-study_period_end_year",
+          "page_number": 1,
+          "target_text": "between July and December in 2023",
+          "normalized": 2023
+        },
+        "study_domain": {
+          "id": "prov-2-study_domain",
+          "page_number": 1,
+          "target_text": "2023 dengue outbreak in Dhaka, Bangladesh",
+          "normalized": "Dengue"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-2-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "50 as tested PCR-positive for DENV",
+          "normalized": "Dengue virus"
+        },
+        "target_feature": {
+          "id": "prov-2-target_feature",
+          "page_number": 1,
+          "target_text": "50 as tested PCR-positive for DENV",
+          "normalized": "DENV RNA positivity (RT-PCR tested febrile cases)"
+        },
+        "metric_type": {
+          "id": "prov-2-metric_type",
+          "page_number": 1,
+          "target_text": "RT-PCR was performed on 152 samples, resulting in 50 as tested PCR-positive for DENV",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-2-metric_value",
+          "page_number": 1,
+          "target_text": "50 as tested PCR-positive for DENV",
+          "normalized": 50
+        },
+        "metric_unit": {
+          "id": "prov-2-metric_unit",
+          "page_number": 1,
+          "target_text": "50 as tested PCR-positive for DENV",
+          "normalized": "count"
+        },
+        "n_positive": {
+          "id": "prov-2-n_positive",
+          "page_number": 1,
+          "target_text": "50 as tested PCR-positive for DENV",
+          "normalized": 50
+        },
+        "sample_size": {
+          "id": "prov-2-sample_size",
+          "page_number": 1,
+          "target_text": "RT-PCR was performed on 152 samples",
+          "normalized": 152
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC11813092-003",
+    "paper_id": "PMC11813092",
+    "doi": "10.1371/journal.pntd.0012866",
+    "study_domain": "Dengue",
+    "pathogen_or_condition": "Dengue virus / Zika virus co-infection",
+    "target_feature": "DENV-ZIKV co-infection among DENV PCR-positive cases",
+    "metric_type": "prevalence",
+    "metric_value": 1,
+    "metric_unit": "count",
+    "n_positive": 1,
+    "sample_size": 50,
+    "specimen_or_source": "Serum",
+    "population_group": "Febrile patients aged 5-65 years presenting for dengue testing",
+    "assay_or_method": "Multiplex real-time RT-PCR (VIASURE Zika/Dengue/Chikungunya)",
+    "location_site": "icddr,b diagnostic facility, Mohakhali, Dhaka",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2023,
+    "study_period_end_year": 2023,
+    "notes": "First documented DENV-ZIKV co-infection in Bangladesh (Case-4; DENV Ct 29.24, ZIKV Ct 34.16, NS1 RDT negative).",
+    "provenance": {
+      "id": "prov-PMC11813092-003",
+      "paper_id": "PMC11813092",
+      "pmcid": "PMC11813092",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC11813092/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-3-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pntd.0012866"
+        },
+        "specimen_or_source": {
+          "id": "prov-3-specimen_or_source",
+          "page_number": 1,
+          "target_text": "Serum samples",
+          "normalized": "Serum"
+        },
+        "population_group": {
+          "id": "prov-3-population_group",
+          "page_number": 1,
+          "target_text": "suspected individuals aged between 5 and 65 years",
+          "normalized": "Febrile patients aged 5-65 years presenting for dengue testing"
+        },
+        "assay_or_method": {
+          "id": "prov-3-assay_or_method",
+          "page_number": 1,
+          "target_text": "VIASURE Zika, Dengue & Chikungunya Real Time RT-PCR Detection Kit",
+          "normalized": "Multiplex real-time RT-PCR (VIASURE Zika/Dengue/Chikungunya)"
+        },
+        "location_site": {
+          "id": "prov-3-location_site",
+          "page_number": 1,
+          "target_text": "diagnostic facility of icddr,b at Mohakhali, Dhaka",
+          "normalized": "icddr,b diagnostic facility, Mohakhali, Dhaka"
+        },
+        "bangladesh_division": {
+          "id": "prov-3-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka, Bangladesh",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-3-study_period_start_year",
+          "page_number": 1,
+          "target_text": "between July and December in 2023",
+          "normalized": 2023
+        },
+        "study_period_end_year": {
+          "id": "prov-3-study_period_end_year",
+          "page_number": 1,
+          "target_text": "between July and December in 2023",
+          "normalized": 2023
+        },
+        "study_domain": {
+          "id": "prov-3-study_domain",
+          "page_number": 1,
+          "target_text": "DENV-ZIKV co-infection",
+          "normalized": "Dengue"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-3-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "indicating a DENV-ZIKV co-infection",
+          "normalized": "Dengue virus / Zika virus co-infection"
+        },
+        "target_feature": {
+          "id": "prov-3-target_feature",
+          "page_number": 1,
+          "target_text": "Among the 50 DENV-positive samples, one was also positive for ZIKV",
+          "normalized": "DENV-ZIKV co-infection among DENV PCR-positive cases"
+        },
+        "metric_type": {
+          "id": "prov-3-metric_type",
+          "page_number": 1,
+          "target_text": "Among the 50 DENV-positive samples, one was also positive for ZIKV",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-3-metric_value",
+          "page_number": 1,
+          "target_text": "one was also positive for ZIKV",
+          "normalized": 1
+        },
+        "metric_unit": {
+          "id": "prov-3-metric_unit",
+          "page_number": 1,
+          "target_text": "one was also positive for ZIKV",
+          "normalized": "count"
+        },
+        "n_positive": {
+          "id": "prov-3-n_positive",
+          "page_number": 1,
+          "target_text": "one was also positive for ZIKV",
+          "normalized": 1
+        },
+        "sample_size": {
+          "id": "prov-3-sample_size",
+          "page_number": 1,
+          "target_text": "Among the 50 DENV-positive samples",
+          "normalized": 50
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC11813092-004",
+    "paper_id": "PMC11813092",
+    "doi": "10.1371/journal.pntd.0012866",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Zika virus",
+    "target_feature": "ZIKV mono-infection among DENV PCR-negative febrile cases",
+    "metric_type": "prevalence",
+    "metric_value": 4,
+    "metric_unit": "count",
+    "n_positive": 4,
+    "sample_size": 102,
+    "specimen_or_source": "Serum",
+    "population_group": "Febrile patients aged 5-65 years presenting for dengue testing",
+    "assay_or_method": "Multiplex real-time RT-PCR (VIASURE Zika/Dengue/Chikungunya)",
+    "location_site": "icddr,b diagnostic facility, Mohakhali, Dhaka",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2023,
+    "study_period_end_year": 2023,
+    "notes": "All four ZIKV mono-infected cases tested negative by Dengue NS1 rapid diagnostic test.",
+    "provenance": {
+      "id": "prov-PMC11813092-004",
+      "paper_id": "PMC11813092",
+      "pmcid": "PMC11813092",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC11813092/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-4-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pntd.0012866"
+        },
+        "specimen_or_source": {
+          "id": "prov-4-specimen_or_source",
+          "page_number": 1,
+          "target_text": "Serum samples",
+          "normalized": "Serum"
+        },
+        "population_group": {
+          "id": "prov-4-population_group",
+          "page_number": 1,
+          "target_text": "suspected individuals aged between 5 and 65 years",
+          "normalized": "Febrile patients aged 5-65 years presenting for dengue testing"
+        },
+        "assay_or_method": {
+          "id": "prov-4-assay_or_method",
+          "page_number": 1,
+          "target_text": "VIASURE Zika, Dengue & Chikungunya Real Time RT-PCR Detection Kit",
+          "normalized": "Multiplex real-time RT-PCR (VIASURE Zika/Dengue/Chikungunya)"
+        },
+        "location_site": {
+          "id": "prov-4-location_site",
+          "page_number": 1,
+          "target_text": "diagnostic facility of icddr,b at Mohakhali, Dhaka",
+          "normalized": "icddr,b diagnostic facility, Mohakhali, Dhaka"
+        },
+        "bangladesh_division": {
+          "id": "prov-4-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka, Bangladesh",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-4-study_period_start_year",
+          "page_number": 1,
+          "target_text": "between July and December in 2023",
+          "normalized": 2023
+        },
+        "study_period_end_year": {
+          "id": "prov-4-study_period_end_year",
+          "page_number": 1,
+          "target_text": "between July and December in 2023",
+          "normalized": 2023
+        },
+        "study_domain": {
+          "id": "prov-4-study_domain",
+          "page_number": 1,
+          "target_text": "Concurrent transmission of Zika virus",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-4-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "four tested positive for ZIKV",
+          "normalized": "Zika virus"
+        },
+        "target_feature": {
+          "id": "prov-4-target_feature",
+          "page_number": 1,
+          "target_text": "Rest of 102 DENV-negative samples, four tested positive for ZIKV",
+          "normalized": "ZIKV mono-infection among DENV PCR-negative febrile cases"
+        },
+        "metric_type": {
+          "id": "prov-4-metric_type",
+          "page_number": 1,
+          "target_text": "Rest of 102 DENV-negative samples, four tested positive for ZIKV",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-4-metric_value",
+          "page_number": 1,
+          "target_text": "four tested positive for ZIKV",
+          "normalized": 4
+        },
+        "metric_unit": {
+          "id": "prov-4-metric_unit",
+          "page_number": 1,
+          "target_text": "four tested positive for ZIKV",
+          "normalized": "count"
+        },
+        "n_positive": {
+          "id": "prov-4-n_positive",
+          "page_number": 1,
+          "target_text": "four tested positive for ZIKV",
+          "normalized": 4
+        },
+        "sample_size": {
+          "id": "prov-4-sample_size",
+          "page_number": 1,
+          "target_text": "102 DENV-negative samples",
+          "normalized": 102
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC11813092-005",
+    "paper_id": "PMC11813092",
+    "doi": "10.1371/journal.pntd.0012866",
+    "study_domain": "Pathogen_Genomics",
+    "pathogen_or_condition": "Zika virus",
+    "target_feature": "Asian sublineage (E-gene phylogeny & complete genome WGS)",
+    "metric_type": "serotype_proportion",
+    "metric_value": 3,
+    "metric_unit": "count",
+    "n_positive": 3,
+    "sample_size": 3,
+    "specimen_or_source": "Serum",
+    "population_group": "Febrile patients aged 5-65 years presenting for dengue testing",
+    "assay_or_method": "Oxford Nanopore MinION MK1C WGS + IQ-TREE2 E-gene phylogeny",
+    "location_site": "icddr,b diagnostic facility, Mohakhali, Dhaka",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2023,
+    "study_period_end_year": 2023,
+    "notes": "GenBank accessions PQ203661, PQ129494, PQ129495; clustered with 2019 Cambodian and Chinese strains.",
+    "provenance": {
+      "id": "prov-PMC11813092-005",
+      "paper_id": "PMC11813092",
+      "pmcid": "PMC11813092",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC11813092/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-5-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pntd.0012866"
+        },
+        "specimen_or_source": {
+          "id": "prov-5-specimen_or_source",
+          "page_number": 1,
+          "target_text": "Serum samples",
+          "normalized": "Serum"
+        },
+        "population_group": {
+          "id": "prov-5-population_group",
+          "page_number": 1,
+          "target_text": "suspected individuals aged between 5 and 65 years",
+          "normalized": "Febrile patients aged 5-65 years presenting for dengue testing"
+        },
+        "assay_or_method": {
+          "id": "prov-5-assay_or_method",
+          "page_number": 1,
+          "target_text": "sequenced on MinION MK1C device",
+          "normalized": "Oxford Nanopore MinION MK1C WGS + IQ-TREE2 E-gene phylogeny"
+        },
+        "location_site": {
+          "id": "prov-5-location_site",
+          "page_number": 1,
+          "target_text": "diagnostic facility of icddr,b at Mohakhali, Dhaka",
+          "normalized": "icddr,b diagnostic facility, Mohakhali, Dhaka"
+        },
+        "bangladesh_division": {
+          "id": "prov-5-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka, Bangladesh",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-5-study_period_start_year",
+          "page_number": 1,
+          "target_text": "between July and December in 2023",
+          "normalized": 2023
+        },
+        "study_period_end_year": {
+          "id": "prov-5-study_period_end_year",
+          "page_number": 1,
+          "target_text": "between July and December in 2023",
+          "normalized": 2023
+        },
+        "study_domain": {
+          "id": "prov-5-study_domain",
+          "page_number": 1,
+          "target_text": "Phylogenetic analysis revealed the ZIKV strains were part of the Asian lineage",
+          "normalized": "Pathogen_Genomics"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-5-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "All three BD ZIKV strains were closely related to each other and classified under the Asian sublineage",
+          "normalized": "Zika virus"
+        },
+        "target_feature": {
+          "id": "prov-5-target_feature",
+          "page_number": 1,
+          "target_text": "classified under the Asian sublineage",
+          "normalized": "Asian sublineage (E-gene phylogeny & complete genome WGS)"
+        },
+        "metric_type": {
+          "id": "prov-5-metric_type",
+          "page_number": 1,
+          "target_text": "All three BD ZIKV strains were closely related to each other and classified under the Asian sublineage",
+          "normalized": "serotype_proportion"
+        },
+        "metric_value": {
+          "id": "prov-5-metric_value",
+          "page_number": 1,
+          "target_text": "All three BD ZIKV strains",
+          "normalized": 3
+        },
+        "metric_unit": {
+          "id": "prov-5-metric_unit",
+          "page_number": 1,
+          "target_text": "All three BD ZIKV strains",
+          "normalized": "count"
+        },
+        "n_positive": {
+          "id": "prov-5-n_positive",
+          "page_number": 1,
+          "target_text": "All three BD ZIKV strains",
+          "normalized": 3
+        },
+        "sample_size": {
+          "id": "prov-5-sample_size",
+          "page_number": 1,
+          "target_text": "three Zika strains with Ct values less than 32",
+          "normalized": 3
+        }
+      }
+    }
+  }
+]

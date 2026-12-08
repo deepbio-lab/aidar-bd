@@ -1,0 +1,3 @@
+Europe PMC User Notification
+Timestamp: 2026-12-09T00:08:30+06:00
+Notice: Users must check the terms of use at https://europepmc.org/ and always check the license of the papers retrieved by the literature-search-europepmc skill for any restrictions.

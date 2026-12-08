@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aidar-bd.org/schemas/provenance.schema.json",
+  "title": "AIDaR-BD Dataset Curator Provenance Schema",
+  "description": "Sidecar-compatible provenance schema aligned with DeepMind Science dataset-curator and Curated Dataset Viewer.",
+  "type": "object",
+  "required": ["paper_id", "file_path"],
+  "properties": {
+    "id": {
+      "type": ["string", "null"]
+    },
+    "paper_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Primary publication identifier (e.g., PMCID or DOI)."
+    },
+    "file_path": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Local path to the downloaded source PDF, XML, or supplementary file."
+    },
+    "source_type": {
+      "type": ["string", "null"],
+      "enum": [
+        "pdf_text",
+        "pdf_table",
+        "pdf_figure",
+        "supplement_table",
+        "supplement_text",
+        "xml_text",
+        null
+      ]
+    },
+    "type": {
+      "type": ["string", "null"],
+      "enum": ["text", "image", null]
+    },
+    "page_number": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "row_anchor": {
+      "type": ["string", "null"]
+    },
+    "target_text": {
+      "type": ["string", "null"]
+    },
+    "image_file": {
+      "type": ["string", "null"]
+    },
+    "box": {
+      "type": ["object", "null"],
+      "properties": {
+        "x": { "type": "number", "minimum": 0, "maximum": 1 },
+        "y": { "type": "number", "minimum": 0, "maximum": 1 },
+        "width": { "type": "number", "minimum": 0, "maximum": 1 },
+        "height": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "table_locator": {
+      "type": ["object", "null"],
+      "properties": {
+        "sheet_name": { "type": ["string", "null"] },
+        "row_index": { "type": ["integer", "null"], "minimum": 1 },
+        "cell_coordinates": { "type": ["object", "null"] }
+      }
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "target_text": { "type": ["string", "null"] },
+          "normalized": {},
+          "page_number": { "type": ["integer", "null"], "minimum": 1 },
+          "file_path": { "type": ["string", "null"] },
+          "source_type": {
+            "type": ["string", "null"],
+            "enum": [
+              "pdf_text",
+              "pdf_table",
+              "pdf_figure",
+              "supplement_table",
+              "supplement_text",
+              "xml_text",
+              null
+            ]
+          },
+          "row_anchor": { "type": ["string", "null"] },
+          "box": {
+            "type": ["object", "null"],
+            "properties": {
+              "x": { "type": "number", "minimum": 0, "maximum": 1 },
+              "y": { "type": "number", "minimum": 0, "maximum": 1 },
+              "width": { "type": "number", "minimum": 0, "maximum": 1 },
+              "height": { "type": "number", "minimum": 0, "maximum": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

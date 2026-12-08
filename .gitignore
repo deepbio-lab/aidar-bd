@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OS metadata
+.DS_Store
+
+# AIDaR-BD intermediate curation & search artifacts
+data/search/
+curation_outputs/*.raw.json
+

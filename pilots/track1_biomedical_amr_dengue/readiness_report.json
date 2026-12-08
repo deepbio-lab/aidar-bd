@@ -1,0 +1,68 @@
+{
+  "dataset_path": "curation_outputs/aidar_bd_pilot1_biomedical.json",
+  "schema_path": "schemas/biomedical_surveillance_v1.schema.json",
+  "readiness_level": "L4",
+  "readiness_label": "Benchmark & Discovery Ready",
+  "total_score": 100.0,
+  "max_score": 100.0,
+  "dimension_scores": {
+    "schema_conformance": {
+      "score": 25.0,
+      "max": 25.0
+    },
+    "deterministic_provenance": {
+      "score": 30.0,
+      "max": 30.0
+    },
+    "completeness_and_null_discipline": {
+      "score": 15.0,
+      "max": 15.0
+    },
+    "interoperability_and_metadata": {
+      "score": 15.0,
+      "max": 15.0
+    },
+    "documentation_and_reusability": {
+      "score": 15.0,
+      "max": 15.0
+    }
+  },
+  "summary_metrics": {
+    "total_records": 60,
+    "valid_schema_records": 60,
+    "unique_papers": [
+      "PMC11813092",
+      "PMC9477272",
+      "PMC9678309"
+    ],
+    "paper_count": 3,
+    "domains": {
+      "Infectious_Disease_Epidemiology": 19,
+      "Dengue": 2,
+      "Pathogen_Genomics": 1,
+      "AMR": 38
+    },
+    "bangladesh_divisions": {
+      "Dhaka": 45,
+      "Chattogram": 15
+    },
+    "file_grounding_rate": 1.0,
+    "field_quote_grounding_rate": 1.0,
+    "field_coordinate_grounding_rate": 1.0,
+    "core_field_completeness_rate": 1.0,
+    "verification_reports_checked": [
+      "PMC11813092.json.verification_report.json",
+      "PMC9477272.json.verification_report.json",
+      "PMC9678309.json.verification_report.json"
+    ],
+    "verification_rejected_records": 0,
+    "verification_ungrounded_fields": 120,
+    "placeholder_violations": [],
+    "missing_source_files": [],
+    "schema_errors": [],
+    "exported_files": [
+      "pilots/track1_biomedical_amr_dengue/dataset.csv",
+      "pilots/track1_biomedical_amr_dengue/dataset.jsonl"
+    ]
+  }
+}

@@ -1,0 +1,3572 @@
+[
+  {
+    "record_id": "PMC9678309-001",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Shigella culture positivity among under-5 diarrhea cases",
+    "metric_type": "prevalence",
+    "metric_value": 3.3,
+    "metric_unit": "%",
+    "n_positive": 883,
+    "sample_size": 26804,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2001,
+    "study_period_end_year": 2020,
+    "notes": "20-year DDSS surveillance at urban Dhaka Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-001",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-1-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-1-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-1-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "isolation rates of Shigella",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-1-target_feature",
+          "page_number": 1,
+          "target_text": "883/26804 (3.3%)",
+          "normalized": "Shigella culture positivity among under-5 diarrhea cases"
+        },
+        "metric_type": {
+          "id": "prov-1-metric_type",
+          "page_number": 1,
+          "target_text": "883/26804 (3.3%)",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-1-metric_value",
+          "page_number": 1,
+          "target_text": "883/26804 (3.3%)",
+          "normalized": 3.3
+        },
+        "metric_unit": {
+          "id": "prov-1-metric_unit",
+          "page_number": 1,
+          "target_text": "883/26804 (3.3%)",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-1-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-1-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-1-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-1-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-1-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-1-study_period_start_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2001
+        },
+        "study_period_end_year": {
+          "id": "prov-1-study_period_end_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2020
+        },
+        "n_positive": {
+          "id": "prov-1-n_positive",
+          "page_number": 1,
+          "target_text": "883/26804 (3.3%)",
+          "normalized": 883
+        },
+        "sample_size": {
+          "id": "prov-1-sample_size",
+          "page_number": 1,
+          "target_text": "883/26804 (3.3%)",
+          "normalized": 26804
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-002",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Shigella culture positivity among under-5 diarrhea cases",
+    "metric_type": "prevalence",
+    "metric_value": 8.1,
+    "metric_unit": "%",
+    "n_positive": 1263,
+    "sample_size": 15684,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2001,
+    "study_period_end_year": 2020,
+    "notes": "20-year DDSS surveillance at rural Matlab Hospital (Chandpur, Chattogram Division).",
+    "provenance": {
+      "id": "prov-PMC9678309-002",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-2-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-2-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-2-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "isolation rates of Shigella",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-2-target_feature",
+          "page_number": 1,
+          "target_text": "1263/15684 (8.1%)",
+          "normalized": "Shigella culture positivity among under-5 diarrhea cases"
+        },
+        "metric_type": {
+          "id": "prov-2-metric_type",
+          "page_number": 1,
+          "target_text": "1263/15684 (8.1%)",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-2-metric_value",
+          "page_number": 1,
+          "target_text": "1263/15684 (8.1%)",
+          "normalized": 8.1
+        },
+        "metric_unit": {
+          "id": "prov-2-metric_unit",
+          "page_number": 1,
+          "target_text": "1263/15684 (8.1%)",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-2-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-2-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-2-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-2-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-2-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-2-study_period_start_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2001
+        },
+        "study_period_end_year": {
+          "id": "prov-2-study_period_end_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2020
+        },
+        "n_positive": {
+          "id": "prov-2-n_positive",
+          "page_number": 1,
+          "target_text": "1263/15684 (8.1%)",
+          "normalized": 1263
+        },
+        "sample_size": {
+          "id": "prov-2-sample_size",
+          "page_number": 1,
+          "target_text": "1263/15684 (8.1%)",
+          "normalized": 15684
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-003",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Shigella flexneri",
+    "target_feature": "Species proportion among Shigella isolates",
+    "metric_type": "prevalence",
+    "metric_value": 52.43,
+    "metric_unit": "%",
+    "n_positive": 463,
+    "sample_size": 883,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2001,
+    "study_period_end_year": 2020,
+    "notes": "Table 1 urban Dhaka Hospital (2001-2020).",
+    "provenance": {
+      "id": "prov-PMC9678309-003",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-3-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-3-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-3-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "flexneri",
+          "normalized": "Shigella flexneri"
+        },
+        "target_feature": {
+          "id": "prov-3-target_feature",
+          "page_number": 1,
+          "target_text": "Trend of different Shigella species",
+          "normalized": "Species proportion among Shigella isolates"
+        },
+        "metric_type": {
+          "id": "prov-3-metric_type",
+          "page_number": 1,
+          "target_text": "463 (52.43)",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-3-metric_value",
+          "page_number": 1,
+          "target_text": "463 (52.43)",
+          "normalized": 52.43
+        },
+        "metric_unit": {
+          "id": "prov-3-metric_unit",
+          "page_number": 1,
+          "target_text": "463 (52.43)",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-3-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-3-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-3-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-3-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-3-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-3-study_period_start_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2001
+        },
+        "study_period_end_year": {
+          "id": "prov-3-study_period_end_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2020
+        },
+        "n_positive": {
+          "id": "prov-3-n_positive",
+          "page_number": 1,
+          "target_text": "463 (52.43)",
+          "normalized": 463
+        },
+        "sample_size": {
+          "id": "prov-3-sample_size",
+          "page_number": 1,
+          "target_text": "Total isolates (n = 883)",
+          "normalized": 883
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-004",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Shigella sonnei",
+    "target_feature": "Species proportion among Shigella isolates",
+    "metric_type": "prevalence",
+    "metric_value": 25.03,
+    "metric_unit": "%",
+    "n_positive": 221,
+    "sample_size": 883,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2001,
+    "study_period_end_year": 2020,
+    "notes": "Table 1 urban Dhaka Hospital (2001-2020).",
+    "provenance": {
+      "id": "prov-PMC9678309-004",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-4-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-4-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-4-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "sonnei",
+          "normalized": "Shigella sonnei"
+        },
+        "target_feature": {
+          "id": "prov-4-target_feature",
+          "page_number": 1,
+          "target_text": "Trend of different Shigella species",
+          "normalized": "Species proportion among Shigella isolates"
+        },
+        "metric_type": {
+          "id": "prov-4-metric_type",
+          "page_number": 1,
+          "target_text": "221 (25.03)",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-4-metric_value",
+          "page_number": 1,
+          "target_text": "221 (25.03)",
+          "normalized": 25.03
+        },
+        "metric_unit": {
+          "id": "prov-4-metric_unit",
+          "page_number": 1,
+          "target_text": "221 (25.03)",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-4-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-4-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-4-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-4-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-4-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-4-study_period_start_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2001
+        },
+        "study_period_end_year": {
+          "id": "prov-4-study_period_end_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2020
+        },
+        "n_positive": {
+          "id": "prov-4-n_positive",
+          "page_number": 1,
+          "target_text": "221 (25.03)",
+          "normalized": 221
+        },
+        "sample_size": {
+          "id": "prov-4-sample_size",
+          "page_number": 1,
+          "target_text": "Total isolates (n = 883)",
+          "normalized": 883
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-005",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Shigella boydii",
+    "target_feature": "Species proportion among Shigella isolates",
+    "metric_type": "prevalence",
+    "metric_value": 16.65,
+    "metric_unit": "%",
+    "n_positive": 147,
+    "sample_size": 883,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2001,
+    "study_period_end_year": 2020,
+    "notes": "Table 1 urban Dhaka Hospital (2001-2020).",
+    "provenance": {
+      "id": "prov-PMC9678309-005",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-5-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-5-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-5-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "boydii",
+          "normalized": "Shigella boydii"
+        },
+        "target_feature": {
+          "id": "prov-5-target_feature",
+          "page_number": 1,
+          "target_text": "Trend of different Shigella species",
+          "normalized": "Species proportion among Shigella isolates"
+        },
+        "metric_type": {
+          "id": "prov-5-metric_type",
+          "page_number": 1,
+          "target_text": "147 (16.65)",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-5-metric_value",
+          "page_number": 1,
+          "target_text": "147 (16.65)",
+          "normalized": 16.65
+        },
+        "metric_unit": {
+          "id": "prov-5-metric_unit",
+          "page_number": 1,
+          "target_text": "147 (16.65)",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-5-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-5-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-5-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-5-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-5-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-5-study_period_start_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2001
+        },
+        "study_period_end_year": {
+          "id": "prov-5-study_period_end_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2020
+        },
+        "n_positive": {
+          "id": "prov-5-n_positive",
+          "page_number": 1,
+          "target_text": "147 (16.65)",
+          "normalized": 147
+        },
+        "sample_size": {
+          "id": "prov-5-sample_size",
+          "page_number": 1,
+          "target_text": "Total isolates (n = 883)",
+          "normalized": 883
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-006",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Shigella dysenteriae",
+    "target_feature": "Species proportion among Shigella isolates",
+    "metric_type": "prevalence",
+    "metric_value": 5.89,
+    "metric_unit": "%",
+    "n_positive": 52,
+    "sample_size": 883,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2001,
+    "study_period_end_year": 2020,
+    "notes": "Table 1 urban Dhaka Hospital (2001-2020).",
+    "provenance": {
+      "id": "prov-PMC9678309-006",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-6-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-6-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-6-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "dysentreriae",
+          "normalized": "Shigella dysenteriae"
+        },
+        "target_feature": {
+          "id": "prov-6-target_feature",
+          "page_number": 1,
+          "target_text": "Trend of different Shigella species",
+          "normalized": "Species proportion among Shigella isolates"
+        },
+        "metric_type": {
+          "id": "prov-6-metric_type",
+          "page_number": 1,
+          "target_text": "52 (5.89)",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-6-metric_value",
+          "page_number": 1,
+          "target_text": "52 (5.89)",
+          "normalized": 5.89
+        },
+        "metric_unit": {
+          "id": "prov-6-metric_unit",
+          "page_number": 1,
+          "target_text": "52 (5.89)",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-6-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-6-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-6-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-6-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-6-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-6-study_period_start_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2001
+        },
+        "study_period_end_year": {
+          "id": "prov-6-study_period_end_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2020
+        },
+        "n_positive": {
+          "id": "prov-6-n_positive",
+          "page_number": 1,
+          "target_text": "52 (5.89)",
+          "normalized": 52
+        },
+        "sample_size": {
+          "id": "prov-6-sample_size",
+          "page_number": 1,
+          "target_text": "Total isolates (n = 883)",
+          "normalized": 883
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-007",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Shigella flexneri",
+    "target_feature": "Species proportion among Shigella isolates",
+    "metric_type": "prevalence",
+    "metric_value": 74.82,
+    "metric_unit": "%",
+    "n_positive": 945,
+    "sample_size": 1263,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2001,
+    "study_period_end_year": 2020,
+    "notes": "Table 1 rural Matlab Hospital (2001-2020).",
+    "provenance": {
+      "id": "prov-PMC9678309-007",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-7-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-7-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-7-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "flexneri",
+          "normalized": "Shigella flexneri"
+        },
+        "target_feature": {
+          "id": "prov-7-target_feature",
+          "page_number": 1,
+          "target_text": "Trend of different Shigella species",
+          "normalized": "Species proportion among Shigella isolates"
+        },
+        "metric_type": {
+          "id": "prov-7-metric_type",
+          "page_number": 1,
+          "target_text": "945 (74.82)",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-7-metric_value",
+          "page_number": 1,
+          "target_text": "945 (74.82)",
+          "normalized": 74.82
+        },
+        "metric_unit": {
+          "id": "prov-7-metric_unit",
+          "page_number": 1,
+          "target_text": "945 (74.82)",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-7-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-7-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-7-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-7-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-7-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-7-study_period_start_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2001
+        },
+        "study_period_end_year": {
+          "id": "prov-7-study_period_end_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2020
+        },
+        "n_positive": {
+          "id": "prov-7-n_positive",
+          "page_number": 1,
+          "target_text": "945 (74.82)",
+          "normalized": 945
+        },
+        "sample_size": {
+          "id": "prov-7-sample_size",
+          "page_number": 1,
+          "target_text": "Total isolates (n = 1263)",
+          "normalized": 1263
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-008",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Shigella sonnei",
+    "target_feature": "Species proportion among Shigella isolates",
+    "metric_type": "prevalence",
+    "metric_value": 12.83,
+    "metric_unit": "%",
+    "n_positive": 162,
+    "sample_size": 1263,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2001,
+    "study_period_end_year": 2020,
+    "notes": "Table 1 rural Matlab Hospital (2001-2020).",
+    "provenance": {
+      "id": "prov-PMC9678309-008",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-8-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-8-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-8-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "sonnei",
+          "normalized": "Shigella sonnei"
+        },
+        "target_feature": {
+          "id": "prov-8-target_feature",
+          "page_number": 1,
+          "target_text": "Trend of different Shigella species",
+          "normalized": "Species proportion among Shigella isolates"
+        },
+        "metric_type": {
+          "id": "prov-8-metric_type",
+          "page_number": 1,
+          "target_text": "162 (12.83)",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-8-metric_value",
+          "page_number": 1,
+          "target_text": "162 (12.83)",
+          "normalized": 12.83
+        },
+        "metric_unit": {
+          "id": "prov-8-metric_unit",
+          "page_number": 1,
+          "target_text": "162 (12.83)",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-8-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-8-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-8-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-8-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-8-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-8-study_period_start_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2001
+        },
+        "study_period_end_year": {
+          "id": "prov-8-study_period_end_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2020
+        },
+        "n_positive": {
+          "id": "prov-8-n_positive",
+          "page_number": 1,
+          "target_text": "162 (12.83)",
+          "normalized": 162
+        },
+        "sample_size": {
+          "id": "prov-8-sample_size",
+          "page_number": 1,
+          "target_text": "Total isolates (n = 1263)",
+          "normalized": 1263
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-009",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Shigella boydii",
+    "target_feature": "Species proportion among Shigella isolates",
+    "metric_type": "prevalence",
+    "metric_value": 7.6,
+    "metric_unit": "%",
+    "n_positive": 96,
+    "sample_size": 1263,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2001,
+    "study_period_end_year": 2020,
+    "notes": "Table 1 rural Matlab Hospital (2001-2020).",
+    "provenance": {
+      "id": "prov-PMC9678309-009",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-9-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-9-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-9-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "boydii",
+          "normalized": "Shigella boydii"
+        },
+        "target_feature": {
+          "id": "prov-9-target_feature",
+          "page_number": 1,
+          "target_text": "Trend of different Shigella species",
+          "normalized": "Species proportion among Shigella isolates"
+        },
+        "metric_type": {
+          "id": "prov-9-metric_type",
+          "page_number": 1,
+          "target_text": "96 (7.60)",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-9-metric_value",
+          "page_number": 1,
+          "target_text": "96 (7.60)",
+          "normalized": 7.6
+        },
+        "metric_unit": {
+          "id": "prov-9-metric_unit",
+          "page_number": 1,
+          "target_text": "96 (7.60)",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-9-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-9-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-9-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-9-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-9-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-9-study_period_start_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2001
+        },
+        "study_period_end_year": {
+          "id": "prov-9-study_period_end_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2020
+        },
+        "n_positive": {
+          "id": "prov-9-n_positive",
+          "page_number": 1,
+          "target_text": "96 (7.60)",
+          "normalized": 96
+        },
+        "sample_size": {
+          "id": "prov-9-sample_size",
+          "page_number": 1,
+          "target_text": "Total isolates (n = 1263)",
+          "normalized": 1263
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-010",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "Infectious_Disease_Epidemiology",
+    "pathogen_or_condition": "Shigella dysenteriae",
+    "target_feature": "Species proportion among Shigella isolates",
+    "metric_type": "prevalence",
+    "metric_value": 4.75,
+    "metric_unit": "%",
+    "n_positive": 60,
+    "sample_size": 1263,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2001,
+    "study_period_end_year": 2020,
+    "notes": "Table 1 rural Matlab Hospital (2001-2020).",
+    "provenance": {
+      "id": "prov-PMC9678309-010",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-10-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-10-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "Infectious_Disease_Epidemiology"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-10-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "dysentreriae",
+          "normalized": "Shigella dysenteriae"
+        },
+        "target_feature": {
+          "id": "prov-10-target_feature",
+          "page_number": 1,
+          "target_text": "Trend of different Shigella species",
+          "normalized": "Species proportion among Shigella isolates"
+        },
+        "metric_type": {
+          "id": "prov-10-metric_type",
+          "page_number": 1,
+          "target_text": "60 (4.75)",
+          "normalized": "prevalence"
+        },
+        "metric_value": {
+          "id": "prov-10-metric_value",
+          "page_number": 1,
+          "target_text": "60 (4.75)",
+          "normalized": 4.75
+        },
+        "metric_unit": {
+          "id": "prov-10-metric_unit",
+          "page_number": 1,
+          "target_text": "60 (4.75)",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-10-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-10-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-10-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-10-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-10-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-10-study_period_start_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2001
+        },
+        "study_period_end_year": {
+          "id": "prov-10-study_period_end_year",
+          "page_number": 1,
+          "target_text": "January 2001 and December 2020",
+          "normalized": 2020
+        },
+        "n_positive": {
+          "id": "prov-10-n_positive",
+          "page_number": 1,
+          "target_text": "60 (4.75)",
+          "normalized": 60
+        },
+        "sample_size": {
+          "id": "prov-10-sample_size",
+          "page_number": 1,
+          "target_text": "Total isolates (n = 1263)",
+          "normalized": 1263
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-011",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Ciprofloxacin",
+    "metric_type": "resistance_rate",
+    "metric_value": 72.3,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2016,
+    "study_period_end_year": 2020,
+    "notes": "5-year pooled resistance rate (2016-2020) in urban Dhaka Hospital (Discussion).",
+    "provenance": {
+      "id": "prov-PMC9678309-011",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-11-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-11-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-11-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-11-target_feature",
+          "page_number": 1,
+          "target_text": "ciprofloxacin",
+          "normalized": "Ciprofloxacin"
+        },
+        "metric_type": {
+          "id": "prov-11-metric_type",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%, 55.1% vs. 51.4%, 83.6% vs. 72.3%, 12.2% vs. 8.3% and 47.7% vs. 43.1%",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-11-metric_value",
+          "page_number": 1,
+          "target_text": "83.6% vs. 72.3%",
+          "normalized": 72.3
+        },
+        "metric_unit": {
+          "id": "prov-11-metric_unit",
+          "page_number": 1,
+          "target_text": "83.6% vs. 72.3%",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-11-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-11-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-11-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-11-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-11-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-11-study_period_start_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2016
+        },
+        "study_period_end_year": {
+          "id": "prov-11-study_period_end_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-012",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Azithromycin",
+    "metric_type": "resistance_rate",
+    "metric_value": 51.4,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2016,
+    "study_period_end_year": 2020,
+    "notes": "5-year pooled resistance rate (2016-2020) in urban Dhaka Hospital (Discussion).",
+    "provenance": {
+      "id": "prov-PMC9678309-012",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-12-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-12-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-12-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-12-target_feature",
+          "page_number": 1,
+          "target_text": "azithromycin",
+          "normalized": "Azithromycin"
+        },
+        "metric_type": {
+          "id": "prov-12-metric_type",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%, 55.1% vs. 51.4%, 83.6% vs. 72.3%, 12.2% vs. 8.3% and 47.7% vs. 43.1%",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-12-metric_value",
+          "page_number": 1,
+          "target_text": "55.1% vs. 51.4%",
+          "normalized": 51.4
+        },
+        "metric_unit": {
+          "id": "prov-12-metric_unit",
+          "page_number": 1,
+          "target_text": "55.1% vs. 51.4%",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-12-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-12-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-12-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-12-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-12-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-12-study_period_start_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2016
+        },
+        "study_period_end_year": {
+          "id": "prov-12-study_period_end_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-013",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Mecillinam",
+    "metric_type": "resistance_rate",
+    "metric_value": 18.8,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2016,
+    "study_period_end_year": 2020,
+    "notes": "5-year pooled resistance rate (2016-2020) in urban Dhaka Hospital (Discussion).",
+    "provenance": {
+      "id": "prov-PMC9678309-013",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-13-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-13-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-13-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-13-target_feature",
+          "page_number": 1,
+          "target_text": "mecillinam",
+          "normalized": "Mecillinam"
+        },
+        "metric_type": {
+          "id": "prov-13-metric_type",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%, 55.1% vs. 51.4%, 83.6% vs. 72.3%, 12.2% vs. 8.3% and 47.7% vs. 43.1%",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-13-metric_value",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%",
+          "normalized": 18.8
+        },
+        "metric_unit": {
+          "id": "prov-13-metric_unit",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-13-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-13-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-13-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-13-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-13-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-13-study_period_start_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2016
+        },
+        "study_period_end_year": {
+          "id": "prov-13-study_period_end_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-014",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Ceftriaxone",
+    "metric_type": "resistance_rate",
+    "metric_value": 8.3,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2016,
+    "study_period_end_year": 2020,
+    "notes": "5-year pooled resistance rate (2016-2020) in urban Dhaka Hospital (Discussion).",
+    "provenance": {
+      "id": "prov-PMC9678309-014",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-14-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-14-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-14-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-14-target_feature",
+          "page_number": 1,
+          "target_text": "ceftriaxone",
+          "normalized": "Ceftriaxone"
+        },
+        "metric_type": {
+          "id": "prov-14-metric_type",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%, 55.1% vs. 51.4%, 83.6% vs. 72.3%, 12.2% vs. 8.3% and 47.7% vs. 43.1%",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-14-metric_value",
+          "page_number": 1,
+          "target_text": "12.2% vs. 8.3%",
+          "normalized": 8.3
+        },
+        "metric_unit": {
+          "id": "prov-14-metric_unit",
+          "page_number": 1,
+          "target_text": "12.2% vs. 8.3%",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-14-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-14-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-14-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-14-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-14-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-14-study_period_start_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2016
+        },
+        "study_period_end_year": {
+          "id": "prov-14-study_period_end_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-015",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Multidrug resistance (>=2 of 4 drugs)",
+    "metric_type": "resistance_rate",
+    "metric_value": 43.1,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2016,
+    "study_period_end_year": 2020,
+    "notes": "5-year pooled resistance rate (2016-2020) in urban Dhaka Hospital (Discussion).",
+    "provenance": {
+      "id": "prov-PMC9678309-015",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-15-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-15-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-15-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-15-target_feature",
+          "page_number": 1,
+          "target_text": "multidrug resistance",
+          "normalized": "Multidrug resistance (>=2 of 4 drugs)"
+        },
+        "metric_type": {
+          "id": "prov-15-metric_type",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%, 55.1% vs. 51.4%, 83.6% vs. 72.3%, 12.2% vs. 8.3% and 47.7% vs. 43.1%",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-15-metric_value",
+          "page_number": 1,
+          "target_text": "47.7% vs. 43.1%",
+          "normalized": 43.1
+        },
+        "metric_unit": {
+          "id": "prov-15-metric_unit",
+          "page_number": 1,
+          "target_text": "47.7% vs. 43.1%",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-15-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-15-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-15-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-15-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-15-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-15-study_period_start_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2016
+        },
+        "study_period_end_year": {
+          "id": "prov-15-study_period_end_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-016",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Ciprofloxacin",
+    "metric_type": "resistance_rate",
+    "metric_value": 83.6,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2016,
+    "study_period_end_year": 2020,
+    "notes": "5-year pooled resistance rate (2016-2020) in rural Matlab Hospital (Discussion).",
+    "provenance": {
+      "id": "prov-PMC9678309-016",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-16-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-16-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-16-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-16-target_feature",
+          "page_number": 1,
+          "target_text": "ciprofloxacin",
+          "normalized": "Ciprofloxacin"
+        },
+        "metric_type": {
+          "id": "prov-16-metric_type",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%, 55.1% vs. 51.4%, 83.6% vs. 72.3%, 12.2% vs. 8.3% and 47.7% vs. 43.1%",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-16-metric_value",
+          "page_number": 1,
+          "target_text": "83.6% vs. 72.3%",
+          "normalized": 83.6
+        },
+        "metric_unit": {
+          "id": "prov-16-metric_unit",
+          "page_number": 1,
+          "target_text": "83.6% vs. 72.3%",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-16-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-16-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-16-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-16-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-16-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-16-study_period_start_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2016
+        },
+        "study_period_end_year": {
+          "id": "prov-16-study_period_end_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-017",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Azithromycin",
+    "metric_type": "resistance_rate",
+    "metric_value": 55.1,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2016,
+    "study_period_end_year": 2020,
+    "notes": "5-year pooled resistance rate (2016-2020) in rural Matlab Hospital (Discussion).",
+    "provenance": {
+      "id": "prov-PMC9678309-017",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-17-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-17-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-17-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-17-target_feature",
+          "page_number": 1,
+          "target_text": "azithromycin",
+          "normalized": "Azithromycin"
+        },
+        "metric_type": {
+          "id": "prov-17-metric_type",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%, 55.1% vs. 51.4%, 83.6% vs. 72.3%, 12.2% vs. 8.3% and 47.7% vs. 43.1%",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-17-metric_value",
+          "page_number": 1,
+          "target_text": "55.1% vs. 51.4%",
+          "normalized": 55.1
+        },
+        "metric_unit": {
+          "id": "prov-17-metric_unit",
+          "page_number": 1,
+          "target_text": "55.1% vs. 51.4%",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-17-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-17-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-17-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-17-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-17-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-17-study_period_start_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2016
+        },
+        "study_period_end_year": {
+          "id": "prov-17-study_period_end_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-018",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Mecillinam",
+    "metric_type": "resistance_rate",
+    "metric_value": 33.9,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2016,
+    "study_period_end_year": 2020,
+    "notes": "5-year pooled resistance rate (2016-2020) in rural Matlab Hospital (Discussion).",
+    "provenance": {
+      "id": "prov-PMC9678309-018",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-18-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-18-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-18-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-18-target_feature",
+          "page_number": 1,
+          "target_text": "mecillinam",
+          "normalized": "Mecillinam"
+        },
+        "metric_type": {
+          "id": "prov-18-metric_type",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%, 55.1% vs. 51.4%, 83.6% vs. 72.3%, 12.2% vs. 8.3% and 47.7% vs. 43.1%",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-18-metric_value",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%",
+          "normalized": 33.9
+        },
+        "metric_unit": {
+          "id": "prov-18-metric_unit",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-18-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-18-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-18-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-18-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-18-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-18-study_period_start_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2016
+        },
+        "study_period_end_year": {
+          "id": "prov-18-study_period_end_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-019",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Ceftriaxone",
+    "metric_type": "resistance_rate",
+    "metric_value": 12.2,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2016,
+    "study_period_end_year": 2020,
+    "notes": "5-year pooled resistance rate (2016-2020) in rural Matlab Hospital (Discussion).",
+    "provenance": {
+      "id": "prov-PMC9678309-019",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-19-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-19-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-19-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-19-target_feature",
+          "page_number": 1,
+          "target_text": "ceftriaxone",
+          "normalized": "Ceftriaxone"
+        },
+        "metric_type": {
+          "id": "prov-19-metric_type",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%, 55.1% vs. 51.4%, 83.6% vs. 72.3%, 12.2% vs. 8.3% and 47.7% vs. 43.1%",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-19-metric_value",
+          "page_number": 1,
+          "target_text": "12.2% vs. 8.3%",
+          "normalized": 12.2
+        },
+        "metric_unit": {
+          "id": "prov-19-metric_unit",
+          "page_number": 1,
+          "target_text": "12.2% vs. 8.3%",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-19-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-19-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-19-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-19-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-19-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-19-study_period_start_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2016
+        },
+        "study_period_end_year": {
+          "id": "prov-19-study_period_end_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-020",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Multidrug resistance (>=2 of 4 drugs)",
+    "metric_type": "resistance_rate",
+    "metric_value": 47.7,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2016,
+    "study_period_end_year": 2020,
+    "notes": "5-year pooled resistance rate (2016-2020) in rural Matlab Hospital (Discussion).",
+    "provenance": {
+      "id": "prov-PMC9678309-020",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-20-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-20-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-20-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-20-target_feature",
+          "page_number": 1,
+          "target_text": "multidrug resistance",
+          "normalized": "Multidrug resistance (>=2 of 4 drugs)"
+        },
+        "metric_type": {
+          "id": "prov-20-metric_type",
+          "page_number": 1,
+          "target_text": "33.9% vs. 18.8%, 55.1% vs. 51.4%, 83.6% vs. 72.3%, 12.2% vs. 8.3% and 47.7% vs. 43.1%",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-20-metric_value",
+          "page_number": 1,
+          "target_text": "47.7% vs. 43.1%",
+          "normalized": 47.7
+        },
+        "metric_unit": {
+          "id": "prov-20-metric_unit",
+          "page_number": 1,
+          "target_text": "47.7% vs. 43.1%",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-20-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-20-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-20-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-20-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-20-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-20-study_period_start_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2016
+        },
+        "study_period_end_year": {
+          "id": "prov-20-study_period_end_year",
+          "page_number": 1,
+          "target_text": "in last 5-year period",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-021",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Ciprofloxacin",
+    "metric_type": "resistance_rate",
+    "metric_value": 68.4,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2020,
+    "study_period_end_year": 2020,
+    "notes": "Table 3 annual resistance percentage for 2020 in urban Dhaka Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-021",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-21-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-21-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-21-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in urban site",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-21-target_feature",
+          "page_number": 1,
+          "target_text": "Ciprofloxacin resistance (%)",
+          "normalized": "Ciprofloxacin"
+        },
+        "metric_type": {
+          "id": "prov-21-metric_type",
+          "page_number": 1,
+          "target_text": "Ciprofloxacin resistance (%)",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-21-metric_value",
+          "page_number": 1,
+          "target_text": "68.4",
+          "normalized": 68.4
+        },
+        "metric_unit": {
+          "id": "prov-21-metric_unit",
+          "page_number": 1,
+          "target_text": "68.4",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-21-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-21-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-21-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-21-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-21-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-21-study_period_start_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        },
+        "study_period_end_year": {
+          "id": "prov-21-study_period_end_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-022",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Azithromycin",
+    "metric_type": "resistance_rate",
+    "metric_value": 66.67,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2020,
+    "study_period_end_year": 2020,
+    "notes": "Table 3 annual resistance percentage for 2020 in urban Dhaka Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-022",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-22-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-22-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-22-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in urban site",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-22-target_feature",
+          "page_number": 1,
+          "target_text": "Azithromycin resistance (%)",
+          "normalized": "Azithromycin"
+        },
+        "metric_type": {
+          "id": "prov-22-metric_type",
+          "page_number": 1,
+          "target_text": "Azithromycin resistance (%)",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-22-metric_value",
+          "page_number": 1,
+          "target_text": "66.67",
+          "normalized": 66.67
+        },
+        "metric_unit": {
+          "id": "prov-22-metric_unit",
+          "page_number": 1,
+          "target_text": "66.67",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-22-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-22-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-22-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-22-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-22-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-22-study_period_start_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        },
+        "study_period_end_year": {
+          "id": "prov-22-study_period_end_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-023",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Mecillinam",
+    "metric_type": "resistance_rate",
+    "metric_value": 11.11,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2020,
+    "study_period_end_year": 2020,
+    "notes": "Table 3 annual resistance percentage for 2020 in urban Dhaka Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-023",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-23-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-23-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-23-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in urban site",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-23-target_feature",
+          "page_number": 1,
+          "target_text": "Mecillinam resistance (%)",
+          "normalized": "Mecillinam"
+        },
+        "metric_type": {
+          "id": "prov-23-metric_type",
+          "page_number": 1,
+          "target_text": "Mecillinam resistance (%)",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-23-metric_value",
+          "page_number": 1,
+          "target_text": "11.11",
+          "normalized": 11.11
+        },
+        "metric_unit": {
+          "id": "prov-23-metric_unit",
+          "page_number": 1,
+          "target_text": "11.11",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-23-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-23-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-23-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-23-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-23-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-23-study_period_start_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        },
+        "study_period_end_year": {
+          "id": "prov-23-study_period_end_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-024",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Ceftriaxone",
+    "metric_type": "resistance_rate",
+    "metric_value": 10.53,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2020,
+    "study_period_end_year": 2020,
+    "notes": "Table 3 annual resistance percentage for 2020 in urban Dhaka Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-024",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-24-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-24-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-24-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in urban site",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-24-target_feature",
+          "page_number": 1,
+          "target_text": "Ceftriaxone resistance (%)",
+          "normalized": "Ceftriaxone"
+        },
+        "metric_type": {
+          "id": "prov-24-metric_type",
+          "page_number": 1,
+          "target_text": "Ceftriaxone resistance (%)",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-24-metric_value",
+          "page_number": 1,
+          "target_text": "10.53",
+          "normalized": 10.53
+        },
+        "metric_unit": {
+          "id": "prov-24-metric_unit",
+          "page_number": 1,
+          "target_text": "10.53",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-24-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-24-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-24-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-24-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-24-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-24-study_period_start_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        },
+        "study_period_end_year": {
+          "id": "prov-24-study_period_end_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-025",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Multidrug resistance (>=2 of 4 drugs)",
+    "metric_type": "resistance_rate",
+    "metric_value": 58.82,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Dhaka Hospital, icddr,b (urban site)",
+    "bangladesh_division": "Dhaka",
+    "study_period_start_year": 2020,
+    "study_period_end_year": 2020,
+    "notes": "Table 3 annual resistance percentage for 2020 in urban Dhaka Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-025",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-25-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-25-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-25-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in urban site",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-25-target_feature",
+          "page_number": 1,
+          "target_text": "Multidrug resistance (%)",
+          "normalized": "Multidrug resistance (>=2 of 4 drugs)"
+        },
+        "metric_type": {
+          "id": "prov-25-metric_type",
+          "page_number": 1,
+          "target_text": "Multidrug resistance (%)",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-25-metric_value",
+          "page_number": 1,
+          "target_text": "58.82",
+          "normalized": 58.82
+        },
+        "metric_unit": {
+          "id": "prov-25-metric_unit",
+          "page_number": 1,
+          "target_text": "58.82",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-25-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-25-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-25-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-25-location_site",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital (urban site)",
+          "normalized": "Dhaka Hospital, icddr,b (urban site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-25-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Dhaka Hospital",
+          "normalized": "Dhaka"
+        },
+        "study_period_start_year": {
+          "id": "prov-25-study_period_start_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        },
+        "study_period_end_year": {
+          "id": "prov-25-study_period_end_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-026",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Ciprofloxacin",
+    "metric_type": "resistance_rate",
+    "metric_value": 91.67,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2020,
+    "study_period_end_year": 2020,
+    "notes": "Table 4 annual resistance percentage for 2020 in rural Matlab Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-026",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-26-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-26-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-26-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in rural site",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-26-target_feature",
+          "page_number": 1,
+          "target_text": "Ciprofloxacin resistance (%)",
+          "normalized": "Ciprofloxacin"
+        },
+        "metric_type": {
+          "id": "prov-26-metric_type",
+          "page_number": 1,
+          "target_text": "Ciprofloxacin resistance (%)",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-26-metric_value",
+          "page_number": 1,
+          "target_text": "91.67",
+          "normalized": 91.67
+        },
+        "metric_unit": {
+          "id": "prov-26-metric_unit",
+          "page_number": 1,
+          "target_text": "91.67",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-26-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-26-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-26-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-26-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-26-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-26-study_period_start_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        },
+        "study_period_end_year": {
+          "id": "prov-26-study_period_end_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-027",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Azithromycin",
+    "metric_type": "resistance_rate",
+    "metric_value": 56.25,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2020,
+    "study_period_end_year": 2020,
+    "notes": "Table 4 annual resistance percentage for 2020 in rural Matlab Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-027",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-27-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-27-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-27-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in rural site",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-27-target_feature",
+          "page_number": 1,
+          "target_text": "Azithromycin resistance (%)",
+          "normalized": "Azithromycin"
+        },
+        "metric_type": {
+          "id": "prov-27-metric_type",
+          "page_number": 1,
+          "target_text": "Azithromycin resistance (%)",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-27-metric_value",
+          "page_number": 1,
+          "target_text": "56.25",
+          "normalized": 56.25
+        },
+        "metric_unit": {
+          "id": "prov-27-metric_unit",
+          "page_number": 1,
+          "target_text": "56.25",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-27-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-27-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-27-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-27-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-27-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-27-study_period_start_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        },
+        "study_period_end_year": {
+          "id": "prov-27-study_period_end_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-028",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Mecillinam",
+    "metric_type": "resistance_rate",
+    "metric_value": 25.0,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2020,
+    "study_period_end_year": 2020,
+    "notes": "Table 4 annual resistance percentage for 2020 in rural Matlab Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-028",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-28-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-28-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-28-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in rural site",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-28-target_feature",
+          "page_number": 1,
+          "target_text": "Mecillinam resistance (%)",
+          "normalized": "Mecillinam"
+        },
+        "metric_type": {
+          "id": "prov-28-metric_type",
+          "page_number": 1,
+          "target_text": "Mecillinam resistance (%)",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-28-metric_value",
+          "page_number": 1,
+          "target_text": "25.0",
+          "normalized": 25.0
+        },
+        "metric_unit": {
+          "id": "prov-28-metric_unit",
+          "page_number": 1,
+          "target_text": "25.0",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-28-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-28-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-28-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-28-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-28-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-28-study_period_start_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        },
+        "study_period_end_year": {
+          "id": "prov-28-study_period_end_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-029",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Ceftriaxone",
+    "metric_type": "resistance_rate",
+    "metric_value": 18.75,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2020,
+    "study_period_end_year": 2020,
+    "notes": "Table 4 annual resistance percentage for 2020 in rural Matlab Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-029",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-29-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-29-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-29-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in rural site",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-29-target_feature",
+          "page_number": 1,
+          "target_text": "Ceftriaxone resistance (%)",
+          "normalized": "Ceftriaxone"
+        },
+        "metric_type": {
+          "id": "prov-29-metric_type",
+          "page_number": 1,
+          "target_text": "Ceftriaxone resistance (%)",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-29-metric_value",
+          "page_number": 1,
+          "target_text": "18.75",
+          "normalized": 18.75
+        },
+        "metric_unit": {
+          "id": "prov-29-metric_unit",
+          "page_number": 1,
+          "target_text": "18.75",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-29-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-29-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-29-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-29-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-29-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-29-study_period_start_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        },
+        "study_period_end_year": {
+          "id": "prov-29-study_period_end_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9678309-030",
+    "paper_id": "PMC9678309",
+    "doi": "10.1371/journal.pone.0277574",
+    "study_domain": "AMR",
+    "pathogen_or_condition": "Shigella spp.",
+    "target_feature": "Multidrug resistance (>=2 of 4 drugs)",
+    "metric_type": "resistance_rate",
+    "metric_value": 55.56,
+    "metric_unit": "%",
+    "n_positive": null,
+    "sample_size": null,
+    "specimen_or_source": "Stool",
+    "population_group": "Under-5 children with diarrheal disease",
+    "assay_or_method": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)",
+    "location_site": "Matlab Hospital, icddr,b (rural site)",
+    "bangladesh_division": "Chattogram",
+    "study_period_start_year": 2020,
+    "study_period_end_year": 2020,
+    "notes": "Table 4 annual resistance percentage for 2020 in rural Matlab Hospital.",
+    "provenance": {
+      "id": "prov-PMC9678309-030",
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9678309/main.xml",
+      "source_type": "xml_text",
+      "type": "text",
+      "page_number": 1,
+      "fields": {
+        "doi": {
+          "id": "prov-30-doi",
+          "page_number": 1,
+          "target_text": "10.1371/journal.pone.0277574"
+        },
+        "study_domain": {
+          "id": "prov-30-study_domain",
+          "page_number": 1,
+          "target_text": "Antimicrobial resistance in shigellosis",
+          "normalized": "AMR"
+        },
+        "pathogen_or_condition": {
+          "id": "prov-30-pathogen_or_condition",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in rural site",
+          "normalized": "Shigella spp."
+        },
+        "target_feature": {
+          "id": "prov-30-target_feature",
+          "page_number": 1,
+          "target_text": "Multidrug resistance (%)",
+          "normalized": "Multidrug resistance (>=2 of 4 drugs)"
+        },
+        "metric_type": {
+          "id": "prov-30-metric_type",
+          "page_number": 1,
+          "target_text": "Multidrug resistance (%)",
+          "normalized": "resistance_rate"
+        },
+        "metric_value": {
+          "id": "prov-30-metric_value",
+          "page_number": 1,
+          "target_text": "55.56",
+          "normalized": 55.56
+        },
+        "metric_unit": {
+          "id": "prov-30-metric_unit",
+          "page_number": 1,
+          "target_text": "55.56",
+          "normalized": "%"
+        },
+        "specimen_or_source": {
+          "id": "prov-30-specimen_or_source",
+          "page_number": 1,
+          "target_text": "fresh stool specimen",
+          "normalized": "Stool"
+        },
+        "population_group": {
+          "id": "prov-30-population_group",
+          "page_number": 1,
+          "target_text": "under-5 children",
+          "normalized": "Under-5 children with diarrheal disease"
+        },
+        "assay_or_method": {
+          "id": "prov-30-assay_or_method",
+          "page_number": 1,
+          "target_text": "disc diffusion method as recommended by the Clinical Laboratory and Standard Institute, CLSI",
+          "normalized": "Stool culture (MAC/SS agar), slide agglutination, disk diffusion (CLSI/WHO)"
+        },
+        "location_site": {
+          "id": "prov-30-location_site",
+          "page_number": 1,
+          "target_text": "Matlab Hospital (rural site)",
+          "normalized": "Matlab Hospital, icddr,b (rural site)"
+        },
+        "bangladesh_division": {
+          "id": "prov-30-bangladesh_division",
+          "page_number": 1,
+          "target_text": "Matlab Hospital",
+          "normalized": "Chattogram"
+        },
+        "study_period_start_year": {
+          "id": "prov-30-study_period_start_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        },
+        "study_period_end_year": {
+          "id": "prov-30-study_period_end_year",
+          "page_number": 1,
+          "target_text": "2020",
+          "normalized": 2020
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aidar-bd.org/schemas/biomedical_surveillance_v1.schema.json",
+  "title": "AIDaR-BD Biomedical & Public Health Surveillance Record (v1)",
+  "description": "Structured, provenance-grounded surveillance measurements extracted from open-access public health and biomedical literature in Bangladesh (AMR, dengue, infectious disease epidemiology, and pathogen genomics).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "paper_id",
+    "doi",
+    "study_domain",
+    "pathogen_or_condition",
+    "target_feature",
+    "metric_type",
+    "metric_value",
+    "metric_unit",
+    "n_positive",
+    "sample_size",
+    "specimen_or_source",
+    "population_group",
+    "assay_or_method",
+    "location_site",
+    "bangladesh_division",
+    "study_period_start_year",
+    "study_period_end_year",
+    "provenance"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Unique identifier for this extracted measurement record (e.g., PMC1234567-001)."
+    },
+    "paper_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Source publication identifier (PMCID preferred, or DOI)."
+    },
+    "doi": {
+      "type": ["string", "null"],
+      "description": "Digital Object Identifier of the source publication."
+    },
+    "study_domain": {
+      "type": "string",
+      "enum": [
+        "AMR",
+        "Dengue",
+        "Infectious_Disease_Epidemiology",
+        "Pathogen_Genomics",
+        "Other_Public_Health"
+      ],
+      "description": "Primary public health / biomedical track category."
+    },
+    "pathogen_or_condition": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Canonical pathogen species/genus or disease condition (e.g., Escherichia coli, Klebsiella pneumoniae, Dengue virus)."
+    },
+    "target_feature": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Specific antimicrobial agent, resistance gene, viral serotype, clinical outcome, or surveillance marker measured."
+    },
+    "metric_type": {
+      "type": "string",
+      "enum": [
+        "resistance_rate",
+        "susceptibility_rate",
+        "prevalence",
+        "serotype_proportion",
+        "case_fatality_rate",
+        "gene_carriage_rate",
+        "incidence_rate",
+        "other"
+      ],
+      "description": "Controlled-vocabulary type of quantitative measurement."
+    },
+    "metric_value": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "description": "Normalized numeric value of the measurement (e.g., 64.5 for 64.5%)."
+    },
+    "metric_unit": {
+      "type": "string",
+      "enum": ["%", "count", "per_1000", "per_100000", "ratio", "other"],
+      "description": "Standardized unit for metric_value."
+    },
+    "n_positive": {
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "description": "Numerator count of positive/resistant/affected isolates or cases, if reported."
+    },
+    "sample_size": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "description": "Denominator count (total isolates tested or study cohort N), if reported."
+    },
+    "specimen_or_source": {
+      "type": ["string", "null"],
+      "description": "Biological specimen or clinical source (e.g., Blood, Urine, Serum, Mixed clinical isolates)."
+    },
+    "population_group": {
+      "type": ["string", "null"],
+      "description": "Target human or clinical population (e.g., Hospitalized patients, Pediatric patients, ICU patients)."
+    },
+    "assay_or_method": {
+      "type": ["string", "null"],
+      "description": "Laboratory or epidemiological detection method (e.g., Kirby-Bauer disk diffusion, RT-PCR, WGS, NS1 ELISA)."
+    },
+    "location_site": {
+      "type": ["string", "null"],
+      "description": "Specific hospital, city, district, or surveillance site in Bangladesh."
+    },
+    "bangladesh_division": {
+      "type": ["string", "null"],
+      "enum": [
+        "Dhaka",
+        "Chattogram",
+        "Rajshahi",
+        "Khulna",
+        "Barishal",
+        "Sylhet",
+        "Rangpur",
+        "Mymensingh",
+        "National",
+        "Multiple",
+        "Unspecified",
+        null
+      ],
+      "description": "Standardized Bangladesh administrative division."
+    },
+    "study_period_start_year": {
+      "type": ["integer", "null"],
+      "minimum": 1971,
+      "maximum": 2030,
+      "description": "Start year of sample collection or surveillance period."
+    },
+    "study_period_end_year": {
+      "type": ["integer", "null"],
+      "minimum": 1971,
+      "maximum": 2030,
+      "description": "End year of sample collection or surveillance period."
+    },
+    "notes": {
+      "type": ["string", "null"],
+      "description": "Optional brief factual qualifier grounded in source text."
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["paper_id", "file_path"],
+      "description": "Mandatory dataset-curator provenance object for deterministic verification and sidecar highlighting."
+    }
+  }
+}
