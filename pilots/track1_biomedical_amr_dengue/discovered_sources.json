@@ -1,0 +1,98 @@
+{
+  "pilot_name": "track1_biomedical_amr_dengue",
+  "created_date": "2026-12-09",
+  "databases_queried": ["Europe PMC (OPEN_ACCESS:y, HAS_FT:y)"],
+  "search_cohorts": [
+    {
+      "cohort_id": "Cohort_A_AMR_Bangladesh",
+      "name": "Antimicrobial resistance empirical surveillance in Bangladesh (2022–2026)",
+      "database": "Europe PMC",
+      "query": "(TITLE:\"Bangladesh\") AND (TITLE:\"antimicrobial resistance\" OR TITLE:\"antibiotic resistance\" OR TITLE:\"multidrug-resistant\") AND HAS_FT:y AND (FIRST_PDATE:[2022-01-01 TO 2026-12-31]) AND OPEN_ACCESS:y",
+      "hit_count": 170
+    },
+    {
+      "cohort_id": "Cohort_B_Dengue_Arbovirus_Bangladesh",
+      "name": "Dengue and arbovirus outbreak, serotype & epidemiology studies in Bangladesh (2022–2026)",
+      "database": "Europe PMC",
+      "query": "(TITLE:\"Bangladesh\") AND (TITLE:\"dengue\") AND (TITLE:\"serotype\" OR TITLE:\"outbreak\" OR TITLE:\"epidemiology\") AND HAS_FT:y AND (FIRST_PDATE:[2022-01-01 TO 2026-12-31]) AND OPEN_ACCESS:y",
+      "hit_count": 47
+    }
+  ],
+  "sources": [
+    {
+      "paper_id": "PMC9477272",
+      "pmcid": "PMC9477272",
+      "pmid": "36107878",
+      "doi": "10.1371/journal.pone.0274423",
+      "title": "Prevalence, etiology and antibiotic resistance patterns of community-acquired urinary tract infections in Dhaka, Bangladesh.",
+      "pub_year": 2022,
+      "journal": "PLoS ONE",
+      "url": "https://europepmc.org/articles/PMC9477272",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_A_AMR_Bangladesh"],
+      "decision": "include",
+      "reason": "Primary prospective human clinical microbiology surveillance study (N=4,500) in Dhaka with full-text XML and CC BY 4.0 license."
+    },
+    {
+      "paper_id": "PMC10616402",
+      "pmcid": "PMC10616402",
+      "pmid": null,
+      "doi": "10.1016/j.heliyon.2023.e21166",
+      "title": "Public knowledge, attitudes, and practices (KAP) regarding antibiotics use and antimicrobial resistance (AMR) in Bangladesh.",
+      "pub_year": 2023,
+      "journal": "Heliyon",
+      "url": "https://europepmc.org/articles/PMC10616402",
+      "license": null,
+      "permissive_license": null,
+      "cohort_ids": ["Cohort_A_AMR_Bangladesh"],
+      "decision": "exclude",
+      "reason": "Public KAP survey without microbiological pathogen/resistance laboratory measurements."
+    },
+    {
+      "paper_id": "PMC9678309",
+      "pmcid": "PMC9678309",
+      "pmid": "36409683",
+      "doi": "10.1371/journal.pone.0277574",
+      "title": "Antimicrobial resistance in shigellosis: A surveillance study among urban and rural children over 20 years in Bangladesh.",
+      "pub_year": 2022,
+      "journal": "PLOS ONE",
+      "url": "https://europepmc.org/articles/PMC9678309",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_A_AMR_Bangladesh"],
+      "decision": "include",
+      "reason": "Primary 20-year longitudinal urban/rural pediatric Shigella AMR surveillance study (Dhaka & Matlab) with full-text XML tables and CC BY 4.0 license."
+    },
+    {
+      "paper_id": "PMC10334535",
+      "pmcid": "PMC10334535",
+      "pmid": null,
+      "doi": "10.1186/s41182-023-00528-6",
+      "title": "Twenty-two years of dengue outbreaks in Bangladesh: epidemiology, clinical spectrum, serotypes, and future disease risks.",
+      "pub_year": 2023,
+      "journal": "Tropical Medicine and Health",
+      "url": "https://europepmc.org/articles/PMC10334535",
+      "license": null,
+      "permissive_license": null,
+      "cohort_ids": ["Cohort_B_Dengue_Arbovirus_Bangladesh"],
+      "decision": "exclude",
+      "reason": "Secondary synthesis/review article; deferred from Pilot 1 primary-study cohort to prevent duplicate secondary-citation extraction."
+    },
+    {
+      "paper_id": "PMC11813092",
+      "pmcid": "PMC11813092",
+      "pmid": "39883734",
+      "doi": "10.1371/journal.pntd.0012866",
+      "title": "Concurrent transmission of Zika virus during the 2023 dengue outbreak in Dhaka, Bangladesh.",
+      "pub_year": 2025,
+      "journal": "PLOS Neglected Tropical Diseases",
+      "url": "https://europepmc.org/articles/PMC11813092",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_B_Dengue_Arbovirus_Bangladesh"],
+      "decision": "include",
+      "reason": "Primary prospective 2023 Dhaka febrile surveillance & Nanopore WGS study with full-text XML and CC BY 4.0 license."
+    }
+  ]
+}

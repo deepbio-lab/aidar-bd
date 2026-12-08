@@ -4,10 +4,10 @@
 
 - **Dataset ID:** `aidar-bd-pilot1-biomedical-v1`
 - **Track:** Track 1 — Public Health & Biomedical Sciences
-- **Version:** `v1.0`
+- **Version:** `v1.1`
 - **Release Date:** `2026-12-09`
 - **AIDaR-BD Readiness Level:** **L4 — Benchmark & Discovery Ready** (`100.0 / 100` automated score via `scripts/validate_and_score.py`)
-- **Primary Schema:** `schemas/biomedical_surveillance_v1.schema.json`
+- **Primary Schema:** `schemas/biomedical_surveillance_v1.schema.json` (v1.1 with per-record `license`, `permissive_license`, `ncbi_taxon_id`, `ontology_id`, and `ontology_name`)
 - **Records / Source Papers:** **60** provenance-verified surveillance records across **3** open-access publications from Bangladesh (covering Dhaka and Chattogram divisions, 2001–2023)
 
 ## 2. Scientific Purpose & Intended Use
@@ -31,7 +31,8 @@ This flagship pilot demonstrates the end-to-end **AIDaR-BD** pipeline—transfor
 
 ## 4. Curation & Provenance Verification Audit
 
-- **Literature Search & Full-Text Retrieval:** DeepMind Science `literature-search-europepmc` (`europepmc_api.py search` + `get_fulltext --format xml`)
+- **Literature Search & Full-Text Retrieval:** DeepMind Science `literature-search-europepmc` (`europepmc_api.py search` + `get_fulltext --format xml`), logged in `pilots/track1_biomedical_amr_dengue/discovered_sources.json`
+- **Taxonomic & Ontology Standardization:** EMBL-EBI Ontology Lookup Service (`embl-ebi-ols` skill: `NCBITaxon` and `DOID` exact lookups)
 - **Document Decomposition:** DeepMind Science `paper-processing` (`process_paper.py`)
 - **Deterministic Provenance Verification:** DeepMind Science `dataset-curator` (`verify_provenance.py`)
 - **Verified Records:** `60 / 60` (`100%`)

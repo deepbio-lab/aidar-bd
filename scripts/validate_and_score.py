@@ -191,9 +191,21 @@ def main() -> None:
 
     # 4. Interoperability & Metadata Hygiene (15 pts)
     has_doi_ratio = sum(1 for r in records if r.get("doi")) / total_records
+    has_license_ratio = sum(1 for r in records if r.get("license")) / total_records
     has_div_ratio = sum(1 for r in records if r.get("bangladesh_division")) / total_records
     has_time_ratio = sum(1 for r in records if r.get("study_period_start_year")) / total_records
-    interop_score = round(5.0 * has_doi_ratio + 5.0 * has_div_ratio + 5.0 * has_time_ratio, 2)
+    has_onto_or_tax_ratio = (
+        sum(1 for r in records if r.get("ncbi_taxon_id") is not None or r.get("ontology_id"))
+        / total_records
+    )
+    interop_score = round(
+        3.0 * has_doi_ratio
+        + 3.0 * has_license_ratio
+        + 3.0 * has_div_ratio
+        + 3.0 * has_time_ratio
+        + 3.0 * has_onto_or_tax_ratio,
+        2,
+    )
 
     # 5. Documentation & Open Reusability (15 pts)
     has_card = bool(args.dataset_card and args.dataset_card.exists())

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aidar-bd.org/schemas/discovered_sources.schema.json",
+  "title": "AIDaR-BD Multi-Cohort Literature Discovery & Screening Manifest",
+  "description": "Tracks structured multi-cohort Boolean literature searches, deduplicated candidate articles, open-access license status, and explicit inclusion/exclusion decisions prior to curation.",
+  "type": "object",
+  "required": ["pilot_name", "created_date", "search_cohorts", "sources"],
+  "properties": {
+    "pilot_name": { "type": "string", "minLength": 1 },
+    "created_date": { "type": "string", "minLength": 10 },
+    "databases_queried": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "search_cohorts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["cohort_id", "name", "database", "query", "hit_count"],
+        "properties": {
+          "cohort_id": { "type": "string" },
+          "name": { "type": "string" },
+          "database": { "type": "string" },
+          "query": { "type": "string" },
+          "hit_count": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["paper_id", "title", "decision"],
+        "properties": {
+          "paper_id": { "type": "string" },
+          "pmcid": { "type": ["string", "null"] },
+          "pmid": { "type": ["string", "null"] },
+          "doi": { "type": ["string", "null"] },
+          "title": { "type": "string" },
+          "pub_year": { "type": ["integer", "null"] },
+          "journal": { "type": ["string", "null"] },
+          "url": { "type": ["string", "null"] },
+          "license": { "type": ["string", "null"] },
+          "permissive_license": { "type": ["boolean", "null"] },
+          "cohort_ids": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "decision": {
+            "type": "string",
+            "enum": ["include", "exclude"]
+          },
+          "reason": { "type": "string" }
+        }
+      }
+    }
+  }
+}

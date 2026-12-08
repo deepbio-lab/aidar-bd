@@ -3,9 +3,14 @@
     "record_id": "PMC9678309-001",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Shigella culture positivity among under-5 diarrhea cases",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "prevalence",
     "metric_value": 3.3,
     "metric_unit": "%",
@@ -122,6 +127,36 @@
           "page_number": 1,
           "target_text": "883/26804 (3.3%)",
           "normalized": 26804
+        },
+        "license": {
+          "id": "prov-1-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-1-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-1-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "isolation rates of Shigella",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-1-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-1-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -130,9 +165,14 @@
     "record_id": "PMC9678309-002",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Shigella culture positivity among under-5 diarrhea cases",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "prevalence",
     "metric_value": 8.1,
     "metric_unit": "%",
@@ -249,6 +289,36 @@
           "page_number": 1,
           "target_text": "1263/15684 (8.1%)",
           "normalized": 15684
+        },
+        "license": {
+          "id": "prov-2-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-2-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-2-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "isolation rates of Shigella",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-2-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-2-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -257,9 +327,14 @@
     "record_id": "PMC9678309-003",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Shigella flexneri",
+    "ncbi_taxon_id": 623,
     "target_feature": "Species proportion among Shigella isolates",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "prevalence",
     "metric_value": 52.43,
     "metric_unit": "%",
@@ -376,6 +451,36 @@
           "page_number": 1,
           "target_text": "Total isolates (n = 883)",
           "normalized": 883
+        },
+        "license": {
+          "id": "prov-3-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-3-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-3-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "flexneri",
+          "normalized": 623
+        },
+        "ontology_id": {
+          "id": "prov-3-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-3-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -384,9 +489,14 @@
     "record_id": "PMC9678309-004",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Shigella sonnei",
+    "ncbi_taxon_id": 624,
     "target_feature": "Species proportion among Shigella isolates",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "prevalence",
     "metric_value": 25.03,
     "metric_unit": "%",
@@ -503,6 +613,36 @@
           "page_number": 1,
           "target_text": "Total isolates (n = 883)",
           "normalized": 883
+        },
+        "license": {
+          "id": "prov-4-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-4-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-4-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "sonnei",
+          "normalized": 624
+        },
+        "ontology_id": {
+          "id": "prov-4-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-4-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -511,9 +651,14 @@
     "record_id": "PMC9678309-005",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Shigella boydii",
+    "ncbi_taxon_id": 621,
     "target_feature": "Species proportion among Shigella isolates",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "prevalence",
     "metric_value": 16.65,
     "metric_unit": "%",
@@ -630,6 +775,36 @@
           "page_number": 1,
           "target_text": "Total isolates (n = 883)",
           "normalized": 883
+        },
+        "license": {
+          "id": "prov-5-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-5-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-5-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "boydii",
+          "normalized": 621
+        },
+        "ontology_id": {
+          "id": "prov-5-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-5-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -638,9 +813,14 @@
     "record_id": "PMC9678309-006",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Shigella dysenteriae",
+    "ncbi_taxon_id": 622,
     "target_feature": "Species proportion among Shigella isolates",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "prevalence",
     "metric_value": 5.89,
     "metric_unit": "%",
@@ -757,6 +937,36 @@
           "page_number": 1,
           "target_text": "Total isolates (n = 883)",
           "normalized": 883
+        },
+        "license": {
+          "id": "prov-6-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-6-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-6-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "dysentreriae",
+          "normalized": 622
+        },
+        "ontology_id": {
+          "id": "prov-6-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-6-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -765,9 +975,14 @@
     "record_id": "PMC9678309-007",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Shigella flexneri",
+    "ncbi_taxon_id": 623,
     "target_feature": "Species proportion among Shigella isolates",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "prevalence",
     "metric_value": 74.82,
     "metric_unit": "%",
@@ -884,6 +1099,36 @@
           "page_number": 1,
           "target_text": "Total isolates (n = 1263)",
           "normalized": 1263
+        },
+        "license": {
+          "id": "prov-7-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-7-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-7-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "flexneri",
+          "normalized": 623
+        },
+        "ontology_id": {
+          "id": "prov-7-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-7-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -892,9 +1137,14 @@
     "record_id": "PMC9678309-008",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Shigella sonnei",
+    "ncbi_taxon_id": 624,
     "target_feature": "Species proportion among Shigella isolates",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "prevalence",
     "metric_value": 12.83,
     "metric_unit": "%",
@@ -1011,6 +1261,36 @@
           "page_number": 1,
           "target_text": "Total isolates (n = 1263)",
           "normalized": 1263
+        },
+        "license": {
+          "id": "prov-8-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-8-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-8-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "sonnei",
+          "normalized": 624
+        },
+        "ontology_id": {
+          "id": "prov-8-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-8-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -1019,9 +1299,14 @@
     "record_id": "PMC9678309-009",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Shigella boydii",
+    "ncbi_taxon_id": 621,
     "target_feature": "Species proportion among Shigella isolates",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "prevalence",
     "metric_value": 7.6,
     "metric_unit": "%",
@@ -1138,6 +1423,36 @@
           "page_number": 1,
           "target_text": "Total isolates (n = 1263)",
           "normalized": 1263
+        },
+        "license": {
+          "id": "prov-9-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-9-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-9-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "boydii",
+          "normalized": 621
+        },
+        "ontology_id": {
+          "id": "prov-9-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-9-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -1146,9 +1461,14 @@
     "record_id": "PMC9678309-010",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Shigella dysenteriae",
+    "ncbi_taxon_id": 622,
     "target_feature": "Species proportion among Shigella isolates",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "prevalence",
     "metric_value": 4.75,
     "metric_unit": "%",
@@ -1265,6 +1585,36 @@
           "page_number": 1,
           "target_text": "Total isolates (n = 1263)",
           "normalized": 1263
+        },
+        "license": {
+          "id": "prov-10-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-10-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-10-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "dysentreriae",
+          "normalized": 622
+        },
+        "ontology_id": {
+          "id": "prov-10-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-10-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -1273,9 +1623,14 @@
     "record_id": "PMC9678309-011",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Ciprofloxacin",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 72.3,
     "metric_unit": "%",
@@ -1380,6 +1735,36 @@
           "page_number": 1,
           "target_text": "in last 5-year period",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-11-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-11-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-11-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-11-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-11-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -1388,9 +1773,14 @@
     "record_id": "PMC9678309-012",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Azithromycin",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 51.4,
     "metric_unit": "%",
@@ -1495,6 +1885,36 @@
           "page_number": 1,
           "target_text": "in last 5-year period",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-12-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-12-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-12-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-12-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-12-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -1503,9 +1923,14 @@
     "record_id": "PMC9678309-013",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Mecillinam",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 18.8,
     "metric_unit": "%",
@@ -1610,6 +2035,36 @@
           "page_number": 1,
           "target_text": "in last 5-year period",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-13-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-13-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-13-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-13-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-13-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -1618,9 +2073,14 @@
     "record_id": "PMC9678309-014",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Ceftriaxone",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 8.3,
     "metric_unit": "%",
@@ -1725,6 +2185,36 @@
           "page_number": 1,
           "target_text": "in last 5-year period",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-14-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-14-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-14-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-14-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-14-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -1733,9 +2223,14 @@
     "record_id": "PMC9678309-015",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Multidrug resistance (>=2 of 4 drugs)",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 43.1,
     "metric_unit": "%",
@@ -1840,6 +2335,36 @@
           "page_number": 1,
           "target_text": "in last 5-year period",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-15-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-15-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-15-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-15-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-15-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -1848,9 +2373,14 @@
     "record_id": "PMC9678309-016",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Ciprofloxacin",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 83.6,
     "metric_unit": "%",
@@ -1955,6 +2485,36 @@
           "page_number": 1,
           "target_text": "in last 5-year period",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-16-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-16-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-16-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-16-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-16-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -1963,9 +2523,14 @@
     "record_id": "PMC9678309-017",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Azithromycin",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 55.1,
     "metric_unit": "%",
@@ -2070,6 +2635,36 @@
           "page_number": 1,
           "target_text": "in last 5-year period",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-17-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-17-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-17-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-17-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-17-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -2078,9 +2673,14 @@
     "record_id": "PMC9678309-018",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Mecillinam",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 33.9,
     "metric_unit": "%",
@@ -2185,6 +2785,36 @@
           "page_number": 1,
           "target_text": "in last 5-year period",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-18-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-18-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-18-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-18-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-18-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -2193,9 +2823,14 @@
     "record_id": "PMC9678309-019",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Ceftriaxone",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 12.2,
     "metric_unit": "%",
@@ -2300,6 +2935,36 @@
           "page_number": 1,
           "target_text": "in last 5-year period",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-19-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-19-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-19-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-19-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-19-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -2308,9 +2973,14 @@
     "record_id": "PMC9678309-020",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Multidrug resistance (>=2 of 4 drugs)",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 47.7,
     "metric_unit": "%",
@@ -2415,6 +3085,36 @@
           "page_number": 1,
           "target_text": "in last 5-year period",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-20-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-20-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-20-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "Shigella isolates among under-5 children",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-20-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-20-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -2423,9 +3123,14 @@
     "record_id": "PMC9678309-021",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Ciprofloxacin",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 68.4,
     "metric_unit": "%",
@@ -2530,6 +3235,36 @@
           "page_number": 1,
           "target_text": "2020",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-21-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-21-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-21-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in urban site",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-21-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-21-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -2538,9 +3273,14 @@
     "record_id": "PMC9678309-022",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Azithromycin",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 66.67,
     "metric_unit": "%",
@@ -2645,6 +3385,36 @@
           "page_number": 1,
           "target_text": "2020",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-22-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-22-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-22-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in urban site",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-22-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-22-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -2653,9 +3423,14 @@
     "record_id": "PMC9678309-023",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Mecillinam",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 11.11,
     "metric_unit": "%",
@@ -2760,6 +3535,36 @@
           "page_number": 1,
           "target_text": "2020",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-23-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-23-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-23-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in urban site",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-23-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-23-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -2768,9 +3573,14 @@
     "record_id": "PMC9678309-024",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Ceftriaxone",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 10.53,
     "metric_unit": "%",
@@ -2875,6 +3685,36 @@
           "page_number": 1,
           "target_text": "2020",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-24-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-24-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-24-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in urban site",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-24-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-24-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -2883,9 +3723,14 @@
     "record_id": "PMC9678309-025",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Multidrug resistance (>=2 of 4 drugs)",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 58.82,
     "metric_unit": "%",
@@ -2990,6 +3835,36 @@
           "page_number": 1,
           "target_text": "2020",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-25-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-25-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-25-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in urban site",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-25-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-25-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -2998,9 +3873,14 @@
     "record_id": "PMC9678309-026",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Ciprofloxacin",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 91.67,
     "metric_unit": "%",
@@ -3105,6 +3985,36 @@
           "page_number": 1,
           "target_text": "2020",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-26-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-26-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-26-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in rural site",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-26-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-26-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -3113,9 +4023,14 @@
     "record_id": "PMC9678309-027",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Azithromycin",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 56.25,
     "metric_unit": "%",
@@ -3220,6 +4135,36 @@
           "page_number": 1,
           "target_text": "2020",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-27-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-27-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-27-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in rural site",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-27-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-27-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -3228,9 +4173,14 @@
     "record_id": "PMC9678309-028",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Mecillinam",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 25.0,
     "metric_unit": "%",
@@ -3335,6 +4285,36 @@
           "page_number": 1,
           "target_text": "2020",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-28-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-28-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-28-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in rural site",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-28-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-28-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -3343,9 +4323,14 @@
     "record_id": "PMC9678309-029",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Ceftriaxone",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 18.75,
     "metric_unit": "%",
@@ -3450,6 +4435,36 @@
           "page_number": 1,
           "target_text": "2020",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-29-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-29-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-29-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in rural site",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-29-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-29-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }
@@ -3458,9 +4473,14 @@
     "record_id": "PMC9678309-030",
     "paper_id": "PMC9678309",
     "doi": "10.1371/journal.pone.0277574",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "AMR",
     "pathogen_or_condition": "Shigella spp.",
+    "ncbi_taxon_id": 620,
     "target_feature": "Multidrug resistance (>=2 of 4 drugs)",
+    "ontology_id": "DOID:12385",
+    "ontology_name": "shigellosis",
     "metric_type": "resistance_rate",
     "metric_value": 55.56,
     "metric_unit": "%",
@@ -3565,6 +4585,36 @@
           "page_number": 1,
           "target_text": "2020",
           "normalized": 2020
+        },
+        "license": {
+          "id": "prov-30-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-30-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-30-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "shigellosis from 2001\u20132020 in rural site",
+          "normalized": 620
+        },
+        "ontology_id": {
+          "id": "prov-30-ontology_id",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "DOID:12385"
+        },
+        "ontology_name": {
+          "id": "prov-30-ontology_name",
+          "page_number": 1,
+          "target_text": "shigellosis",
+          "normalized": "shigellosis"
         }
       }
     }

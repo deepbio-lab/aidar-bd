@@ -228,4 +228,6 @@ __marimo__/
 # AIDaR-BD intermediate curation & search artifacts
 data/search/
 curation_outputs/*.raw.json
+refs/
+
 

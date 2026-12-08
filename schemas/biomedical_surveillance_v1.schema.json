@@ -1,17 +1,22 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://aidar-bd.org/schemas/biomedical_surveillance_v1.schema.json",
-  "title": "AIDaR-BD Biomedical & Public Health Surveillance Record (v1)",
-  "description": "Structured, provenance-grounded surveillance measurements extracted from open-access public health and biomedical literature in Bangladesh (AMR, dengue, infectious disease epidemiology, and pathogen genomics).",
+  "title": "AIDaR-BD Biomedical & Public Health Surveillance Record (v1.1)",
+  "description": "Structured, provenance-grounded surveillance measurements extracted from open-access public health and biomedical literature in Bangladesh (AMR, dengue, infectious disease epidemiology, and pathogen genomics). Aligned with Willmore et al. (2026) license tracking, taxonomic/ontology standardization, and deterministic provenance.",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "record_id",
     "paper_id",
     "doi",
+    "license",
+    "permissive_license",
     "study_domain",
     "pathogen_or_condition",
+    "ncbi_taxon_id",
     "target_feature",
+    "ontology_id",
+    "ontology_name",
     "metric_type",
     "metric_value",
     "metric_unit",
@@ -41,6 +46,14 @@
       "type": ["string", "null"],
       "description": "Digital Object Identifier of the source publication."
     },
+    "license": {
+      "type": ["string", "null"],
+      "description": "Open-access license of the source article (e.g., CC BY 4.0, CC0 1.0, CC BY-NC 4.0)."
+    },
+    "permissive_license": {
+      "type": ["boolean", "null"],
+      "description": "True if the source article uses a permissive reuse license (e.g., CC BY, CC0); False otherwise."
+    },
     "study_domain": {
       "type": "string",
       "enum": [
@@ -57,10 +70,23 @@
       "minLength": 1,
       "description": "Canonical pathogen species/genus or disease condition (e.g., Escherichia coli, Klebsiella pneumoniae, Dengue virus)."
     },
+    "ncbi_taxon_id": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "description": "NCBI Taxonomy ID for the studied pathogen species/genus (null for non-organism conditions or combined groups)."
+    },
     "target_feature": {
       "type": "string",
       "minLength": 1,
       "description": "Specific antimicrobial agent, resistance gene, viral serotype, clinical outcome, or surveillance marker measured."
+    },
+    "ontology_id": {
+      "type": ["string", "null"],
+      "description": "Standard ontology identifier for the pathogen, condition, or resistance/target term (e.g., DOID:13148, ARO:3000007, CHEBI:100241)."
+    },
+    "ontology_name": {
+      "type": ["string", "null"],
+      "description": "Canonical label corresponding to ontology_id."
     },
     "metric_type": {
       "type": "string",
@@ -98,11 +124,11 @@
     },
     "specimen_or_source": {
       "type": ["string", "null"],
-      "description": "Biological specimen or clinical source (e.g., Blood, Urine, Serum, Mixed clinical isolates)."
+      "description": "Biological specimen or clinical source (e.g., Blood, Urine, Serum, Stool)."
     },
     "population_group": {
       "type": ["string", "null"],
-      "description": "Target human or clinical population (e.g., Hospitalized patients, Pediatric patients, ICU patients)."
+      "description": "Target human or clinical population (e.g., Hospitalized patients, Under-5 children, ICU patients)."
     },
     "assay_or_method": {
       "type": ["string", "null"],

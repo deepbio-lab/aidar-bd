@@ -34,9 +34,10 @@ To ensure scientific datasets from Bangladesh are genuinely usable for statistic
 - Zero placeholder strings (`"N/A"`, `"TBD"`, `"unknown"`, `"mock"`) masquerading as structured values—missing values must be `null`.
 
 ### Dimension 4: Interoperability & Metadata Hygiene (15 points)
-- Persistent paper identifiers (`doi` and/or `pmcid`) present on records.
-- Standardized geographic granularity (Bangladesh administrative division/district) and temporal metadata (`study_period_start_year`, `study_period_end_year`).
-- Explicit unit standardization and controlled-vocabulary alignment.
+- Persistent paper identifiers (`doi` and/or `pmcid`) present on records (3 pts).
+- Explicit open-access reuse metadata (`license` and `permissive_license`) on every record (3 pts).
+- Standardized geographic granularity (Bangladesh administrative division/district) (3 pts) and temporal metadata (`study_period_start_year`, `study_period_end_year`) (3 pts).
+- Authoritative taxonomic or ontology alignment (`ncbi_taxon_id` and/or `ontology_id` + `ontology_name`) verified via NCBI Taxonomy / EMBL-EBI OLS (3 pts).
 
 ### Dimension 5: Documentation & Open Reusability (15 points)
 - Presence of a companion Dataset Card (`DATASET_CARD.md`) documenting scope, limitations, license provenance, and verification summary.

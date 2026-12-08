@@ -3,9 +3,14 @@
     "record_id": "PMC11813092-001",
     "paper_id": "PMC11813092",
     "doi": "10.1371/journal.pntd.0012866",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Zika virus",
+    "ncbi_taxon_id": 64320,
     "target_feature": "ZIKV RNA positivity (all RT-PCR tested febrile cases)",
+    "ontology_id": "DOID:0060478",
+    "ontology_name": "Zika fever",
     "metric_type": "prevalence",
     "metric_value": 3.3,
     "metric_unit": "%",
@@ -122,6 +127,36 @@
           "page_number": 1,
           "target_text": "152 PCR samples",
           "normalized": 152
+        },
+        "license": {
+          "id": "prov-1-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-1-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-1-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "five ZIKV-positive samples (3.3%)",
+          "normalized": 64320
+        },
+        "ontology_id": {
+          "id": "prov-1-ontology_id",
+          "page_number": 1,
+          "target_text": "Zika virus",
+          "normalized": "DOID:0060478"
+        },
+        "ontology_name": {
+          "id": "prov-1-ontology_name",
+          "page_number": 1,
+          "target_text": "Zika virus",
+          "normalized": "Zika fever"
         }
       }
     }
@@ -130,9 +165,14 @@
     "record_id": "PMC11813092-002",
     "paper_id": "PMC11813092",
     "doi": "10.1371/journal.pntd.0012866",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Dengue",
     "pathogen_or_condition": "Dengue virus",
+    "ncbi_taxon_id": 12637,
     "target_feature": "DENV RNA positivity (RT-PCR tested febrile cases)",
+    "ontology_id": "DOID:12205",
+    "ontology_name": "dengue disease",
     "metric_type": "prevalence",
     "metric_value": 50,
     "metric_unit": "count",
@@ -249,6 +289,36 @@
           "page_number": 1,
           "target_text": "RT-PCR was performed on 152 samples",
           "normalized": 152
+        },
+        "license": {
+          "id": "prov-2-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-2-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-2-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "50 as tested PCR-positive for DENV",
+          "normalized": 12637
+        },
+        "ontology_id": {
+          "id": "prov-2-ontology_id",
+          "page_number": 1,
+          "target_text": "dengue",
+          "normalized": "DOID:12205"
+        },
+        "ontology_name": {
+          "id": "prov-2-ontology_name",
+          "page_number": 1,
+          "target_text": "dengue",
+          "normalized": "dengue disease"
         }
       }
     }
@@ -257,9 +327,14 @@
     "record_id": "PMC11813092-003",
     "paper_id": "PMC11813092",
     "doi": "10.1371/journal.pntd.0012866",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Dengue",
     "pathogen_or_condition": "Dengue virus / Zika virus co-infection",
+    "ncbi_taxon_id": null,
     "target_feature": "DENV-ZIKV co-infection among DENV PCR-positive cases",
+    "ontology_id": "DOID:12205",
+    "ontology_name": "dengue disease",
     "metric_type": "prevalence",
     "metric_value": 1,
     "metric_unit": "count",
@@ -376,6 +451,30 @@
           "page_number": 1,
           "target_text": "Among the 50 DENV-positive samples",
           "normalized": 50
+        },
+        "license": {
+          "id": "prov-3-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-3-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ontology_id": {
+          "id": "prov-3-ontology_id",
+          "page_number": 1,
+          "target_text": "dengue",
+          "normalized": "DOID:12205"
+        },
+        "ontology_name": {
+          "id": "prov-3-ontology_name",
+          "page_number": 1,
+          "target_text": "dengue",
+          "normalized": "dengue disease"
         }
       }
     }
@@ -384,9 +483,14 @@
     "record_id": "PMC11813092-004",
     "paper_id": "PMC11813092",
     "doi": "10.1371/journal.pntd.0012866",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Infectious_Disease_Epidemiology",
     "pathogen_or_condition": "Zika virus",
+    "ncbi_taxon_id": 64320,
     "target_feature": "ZIKV mono-infection among DENV PCR-negative febrile cases",
+    "ontology_id": "DOID:0060478",
+    "ontology_name": "Zika fever",
     "metric_type": "prevalence",
     "metric_value": 4,
     "metric_unit": "count",
@@ -503,6 +607,36 @@
           "page_number": 1,
           "target_text": "102 DENV-negative samples",
           "normalized": 102
+        },
+        "license": {
+          "id": "prov-4-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-4-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-4-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "four tested positive for ZIKV",
+          "normalized": 64320
+        },
+        "ontology_id": {
+          "id": "prov-4-ontology_id",
+          "page_number": 1,
+          "target_text": "Zika virus",
+          "normalized": "DOID:0060478"
+        },
+        "ontology_name": {
+          "id": "prov-4-ontology_name",
+          "page_number": 1,
+          "target_text": "Zika virus",
+          "normalized": "Zika fever"
         }
       }
     }
@@ -511,9 +645,14 @@
     "record_id": "PMC11813092-005",
     "paper_id": "PMC11813092",
     "doi": "10.1371/journal.pntd.0012866",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
     "study_domain": "Pathogen_Genomics",
     "pathogen_or_condition": "Zika virus",
+    "ncbi_taxon_id": 64320,
     "target_feature": "Asian sublineage (E-gene phylogeny & complete genome WGS)",
+    "ontology_id": "DOID:0060478",
+    "ontology_name": "Zika fever",
     "metric_type": "serotype_proportion",
     "metric_value": 3,
     "metric_unit": "count",
@@ -630,6 +769,36 @@
           "page_number": 1,
           "target_text": "three Zika strains with Ct values less than 32",
           "normalized": 3
+        },
+        "license": {
+          "id": "prov-5-license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-5-permissive_license",
+          "page_number": 1,
+          "target_text": "https://creativecommons.org/licenses/by/4.0/",
+          "normalized": true
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-5-ncbi_taxon_id",
+          "page_number": 1,
+          "target_text": "All three BD ZIKV strains were closely related to each other and classified under the Asian sublineage",
+          "normalized": 64320
+        },
+        "ontology_id": {
+          "id": "prov-5-ontology_id",
+          "page_number": 1,
+          "target_text": "Zika virus",
+          "normalized": "DOID:0060478"
+        },
+        "ontology_name": {
+          "id": "prov-5-ontology_name",
+          "page_number": 1,
+          "target_text": "Zika virus",
+          "normalized": "Zika fever"
         }
       }
     }

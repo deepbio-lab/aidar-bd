@@ -64,6 +64,25 @@ Scientific teams across Bangladesh generate vital empirical evidence in public h
 AIDaR-BD operates as an open, community-governed research initiative:
 
 - **Steering Committee:** Representatives from biomedical science, computer science/AI, and open-science communities who oversee ethics, licensing compliance, and domain prioritization.
-- **Schema Maintainers:** Domain experts responsible for reviewing schema PRs, controlled vocabularies (e.g., NCBI Taxonomy, WHO pathogen lists, Bangladesh administrative divisions), and unit normalization rules.
-- **Curation Fellows & Reviewers:** Student and researcher contributors who run extraction sprints, verify provenance reports (`rejected_records`, `ungrounded_field_counts`), and sign off on Dataset Cards.
+- **Schema Maintainers:** Domain experts responsible for reviewing schema PRs, controlled vocabularies (e.g., NCBI Taxonomy, DOID/ARO/Crop Ontology, WHO pathogen lists, Bangladesh administrative divisions), and unit normalization rules.
+- **Curation Fellows & Reviewers:** Student and researcher contributors who run extraction sprints, verify provenance reports (`rejected_records`, `ungrounded_field_counts`), build held-out human gold benchmarks, and sign off on Dataset Cards.
 - **Data Ethics & Privacy Guardrail:** All literature-derived datasets must extract **aggregated, published, de-identified findings** from open-access sources with verified licenses (e.g., CC BY, CC0). No patient-identifiable data (PII) is permitted in AIDaR-BD repositories.
+
+---
+
+## 6. Evidence-Based Benchmarking, Cost Economics & Literature-First Discovery
+
+AIDaR-BD's operational methodology is grounded in Google DeepMind's empirical evaluation of agentic curation (*Accurate Scientific Dataset Curation with Gemini*, Willmore et al., Dec 2026):
+
+1. **Programmatic Gold-Standard Benchmarking (SUSL Protocol):**
+   - Rather than relying on LLM auto-raters, each AIDaR-BD domain track establishes a **held-out gold benchmark** of 5–10 open-access Bangladesh papers independently double-curated by two domain fellows.
+   - Both **Human R1 vs. R2 inter-curator agreement** and **Agent vs. Gold** accuracy are evaluated strictly via programmatic 1-to-1 exact/tolerance-matched **Precision, Recall, and F1** using `scripts/evaluate_benchmark.py`.
+   - Discrepancy audits distinguish missed facts (recall gaps) from over-inclusion (precision gaps), turning weeks of manual curation into rapid expert review.
+
+2. **Cost-Tiered Scaling for University Lab Budgets:**
+   - **Small interactive pilots (`<= 10` papers, `<= 100` pages):** Run with `dataset-curator` and automatic per-field deterministic verification (`verify_provenance.py`) to harden schemas and prompts.
+   - **Large multi-paper sprints (`10–200+` papers):** Use **Gemini 4 Neon** (~ \$0.22–\$0.38/paper, 0.61–0.63 multi-paper F1 across 12 scientific benchmarks) as the cost-effective default (~ \$25–\$40 per 100 papers), reserving **Gemini 4 Carbon** (~ \$1.05–\$1.19/paper, 0.65–0.68 F1) for dense, supplement-heavy reference runs.
+
+3. **Literature-First Scientific Discovery Capstones:**
+   - Curated AIDaR-BD datasets are designed to feed directly into downstream computational discovery inside Antigravity (e.g., spatiotemporal AMR trend and hotspot modeling across Bangladesh divisions, genomic resistance determinant mapping, or cross-species candidate gene prioritization for climate-resilient Bangladeshi crops).
+

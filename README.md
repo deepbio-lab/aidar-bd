@@ -16,18 +16,21 @@ aidar-bd/
 │   ├── curation-sop.md                  # End-to-end researcher SOP using DeepMind Science skills
 │   └── capacity-building-curriculum.md  # 4-module hands-on workshop curriculum for BD universities & labs
 ├── schemas/
-│   ├── biomedical_surveillance_v1.schema.json  # Track 1 schema: AMR, dengue, infectious disease & genomics
+│   ├── biomedical_surveillance_v1.schema.json  # Track 1 v1.1 schema (AMR, dengue, genomics + license/taxon/DOID)
+│   ├── discovered_sources.schema.json          # Multi-cohort Boolean search & screening manifest schema
 │   └── provenance.schema.json                  # Sidecar-compatible provenance schema
 ├── templates/
-│   ├── curation_instructions_template.md       # Shared guidelines template for multi-paper subagent runs
+│   ├── curation_instructions_template.md       # Shared guidelines (anti-over-inclusion + forward-fill rules)
 │   └── dataset_card_template.md                # FAIR + provenance Dataset Card template
 ├── scripts/
 │   ├── merge_curation_outputs.py        # Deterministic per-paper merger (preserves `provenance` & audits)
-│   └── validate_and_score.py            # JSON Schema validator, L0–L4 readiness scorer & CSV/JSONL exporter
+│   ├── validate_and_score.py            # JSON Schema validator, L0–L4 readiness scorer & CSV/JSONL exporter
+│   └── evaluate_benchmark.py            # Programmatic 1-to-1 Precision/Recall/F1 & Human R1 vs. R2 evaluator
 ├── pilots/
 │   └── track1_biomedical_amr_dengue/
 │       ├── DATASET_CARD.md              # Full dataset card, source licenses & verification audit
 │       ├── curation_instructions.md     # Pilot 1 curation specification
+│       ├── discovered_sources.json      # Multi-cohort Europe PMC search & inclusion/exclusion manifest
 │       ├── readiness_report.json        # Automated 100-point readiness assessment
 │       ├── dataset.csv                  # ML-ready tabular export
 │       └── dataset.jsonl                # Line-delimited JSON export with full provenance
@@ -76,6 +79,11 @@ uv run scripts/validate_and_score.py \
   --report-out pilots/track1_biomedical_amr_dengue/readiness_report.json \
   --export-csv pilots/track1_biomedical_amr_dengue/dataset.csv \
   --export-jsonl pilots/track1_biomedical_amr_dengue/dataset.jsonl
+
+# 3. Evaluate agentic curation or human inter-curator agreement (programmatic 1-to-1 F1)
+uv run scripts/evaluate_benchmark.py \
+  --gold curation_outputs/aidar_bd_pilot1_biomedical.json \
+  --pred pilots/track1_biomedical_amr_dengue/dataset.csv
 ```
 
 ---
