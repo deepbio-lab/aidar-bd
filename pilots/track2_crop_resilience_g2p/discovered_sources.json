@@ -1,0 +1,120 @@
+{
+  "pilot_name": "track2_crop_resilience_g2p",
+  "created_date": "2026-12-09",
+  "databases_queried": ["OpenAlex (is_oa:true, type:article, 2018-2026)"],
+  "search_cohorts": [
+    {
+      "cohort_id": "Cohort_A_BD_Rice_Salinity_QTL_GWAS",
+      "name": "Bangladeshi rice landraces salinity tolerance QTL & GWAS",
+      "database": "OpenAlex",
+      "query": "title_and_abstract.search:(\"Bangladesh\" OR \"Bangladeshi\") AND (\"rice\" OR \"Oryza sativa\") AND (\"salinity\" OR \"salt\") AND (\"QTL\" OR \"GWAS\"),is_oa:true,type:article,publication_year:2018-2026",
+      "hit_count": 20
+    },
+    {
+      "cohort_id": "Cohort_B_BD_Wheat_Blast_GWAS_QTL",
+      "name": "Bangladesh wheat blast resistance GWAS & QTL mapping",
+      "database": "OpenAlex",
+      "query": "title_and_abstract.search:(\"Bangladesh\" OR \"Bangladeshi\") AND (\"wheat blast\") AND (\"GWAS\" OR \"QTL\" OR \"association mapping\"),is_oa:true,type:article,publication_year:2018-2026",
+      "hit_count": 6
+    },
+    {
+      "cohort_id": "Cohort_C_BD_Jute_Genomics",
+      "name": "Bangladesh Corchorus / jute genomics, GWAS, QTL & salinity",
+      "database": "OpenAlex",
+      "query": "title_and_abstract.search:(\"Corchorus\" OR \"jute\") AND (\"GWAS\" OR \"QTL\" OR \"salinity\" OR \"transcriptome\") AND (\"Bangladesh\" OR \"olitorius\" OR \"capsularis\"),is_oa:true,type:article,publication_year:2018-2026",
+      "hit_count": 43
+    }
+  ],
+  "sources": [
+    {
+      "paper_id": "PMC6692794",
+      "pmcid": "PMC6692794",
+      "pmid": null,
+      "doi": "10.1186/s12284-019-0319-5",
+      "title": "Assessing trait contribution and mapping novel QTL for salinity tolerance using the Bangladeshi rice landrace Capsule",
+      "pub_year": 2019,
+      "journal": "Rice",
+      "url": "https://doi.org/10.1186/s12284-019-0319-5",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_A_BD_Rice_Salinity_QTL_GWAS"],
+      "decision": "include",
+      "reason": "Primary QTL mapping study of the Bangladeshi coastal rice landrace Capsule under salinity stress; CC BY 4.0 with full text & supplements."
+    },
+    {
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "pmid": null,
+      "doi": "10.1038/s41598-022-21737-9",
+      "title": "Salt tolerance QTLs of an endemic rice landrace, Horkuch at seedling and reproductive stages",
+      "pub_year": 2022,
+      "journal": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-022-21737-9",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_A_BD_Rice_Salinity_QTL_GWAS"],
+      "decision": "include",
+      "reason": "Primary seedling & reproductive stage QTL mapping of the endemic Bangladeshi coastal rice landrace Horkuch; CC BY 4.0."
+    },
+    {
+      "paper_id": "PMC7532450",
+      "pmcid": "PMC7532450",
+      "pmid": null,
+      "doi": "10.1038/s41598-020-72735-8",
+      "title": "Genome-wide association mapping for wheat blast resistance in CIMMYT’s international screening nurseries evaluated in Bolivia and Bangladesh",
+      "pub_year": 2020,
+      "journal": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-020-72735-8",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_B_BD_Wheat_Blast_GWAS_QTL"],
+      "decision": "include",
+      "reason": "Primary GWAS for wheat blast resistance with Jashore, Bangladesh field evaluations; CC BY 4.0."
+    },
+    {
+      "paper_id": "10.1002/csc2.20418",
+      "pmcid": null,
+      "pmid": null,
+      "doi": "10.1002/csc2.20418",
+      "title": "Crop Science special issue: Adapting agriculture to climate change: A walk on the wild side",
+      "pub_year": 2020,
+      "journal": "Crop Science",
+      "url": "https://doi.org/10.1002/csc2.20418",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_A_BD_Rice_Salinity_QTL_GWAS"],
+      "decision": "exclude",
+      "reason": "Editorial/special-issue overview without primary Bangladesh QTL/GWAS mapping tables."
+    },
+    {
+      "paper_id": "PMC9569796",
+      "pmcid": "PMC9569796",
+      "pmid": null,
+      "doi": "10.3390/ijms231911376",
+      "title": "Mapping QTLs for Reproductive Stage Salinity Tolerance in Rice Using a Cross between Hasawi and BRRI dhan28",
+      "pub_year": 2022,
+      "journal": "International Journal of Molecular Sciences",
+      "url": "https://doi.org/10.3390/ijms231911376",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_A_BD_Rice_Salinity_QTL_GWAS"],
+      "decision": "exclude",
+      "reason": "Strong candidate deferred to Wave 2 (50–150 paper scaling sprint); Pilot 2 caps at 3 primary papers for interactive provenance verification."
+    },
+    {
+      "paper_id": "PMC8541789",
+      "pmcid": "PMC8541789",
+      "pmid": null,
+      "doi": "10.1111/pbi.13652",
+      "title": "Reference genomes of the two cultivated jute species",
+      "pub_year": 2021,
+      "journal": "Plant Biotechnology Journal",
+      "url": "https://doi.org/10.1111/pbi.13652",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_C_BD_Jute_Genomics"],
+      "decision": "exclude",
+      "reason": "Reference genome assembly resource (essential for downstream cross-species synteny mapping in Phase 4, not a stress QTL/GWAS association paper)."
+    }
+  ]
+}

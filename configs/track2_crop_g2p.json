@@ -1,0 +1,21 @@
+{
+  "track_id": "track2_crop_resilience_g2p",
+  "title": "AIDaR-BD Track 2: BD-CropResilience-G2P (Rice Salinity & Wheat Blast)",
+  "paper_ids_file": "paper_ids_track2.txt",
+  "schema_file": "schemas/crop_g2p_v1.schema.json",
+  "discovered_sources_schema": "schemas/discovered_sources.schema.json",
+  "discovered_sources_file": "pilots/track2_crop_resilience_g2p/discovered_sources.json",
+  "dataset_card_file": "pilots/track2_crop_resilience_g2p/DATASET_CARD.md",
+  "extract_script": "pilots/track2_crop_resilience_g2p/extract_pilot.py",
+  "curation_outputs_dir": "curation_outputs",
+  "merged_output": "curation_outputs/aidar_bd_pilot2_crop_g2p.json",
+  "pilot_dir": "pilots/track2_crop_resilience_g2p",
+  "ml_ready_dir": "pilots/track2_crop_resilience_g2p/ml_ready",
+  "readiness_report": "pilots/track2_crop_resilience_g2p/readiness_report.json",
+  "export_csv": "pilots/track2_crop_resilience_g2p/dataset.csv",
+  "export_jsonl": "pilots/track2_crop_resilience_g2p/dataset.jsonl",
+  "split_group_fields": ["chromosome", "paper_id"],
+  "dedup_key_fields": ["species", "chromosome", "marker_name", "locus_or_qtl_name", "trait_name"],
+  "benchmark_match_fields": ["paper_id", "species", "trait_name", "chromosome", "marker_name", "locus_or_qtl_name", "pve_pct"],
+  "seed": 42
+}

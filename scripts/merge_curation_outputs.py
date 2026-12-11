@@ -34,6 +34,12 @@ def main() -> None:
     parser.add_argument("--input-dir", required=True, type=Path, help="Directory with per-paper .json files.")
     parser.add_argument("--output", required=True, type=Path, help="Merged output JSON file path.")
     parser.add_argument(
+        "--paper-ids",
+        type=Path,
+        default=None,
+        help="Optional newline-delimited paper_ids.txt file to restrict which per-paper JSON files are merged.",
+    )
+    parser.add_argument(
         "--summary-out",
         type=Path,
         default=None,
@@ -49,10 +55,19 @@ def main() -> None:
         else output_path.with_suffix(".verification_summary.json")
     )
 
+    allowed_ids: set[str] | None = None
+    if args.paper_ids is not None:
+        allowed_ids = {
+            line.strip()
+            for line in args.paper_ids.read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.strip().startswith("#")
+        }
+
     merged: list[dict[str, Any]] = []
     source_files: list[str] = []
     per_paper_counts: dict[str, int] = {}
 
+    seen_ids: set[str] = set()
     for json_file in sorted(input_dir.glob("*.json")):
         name = json_file.name
         if (
@@ -61,7 +76,10 @@ def main() -> None:
             or name.endswith(".raw.json")
             or name.endswith(".verification_report.json")
             or name.endswith(".verification_summary.json")
+            or name.startswith("aidar_bd_")
         ):
+            continue
+        if allowed_ids is not None and json_file.stem not in allowed_ids:
             continue
 
         records = load_records(json_file)
@@ -69,6 +87,11 @@ def main() -> None:
         for rec in records:
             if not isinstance(rec, dict) or "provenance" not in rec:
                 raise ValueError(f"Record missing mandatory 'provenance' in {json_file}")
+            rid = rec.get("record_id")
+            if rid is not None:
+                if rid in seen_ids:
+                    raise ValueError(f"Duplicate record_id {rid!r} detected in {json_file}")
+                seen_ids.add(rid)
             merged.append(rec)
 
         source_files.append(name)
@@ -81,8 +104,10 @@ def main() -> None:
     paper_reports: dict[str, Any] = {}
 
     for report_file in sorted(input_dir.glob("*.verification_report.json")):
-        rep = json.loads(report_file.read_text(encoding="utf-8"))
         paper_key = report_file.name.replace(".json.verification_report.json", "")
+        if allowed_ids is not None and paper_key not in allowed_ids:
+            continue
+        rep = json.loads(report_file.read_text(encoding="utf-8"))
         verified_n = int(rep.get("verified_records", 0))
         rejected_n = int(rep.get("rejected_records", 0))
         ungrounded = rep.get("ungrounded_field_counts", {}) or {}
@@ -100,8 +125,13 @@ def main() -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(json.dumps(merged, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
+    try:
+        rel_out = output_path.relative_to(Path.cwd().resolve()).as_posix()
+    except ValueError:
+        rel_out = args.output.as_posix()
+
     summary = {
-        "merged_output": str(output_path),
+        "merged_output": rel_out,
         "source_files": source_files,
         "total_records": len(merged),
         "per_paper_record_counts": per_paper_counts,

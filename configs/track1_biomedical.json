@@ -1,0 +1,21 @@
+{
+  "track_id": "track1_biomedical_amr_dengue",
+  "title": "AIDaR-BD Track 1: Public Health & Biomedical Surveillance (AMR & Arbovirus)",
+  "paper_ids_file": "paper_ids.txt",
+  "schema_file": "schemas/biomedical_surveillance_v1.schema.json",
+  "discovered_sources_schema": "schemas/discovered_sources.schema.json",
+  "discovered_sources_file": "pilots/track1_biomedical_amr_dengue/discovered_sources.json",
+  "dataset_card_file": "pilots/track1_biomedical_amr_dengue/DATASET_CARD.md",
+  "extract_script": "pilots/track1_biomedical_amr_dengue/extract_pilot.py",
+  "curation_outputs_dir": "curation_outputs",
+  "merged_output": "curation_outputs/aidar_bd_pilot1_biomedical.json",
+  "pilot_dir": "pilots/track1_biomedical_amr_dengue",
+  "ml_ready_dir": "pilots/track1_biomedical_amr_dengue/ml_ready",
+  "readiness_report": "pilots/track1_biomedical_amr_dengue/readiness_report.json",
+  "export_csv": "pilots/track1_biomedical_amr_dengue/dataset.csv",
+  "export_jsonl": "pilots/track1_biomedical_amr_dengue/dataset.jsonl",
+  "split_group_fields": ["paper_id", "pathogen_or_condition"],
+  "dedup_key_fields": ["paper_id", "pathogen_or_condition", "target_feature", "metric_type", "bangladesh_division", "study_period_start_year", "study_period_end_year"],
+  "benchmark_match_fields": ["paper_id", "pathogen_or_condition", "target_feature", "metric_type", "metric_value", "bangladesh_division"],
+  "seed": 42
+}

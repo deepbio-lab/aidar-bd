@@ -97,11 +97,11 @@ def norm_text(value: Any) -> str:
 
 
 def field_matches(a: Any, b: Any, *, rel_tol: float, abs_tol: float) -> bool:
-    if a is None and b is None:
+    a_empty = a is None or (isinstance(a, str) and a.strip() == "")
+    b_empty = b is None or (isinstance(b, str) and b.strip() == "")
+    if a_empty and b_empty:
         return True
-    if a == "" and b == "":
-        return True
-    if a is None or b is None or a == "" or b == "":
+    if a_empty or b_empty:
         return False
 
     if isinstance(a, bool) or isinstance(b, bool):

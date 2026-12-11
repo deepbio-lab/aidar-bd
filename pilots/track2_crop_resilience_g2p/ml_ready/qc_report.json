@@ -1,0 +1,67 @@
+{
+  "dataset_path": "curation_outputs/aidar_bd_pilot2_crop_g2p.json",
+  "schema_path": "schemas/crop_g2p_v1.schema.json",
+  "seed": 42,
+  "total_observations": 337,
+  "unique_entities": 80,
+  "redundancy_ratio": 0.7626,
+  "split_group_fields": [
+    "chromosome",
+    "paper_id"
+  ],
+  "dedup_key_fields": [
+    "species",
+    "chromosome",
+    "marker_name",
+    "locus_or_qtl_name",
+    "trait_name"
+  ],
+  "split_row_counts": {
+    "train": 271,
+    "val": 33,
+    "test": 33
+  },
+  "split_group_counts": {
+    "train": 1,
+    "val": 8,
+    "test": 10
+  },
+  "group_overlap_count": 0,
+  "leakage_free_verified": true,
+  "heterogeneity_warnings": [
+    "Multiple genome_assembly values present: ['IRGSP (Nipponbare)', 'IWGSC RefSeq v1.0 (Chinese Spring)', 'Nipponbare (Phytozome v9)'] (lift over per species before cross-study coordinate joins)."
+  ],
+  "column_missingness": {
+    "record_id": 0.0,
+    "paper_id": 0.0,
+    "doi": 0.0,
+    "license": 0.0,
+    "permissive_license": 0.0,
+    "species": 0.0,
+    "common_name": 0.0,
+    "ncbi_taxon_id": 0.0,
+    "germplasm_or_population": 0.0,
+    "population_type": 0.0,
+    "population_size": 0.0,
+    "stress_category": 0.0,
+    "stress_condition": 0.0,
+    "association_type": 0.0,
+    "trait_name": 0.0,
+    "crop_ontology_id": 0.0178,
+    "crop_ontology_name": 0.0178,
+    "locus_or_qtl_name": 0.0772,
+    "gene_id": 1.0,
+    "gene_symbol": 1.0,
+    "marker_name": 0.0415,
+    "genome_assembly": 0.0,
+    "chromosome": 0.0,
+    "position_cm": 0.8783,
+    "physical_pos_mb": 0.0801,
+    "lod_score": 0.8783,
+    "p_value": 0.1217,
+    "pve_pct": 0.0,
+    "additive_effect": 0.0,
+    "location_site": 0.0,
+    "notes": 0.0
+  }
+}

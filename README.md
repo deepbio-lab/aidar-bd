@@ -17,29 +17,34 @@ aidar-bd/
 │   └── capacity-building-curriculum.md  # 4-module hands-on workshop curriculum for BD universities & labs
 ├── schemas/
 │   ├── biomedical_surveillance_v1.schema.json  # Track 1 v1.1 schema (AMR, dengue, genomics + license/taxon/DOID)
+│   ├── crop_g2p_v1.schema.json                 # Track 2 BioFM schema (Bangladesh crop QTL/GWAS + genome bridge + TO)
 │   ├── discovered_sources.schema.json          # Multi-cohort Boolean search & screening manifest schema
 │   └── provenance.schema.json                  # Sidecar-compatible provenance schema
 ├── templates/
 │   ├── curation_instructions_template.md       # Shared guidelines (anti-over-inclusion + forward-fill rules)
 │   └── dataset_card_template.md                # FAIR + provenance Dataset Card template
+├── configs/
+│   ├── track1_biomedical.json                  # Declarative pipeline config for Track 1
+│   └── track2_crop_g2p.json                    # Declarative pipeline config for Track 2
 ├── scripts/
-│   ├── merge_curation_outputs.py        # Deterministic per-paper merger (preserves `provenance` & audits)
-│   ├── validate_and_score.py            # JSON Schema validator, L0–L4 readiness scorer & CSV/JSONL exporter
-│   └── evaluate_benchmark.py            # Programmatic 1-to-1 Precision/Recall/F1 & Human R1 vs. R2 evaluator
+│   ├── run_pipeline.py                         # Single-command 6-stage reproducible pipeline orchestrator
+│   ├── normalize_provenance_paths.py           # Enforces portable repo-relative POSIX provenance paths
+│   ├── merge_curation_outputs.py               # Deterministic per-paper merger + duplicate record_id check
+│   ├── prepare_ml_dataset.py                   # Deduplication QC, leakage-free group splits, Parquet & SHA-256
+│   ├── validate_and_score.py                   # Strict v2.0 JSON Schema + L0–L4 readiness scorer
+│   └── evaluate_benchmark.py                   # Programmatic 1-to-1 Precision/Recall/F1 & Human R1 vs. R2 evaluator
+├── tests/
+│   └── test_pipeline.py                        # Automated pytest suite (schemas, portability, zero-leakage, F1)
+├── .github/workflows/ci.yml                    # Automated CI running both pipelines & pytest on every PR
 ├── pilots/
-│   └── track1_biomedical_amr_dengue/
-│       ├── DATASET_CARD.md              # Full dataset card, source licenses & verification audit
-│       ├── curation_instructions.md     # Pilot 1 curation specification
-│       ├── discovered_sources.json      # Multi-cohort Europe PMC search & inclusion/exclusion manifest
-│       ├── readiness_report.json        # Automated 100-point readiness assessment
-│       ├── dataset.csv                  # ML-ready tabular export
-│       └── dataset.jsonl                # Line-delimited JSON export with full provenance
+│   ├── track1_biomedical_amr_dengue/           # Pilot 1: 60 verified AMR & arbovirus records (L4, 100/100)
+│   └── track2_crop_resilience_g2p/             # Pilot 2: 337 verified rice salinity & wheat blast QTL/GWAS records (L4, 100/100)
 ├── curation_outputs/
-│   ├── aidar_bd_pilot1_biomedical.json  # Merged 60-record verified Pilot 1 dataset
-│   ├── PMC9477272.json                  # Verified per-paper output (25/25)
-│   ├── PMC9678309.json                  # Verified per-paper output (30/30)
-│   └── PMC11813092.json                 # Verified per-paper output (5/5)
-└── paper_ids.txt                        # Pilot 1 PMCID list for Curated Dataset Viewer tracking
+│   ├── aidar_bd_pilot1_biomedical.json         # Merged Pilot 1 verified dataset (60/60)
+│   ├── aidar_bd_pilot2_crop_g2p.json           # Merged Pilot 2 verified dataset (337/337)
+│   └── <PMCID>.json                            # Per-paper verified outputs + .verification_report.json
+├── paper_ids.txt                               # Pilot 1 PMCID list
+└── paper_ids_track2.txt                        # Pilot 2 PMCID list
 ```
 
 ---
@@ -60,30 +65,32 @@ See [pilots/track1_biomedical_amr_dengue/DATASET_CARD.md](pilots/track1_biomedic
 
 ---
 
-## Quickstart (Reproduce Validation & Scoring)
+## Track 2 Pilot Summary (`BD-CropResilience-G2P` — DeepBio BioFM Wave 1)
+
+Pilot 2 curates **337 quantitative crop genotype-to-phenotype records** (QTL & GWAS) across **3 CC BY 4.0 open-access studies** discovered via OpenAlex and retrieved with full PDFs and supplementary Excel workbooks via `paper-finder`:
+
+| Metric | Pilot 2 Result |
+| :--- | :--- |
+| **AIDaR-BD Readiness Level** | **L4 — Benchmark & Discovery Ready** (`100.0 / 100`) |
+| **Source Publications** | 3 open-access papers (`PMC6692794` *Capsule* rice, `PMC9569374` *Horkuch* rice, `PMC7532450` Jashore wheat blast GWAS) |
+| **Verified / Rejected Records** | `337 / 337` verified (`0` rejected across PDF Table 3 bounding boxes & Excel Table S2/S5/S6 cells) |
+| **Schema Conformance** | `337 / 337` valid against `crop_g2p_v1.schema.json` (with `NCBITaxon` + Plant Trait Ontology `TO:` IDs) |
+
+See [pilots/track2_crop_resilience_g2p/DATASET_CARD.md](pilots/track2_crop_resilience_g2p/DATASET_CARD.md) for full citations, open-access licenses, and audit details.
+
+---
+
+## Quickstart (One-Command Reproducible Pipeline & Tests)
 
 Requires [`uv`](https://docs.astral.sh/uv/) (Python >= 3.10).
 
 ```bash
-# 1. Merge verified per-paper outputs while preserving `provenance`
-uv run scripts/merge_curation_outputs.py \
-  --input-dir curation_outputs \
-  --output curation_outputs/aidar_bd_pilot1_biomedical.json
+# Run the full 6-stage reproducible pipeline (Manifest -> Portability -> Merge -> Leakage-Free Splits/Parquet/SHA-256 -> Strict v2.0 L4 Score -> JSON/CSV F1 Check)
+uv run scripts/run_pipeline.py --config configs/track1_biomedical.json
+uv run scripts/run_pipeline.py --config configs/track2_crop_g2p.json
 
-# 2. Validate JSON Schema, compute AIDaR-BD L0–L4 readiness score, and export CSV/JSONL
-uv run scripts/validate_and_score.py \
-  --dataset curation_outputs/aidar_bd_pilot1_biomedical.json \
-  --schema schemas/biomedical_surveillance_v1.schema.json \
-  --verification-dir curation_outputs \
-  --dataset-card pilots/track1_biomedical_amr_dengue/DATASET_CARD.md \
-  --report-out pilots/track1_biomedical_amr_dengue/readiness_report.json \
-  --export-csv pilots/track1_biomedical_amr_dengue/dataset.csv \
-  --export-jsonl pilots/track1_biomedical_amr_dengue/dataset.jsonl
-
-# 3. Evaluate agentic curation or human inter-curator agreement (programmatic 1-to-1 F1)
-uv run scripts/evaluate_benchmark.py \
-  --gold curation_outputs/aidar_bd_pilot1_biomedical.json \
-  --pred pilots/track1_biomedical_amr_dengue/dataset.csv
+# Run the automated regression & zero-leakage test suite
+uv run --with pytest --with pandas --with pyarrow --with jsonschema pytest -v tests/test_pipeline.py
 ```
 
 ---

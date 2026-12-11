@@ -1,0 +1,6522 @@
+[
+  {
+    "record_id": "PMC9569374-001",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 202,
+    "stress_category": "salinity",
+    "stress_condition": "Seedling stage (6-12 dS/m NaCl hydroponic)",
+    "association_type": "QTL",
+    "trait_name": "Shoot length",
+    "crop_ontology_id": null,
+    "crop_ontology_name": null,
+    "locus_or_qtl_name": "qSL.1@183",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr1",
+    "position_cm": 183.0,
+    "physical_pos_mb": 38.391,
+    "lod_score": 13.42,
+    "p_value": null,
+    "pve_pct": 20.4,
+    "additive_effect": 3.1067,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 175.11-190.57 cM; Positive allele: Horkuch; QTL*Cyto %Var: NA.",
+    "provenance": {
+      "id": "prov-PMC9569374-001",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 3
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-1-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-1-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-1-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-1-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-1-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-1-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-1-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-1-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-1-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3412,
+            "width": 0.1858,
+            "height": 0.0212
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3412,
+              "width": 0.1858,
+              "height": 0.0212
+            }
+          ],
+          "target_text": "137 families from the IR29",
+          "normalized": 202
+        },
+        "stress_category": {
+          "id": "prov-1-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-1-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.547,
+            "y": 0.3674,
+            "width": 0.1556,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.547,
+              "y": 0.3674,
+              "width": 0.1556,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Salinity stress of 6 dS/m",
+          "normalized": "Seedling stage (6-12 dS/m NaCl hydroponic)"
+        },
+        "association_type": {
+          "id": "prov-1-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-1-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-1-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-1-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A3"
+            }
+          },
+          "target_text": "SL",
+          "normalized": "Shoot length"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-1-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B3"
+            }
+          },
+          "target_text": "qSL.1@183"
+        },
+        "chromosome": {
+          "id": "prov-1-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C3"
+            }
+          },
+          "target_text": "1",
+          "normalized": "Chr1"
+        },
+        "position_cm": {
+          "id": "prov-1-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D3"
+            }
+          },
+          "target_text": "183",
+          "normalized": 183.0
+        },
+        "lod_score": {
+          "id": "prov-1-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E3"
+            }
+          },
+          "target_text": "13.42",
+          "normalized": 13.42
+        },
+        "pve_pct": {
+          "id": "prov-1-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H3"
+            }
+          },
+          "target_text": "20.4",
+          "normalized": 20.4
+        },
+        "additive_effect": {
+          "id": "prov-1-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J3"
+            }
+          },
+          "target_text": "3.1067 ( 0.3926)",
+          "normalized": 3.1067
+        },
+        "physical_pos_mb": {
+          "id": "prov-1-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 4,
+            "cell_coordinates": {
+              "Position_1": "E4"
+            }
+          },
+          "target_text": "38391033",
+          "normalized": 38.391
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-002",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 202,
+    "stress_category": "salinity",
+    "stress_condition": "Seedling stage (6-12 dS/m NaCl hydroponic)",
+    "association_type": "QTL",
+    "trait_name": "Shoot length",
+    "crop_ontology_id": null,
+    "crop_ontology_name": null,
+    "locus_or_qtl_name": "qSL.3@218",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr3",
+    "position_cm": 218.0,
+    "physical_pos_mb": 32.57,
+    "lod_score": 4.82,
+    "p_value": null,
+    "pve_pct": 7.3,
+    "additive_effect": 1.7004,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 212.12-236.45 cM; Positive allele: Horkuch; QTL*Cyto %Var: NA.",
+    "provenance": {
+      "id": "prov-PMC9569374-002",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 4
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-2-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-2-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-2-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-2-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-2-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-2-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-2-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-2-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-2-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3412,
+            "width": 0.1858,
+            "height": 0.0212
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3412,
+              "width": 0.1858,
+              "height": 0.0212
+            }
+          ],
+          "target_text": "137 families from the IR29",
+          "normalized": 202
+        },
+        "stress_category": {
+          "id": "prov-2-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-2-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.547,
+            "y": 0.3674,
+            "width": 0.1556,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.547,
+              "y": 0.3674,
+              "width": 0.1556,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Salinity stress of 6 dS/m",
+          "normalized": "Seedling stage (6-12 dS/m NaCl hydroponic)"
+        },
+        "association_type": {
+          "id": "prov-2-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-2-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-2-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-2-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A4"
+            }
+          },
+          "target_text": "SL",
+          "normalized": "Shoot length"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-2-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B4"
+            }
+          },
+          "target_text": "qSL.3@218"
+        },
+        "chromosome": {
+          "id": "prov-2-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C4"
+            }
+          },
+          "target_text": "3",
+          "normalized": "Chr3"
+        },
+        "position_cm": {
+          "id": "prov-2-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D4"
+            }
+          },
+          "target_text": "218",
+          "normalized": 218.0
+        },
+        "lod_score": {
+          "id": "prov-2-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E4"
+            }
+          },
+          "target_text": "4.82",
+          "normalized": 4.82
+        },
+        "pve_pct": {
+          "id": "prov-2-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H4"
+            }
+          },
+          "target_text": "7.3",
+          "normalized": 7.3
+        },
+        "additive_effect": {
+          "id": "prov-2-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J4"
+            }
+          },
+          "target_text": "1.7004 (0.3762)",
+          "normalized": 1.7004
+        },
+        "physical_pos_mb": {
+          "id": "prov-2-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 5,
+            "cell_coordinates": {
+              "Position_1": "E5"
+            }
+          },
+          "target_text": "32569541",
+          "normalized": 32.57
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-003",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 202,
+    "stress_category": "salinity",
+    "stress_condition": "Seedling stage (6-12 dS/m NaCl hydroponic)",
+    "association_type": "QTL",
+    "trait_name": "Shoot length",
+    "crop_ontology_id": null,
+    "crop_ontology_name": null,
+    "locus_or_qtl_name": "qSL.5@160",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr5",
+    "position_cm": 160.43,
+    "physical_pos_mb": 28.146,
+    "lod_score": 3.83,
+    "p_value": null,
+    "pve_pct": 5.5,
+    "additive_effect": 1.4068,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 102.86-170.27 cM; Positive allele: Horkuch; QTL*Cyto %Var: NA.",
+    "provenance": {
+      "id": "prov-PMC9569374-003",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 5
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-3-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-3-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-3-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-3-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-3-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-3-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-3-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-3-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-3-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3412,
+            "width": 0.1858,
+            "height": 0.0212
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3412,
+              "width": 0.1858,
+              "height": 0.0212
+            }
+          ],
+          "target_text": "137 families from the IR29",
+          "normalized": 202
+        },
+        "stress_category": {
+          "id": "prov-3-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-3-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.547,
+            "y": 0.3674,
+            "width": 0.1556,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.547,
+              "y": 0.3674,
+              "width": 0.1556,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Salinity stress of 6 dS/m",
+          "normalized": "Seedling stage (6-12 dS/m NaCl hydroponic)"
+        },
+        "association_type": {
+          "id": "prov-3-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-3-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-3-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-3-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A5"
+            }
+          },
+          "target_text": "SL",
+          "normalized": "Shoot length"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-3-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B5"
+            }
+          },
+          "target_text": "qSL.5@160"
+        },
+        "chromosome": {
+          "id": "prov-3-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C5"
+            }
+          },
+          "target_text": "5",
+          "normalized": "Chr5"
+        },
+        "position_cm": {
+          "id": "prov-3-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D5"
+            }
+          },
+          "target_text": "160.43",
+          "normalized": 160.43
+        },
+        "lod_score": {
+          "id": "prov-3-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E5"
+            }
+          },
+          "target_text": "3.83",
+          "normalized": 3.83
+        },
+        "pve_pct": {
+          "id": "prov-3-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H5"
+            }
+          },
+          "target_text": "5.5",
+          "normalized": 5.5
+        },
+        "additive_effect": {
+          "id": "prov-3-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J5"
+            }
+          },
+          "target_text": "1.4068 (0.3644 )",
+          "normalized": 1.4068
+        },
+        "physical_pos_mb": {
+          "id": "prov-3-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 6,
+            "cell_coordinates": {
+              "Position_1": "E6"
+            }
+          },
+          "target_text": "28146383",
+          "normalized": 28.146
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-004",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 202,
+    "stress_category": "salinity",
+    "stress_condition": "Seedling stage (6-12 dS/m NaCl hydroponic)",
+    "association_type": "QTL",
+    "trait_name": "Root length",
+    "crop_ontology_id": "TO:0000227",
+    "crop_ontology_name": "root length",
+    "locus_or_qtl_name": "qRL.2@167",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr2",
+    "position_cm": 167.0,
+    "physical_pos_mb": 27.144,
+    "lod_score": 10.67,
+    "p_value": null,
+    "pve_pct": 20.0,
+    "additive_effect": 1.3473,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 161.14-176.67 cM; Positive allele: Horkuch; QTL*Cyto %Var: NA.",
+    "provenance": {
+      "id": "prov-PMC9569374-004",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 6
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-4-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-4-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-4-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-4-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-4-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-4-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-4-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-4-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-4-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3412,
+            "width": 0.1858,
+            "height": 0.0212
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3412,
+              "width": 0.1858,
+              "height": 0.0212
+            }
+          ],
+          "target_text": "137 families from the IR29",
+          "normalized": 202
+        },
+        "stress_category": {
+          "id": "prov-4-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-4-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.547,
+            "y": 0.3674,
+            "width": 0.1556,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.547,
+              "y": 0.3674,
+              "width": 0.1556,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Salinity stress of 6 dS/m",
+          "normalized": "Seedling stage (6-12 dS/m NaCl hydroponic)"
+        },
+        "association_type": {
+          "id": "prov-4-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-4-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-4-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-4-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A6"
+            }
+          },
+          "target_text": "RL",
+          "normalized": "Root length"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-4-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B6"
+            }
+          },
+          "target_text": "qRL.2@167"
+        },
+        "chromosome": {
+          "id": "prov-4-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C6"
+            }
+          },
+          "target_text": "2",
+          "normalized": "Chr2"
+        },
+        "position_cm": {
+          "id": "prov-4-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D6"
+            }
+          },
+          "target_text": "167",
+          "normalized": 167.0
+        },
+        "lod_score": {
+          "id": "prov-4-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E6"
+            }
+          },
+          "target_text": "10.67",
+          "normalized": 10.67
+        },
+        "pve_pct": {
+          "id": "prov-4-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H6"
+            }
+          },
+          "target_text": "20",
+          "normalized": 20.0
+        },
+        "additive_effect": {
+          "id": "prov-4-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J6"
+            }
+          },
+          "target_text": "1.3473  (0.1958)",
+          "normalized": 1.3473
+        },
+        "crop_ontology_id": {
+          "id": "prov-4-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A6"
+            }
+          },
+          "target_text": "RL",
+          "normalized": "TO:0000227"
+        },
+        "crop_ontology_name": {
+          "id": "prov-4-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A6"
+            }
+          },
+          "target_text": "RL",
+          "normalized": "root length"
+        },
+        "physical_pos_mb": {
+          "id": "prov-4-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 7,
+            "cell_coordinates": {
+              "Position_1": "E7"
+            }
+          },
+          "target_text": "27144285",
+          "normalized": 27.144
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-005",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 202,
+    "stress_category": "salinity",
+    "stress_condition": "Seedling stage (6-12 dS/m NaCl hydroponic)",
+    "association_type": "QTL",
+    "trait_name": "Leaf total potassium (TK)",
+    "crop_ontology_id": "TO:0000513",
+    "crop_ontology_name": "potassium concentration",
+    "locus_or_qtl_name": "qTK.2@45* Cyto",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr2",
+    "position_cm": 45.0,
+    "physical_pos_mb": 3.848,
+    "lod_score": 6.11,
+    "p_value": null,
+    "pve_pct": 2.42,
+    "additive_effect": 0.02009,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 24.05-66.99 cM; Positive allele: Horkuch†; QTL*Cyto %Var: 2.3.",
+    "provenance": {
+      "id": "prov-PMC9569374-005",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 7
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-5-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-5-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-5-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-5-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-5-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-5-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-5-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-5-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-5-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3412,
+            "width": 0.1858,
+            "height": 0.0212
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3412,
+              "width": 0.1858,
+              "height": 0.0212
+            }
+          ],
+          "target_text": "137 families from the IR29",
+          "normalized": 202
+        },
+        "stress_category": {
+          "id": "prov-5-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-5-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.547,
+            "y": 0.3674,
+            "width": 0.1556,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.547,
+              "y": 0.3674,
+              "width": 0.1556,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Salinity stress of 6 dS/m",
+          "normalized": "Seedling stage (6-12 dS/m NaCl hydroponic)"
+        },
+        "association_type": {
+          "id": "prov-5-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-5-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-5-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-5-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A7"
+            }
+          },
+          "target_text": "TK",
+          "normalized": "Leaf total potassium (TK)"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-5-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B7"
+            }
+          },
+          "target_text": "qTK.2@45* Cyto"
+        },
+        "chromosome": {
+          "id": "prov-5-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C7"
+            }
+          },
+          "target_text": "2",
+          "normalized": "Chr2"
+        },
+        "position_cm": {
+          "id": "prov-5-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D7"
+            }
+          },
+          "target_text": "45",
+          "normalized": 45.0
+        },
+        "lod_score": {
+          "id": "prov-5-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E7"
+            }
+          },
+          "target_text": "6.11",
+          "normalized": 6.11
+        },
+        "pve_pct": {
+          "id": "prov-5-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H7"
+            }
+          },
+          "target_text": "2.42",
+          "normalized": 2.42
+        },
+        "additive_effect": {
+          "id": "prov-5-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J7"
+            }
+          },
+          "target_text": "0.02009  (0.03299)",
+          "normalized": 0.02009
+        },
+        "crop_ontology_id": {
+          "id": "prov-5-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A7"
+            }
+          },
+          "target_text": "TK",
+          "normalized": "TO:0000513"
+        },
+        "crop_ontology_name": {
+          "id": "prov-5-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A7"
+            }
+          },
+          "target_text": "TK",
+          "normalized": "potassium concentration"
+        },
+        "physical_pos_mb": {
+          "id": "prov-5-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 12,
+            "cell_coordinates": {
+              "Position_1": "E12"
+            }
+          },
+          "target_text": "3848305",
+          "normalized": 3.848
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-006",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 202,
+    "stress_category": "salinity",
+    "stress_condition": "Seedling stage (6-12 dS/m NaCl hydroponic)",
+    "association_type": "QTL",
+    "trait_name": "Leaf total potassium (TK)",
+    "crop_ontology_id": "TO:0000513",
+    "crop_ontology_name": "potassium concentration",
+    "locus_or_qtl_name": "qTK.3@204* Cyto",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr3",
+    "position_cm": 203.78,
+    "physical_pos_mb": 31.558,
+    "lod_score": 6.46,
+    "p_value": null,
+    "pve_pct": 3.8,
+    "additive_effect": 0.15686,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 194.44-209.29 cM; Positive allele: Horkuch†; QTL*Cyto %Var: 3.8.",
+    "provenance": {
+      "id": "prov-PMC9569374-006",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 8
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-6-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-6-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-6-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-6-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-6-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-6-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-6-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-6-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-6-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3412,
+            "width": 0.1858,
+            "height": 0.0212
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3412,
+              "width": 0.1858,
+              "height": 0.0212
+            }
+          ],
+          "target_text": "137 families from the IR29",
+          "normalized": 202
+        },
+        "stress_category": {
+          "id": "prov-6-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-6-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.547,
+            "y": 0.3674,
+            "width": 0.1556,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.547,
+              "y": 0.3674,
+              "width": 0.1556,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Salinity stress of 6 dS/m",
+          "normalized": "Seedling stage (6-12 dS/m NaCl hydroponic)"
+        },
+        "association_type": {
+          "id": "prov-6-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-6-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-6-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-6-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A8"
+            }
+          },
+          "target_text": "TK",
+          "normalized": "Leaf total potassium (TK)"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-6-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B8"
+            }
+          },
+          "target_text": "qTK.3@204* Cyto"
+        },
+        "chromosome": {
+          "id": "prov-6-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C8"
+            }
+          },
+          "target_text": "3",
+          "normalized": "Chr3"
+        },
+        "position_cm": {
+          "id": "prov-6-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D8"
+            }
+          },
+          "target_text": "203.78",
+          "normalized": 203.78
+        },
+        "lod_score": {
+          "id": "prov-6-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E8"
+            }
+          },
+          "target_text": "6.46",
+          "normalized": 6.46
+        },
+        "pve_pct": {
+          "id": "prov-6-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance (QTL*Cyto)": "I8"
+            }
+          },
+          "target_text": "3.8",
+          "normalized": 3.8
+        },
+        "additive_effect": {
+          "id": "prov-6-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J8"
+            }
+          },
+          "target_text": "0.15686  (0.02911)",
+          "normalized": 0.15686
+        },
+        "crop_ontology_id": {
+          "id": "prov-6-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A8"
+            }
+          },
+          "target_text": "TK",
+          "normalized": "TO:0000513"
+        },
+        "crop_ontology_name": {
+          "id": "prov-6-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A8"
+            }
+          },
+          "target_text": "TK",
+          "normalized": "potassium concentration"
+        },
+        "physical_pos_mb": {
+          "id": "prov-6-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 13,
+            "cell_coordinates": {
+              "Position_1": "E13"
+            }
+          },
+          "target_text": "31557577",
+          "normalized": 31.558
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-007",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 130,
+    "stress_category": "salinity",
+    "stress_condition": "Reproductive stage (saline field soil)",
+    "association_type": "QTL",
+    "trait_name": "Plant height",
+    "crop_ontology_id": "TO:0000207",
+    "crop_ontology_name": "plant height",
+    "locus_or_qtl_name": "qPH.1@215",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr1",
+    "position_cm": 215.0,
+    "physical_pos_mb": 41.178,
+    "lod_score": 5.59,
+    "p_value": null,
+    "pve_pct": 11.4,
+    "additive_effect": 9.1665,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 175.11-222.54 cM; Positive allele: Horkuch; QTL*Cyto %Var: NA.",
+    "provenance": {
+      "id": "prov-PMC9569374-007",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 9
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-7-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-7-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-7-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-7-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-7-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-7-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-7-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-7-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-7-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.6038,
+            "y": 0.5079,
+            "width": 0.3305,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6038,
+              "y": 0.5079,
+              "width": 0.3305,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "130 families were included in reproductive screening",
+          "normalized": 130
+        },
+        "stress_category": {
+          "id": "prov-7-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-7-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3152,
+            "y": 0.5079,
+            "width": 0.1456,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3152,
+              "y": 0.5079,
+              "width": 0.1456,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "reproductive screening",
+          "normalized": "Reproductive stage (saline field soil)"
+        },
+        "association_type": {
+          "id": "prov-7-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-7-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-7-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-7-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A9"
+            }
+          },
+          "target_text": "PH",
+          "normalized": "Plant height"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-7-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B9"
+            }
+          },
+          "target_text": "qPH.1@215"
+        },
+        "chromosome": {
+          "id": "prov-7-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C9"
+            }
+          },
+          "target_text": "1",
+          "normalized": "Chr1"
+        },
+        "position_cm": {
+          "id": "prov-7-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D9"
+            }
+          },
+          "target_text": "215",
+          "normalized": 215.0
+        },
+        "lod_score": {
+          "id": "prov-7-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E9"
+            }
+          },
+          "target_text": "5.59",
+          "normalized": 5.59
+        },
+        "pve_pct": {
+          "id": "prov-7-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H9"
+            }
+          },
+          "target_text": "11.4",
+          "normalized": 11.4
+        },
+        "additive_effect": {
+          "id": "prov-7-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J9"
+            }
+          },
+          "target_text": "9.1665   (1.9137)",
+          "normalized": 9.1665
+        },
+        "crop_ontology_id": {
+          "id": "prov-7-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A9"
+            }
+          },
+          "target_text": "PH",
+          "normalized": "TO:0000207"
+        },
+        "crop_ontology_name": {
+          "id": "prov-7-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A9"
+            }
+          },
+          "target_text": "PH",
+          "normalized": "plant height"
+        },
+        "physical_pos_mb": {
+          "id": "prov-7-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 14,
+            "cell_coordinates": {
+              "Position_1": "E14"
+            }
+          },
+          "target_text": "41177766",
+          "normalized": 41.178
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-008",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 130,
+    "stress_category": "salinity",
+    "stress_condition": "Reproductive stage (saline field soil)",
+    "association_type": "QTL",
+    "trait_name": "Plant height",
+    "crop_ontology_id": "TO:0000207",
+    "crop_ontology_name": "plant height",
+    "locus_or_qtl_name": "qPH.3@211",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr3",
+    "position_cm": 211.02,
+    "physical_pos_mb": 31.9,
+    "lod_score": 5.15,
+    "p_value": null,
+    "pve_pct": 7.2,
+    "additive_effect": 6.9971,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 203.78-272.38 cM; Positive allele: Horkuch; QTL*Cyto %Var: NA.",
+    "provenance": {
+      "id": "prov-PMC9569374-008",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 10
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-8-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-8-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-8-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-8-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-8-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-8-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-8-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-8-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-8-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.6038,
+            "y": 0.5079,
+            "width": 0.3305,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6038,
+              "y": 0.5079,
+              "width": 0.3305,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "130 families were included in reproductive screening",
+          "normalized": 130
+        },
+        "stress_category": {
+          "id": "prov-8-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-8-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3152,
+            "y": 0.5079,
+            "width": 0.1456,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3152,
+              "y": 0.5079,
+              "width": 0.1456,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "reproductive screening",
+          "normalized": "Reproductive stage (saline field soil)"
+        },
+        "association_type": {
+          "id": "prov-8-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-8-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-8-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-8-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A10"
+            }
+          },
+          "target_text": "PH",
+          "normalized": "Plant height"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-8-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B10"
+            }
+          },
+          "target_text": "qPH.3@211"
+        },
+        "chromosome": {
+          "id": "prov-8-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C10"
+            }
+          },
+          "target_text": "3",
+          "normalized": "Chr3"
+        },
+        "position_cm": {
+          "id": "prov-8-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D10"
+            }
+          },
+          "target_text": "211.02",
+          "normalized": 211.02
+        },
+        "lod_score": {
+          "id": "prov-8-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E10"
+            }
+          },
+          "target_text": "5.15",
+          "normalized": 5.15
+        },
+        "pve_pct": {
+          "id": "prov-8-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H10"
+            }
+          },
+          "target_text": "7.2",
+          "normalized": 7.2
+        },
+        "additive_effect": {
+          "id": "prov-8-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J10"
+            }
+          },
+          "target_text": "6.9971   (1.8654)",
+          "normalized": 6.9971
+        },
+        "crop_ontology_id": {
+          "id": "prov-8-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A10"
+            }
+          },
+          "target_text": "PH",
+          "normalized": "TO:0000207"
+        },
+        "crop_ontology_name": {
+          "id": "prov-8-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A10"
+            }
+          },
+          "target_text": "PH",
+          "normalized": "plant height"
+        },
+        "physical_pos_mb": {
+          "id": "prov-8-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 15,
+            "cell_coordinates": {
+              "Position_1": "E15"
+            }
+          },
+          "target_text": "31899566",
+          "normalized": 31.9
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-009",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 130,
+    "stress_category": "salinity",
+    "stress_condition": "Reproductive stage (saline field soil)",
+    "association_type": "QTL",
+    "trait_name": "Plant height",
+    "crop_ontology_id": "TO:0000207",
+    "crop_ontology_name": "plant height",
+    "locus_or_qtl_name": "qPH.5@144 * Cyto",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr5",
+    "position_cm": 144.0,
+    "physical_pos_mb": 26.585,
+    "lod_score": 6.64,
+    "p_value": null,
+    "pve_pct": 11.0,
+    "additive_effect": 11.1725,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 124.73-170.27 cM; Positive allele: Horkuch†; QTL*Cyto %Var: 2.1.",
+    "provenance": {
+      "id": "prov-PMC9569374-009",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 11
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-9-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-9-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-9-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-9-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-9-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-9-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-9-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-9-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-9-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.6038,
+            "y": 0.5079,
+            "width": 0.3305,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6038,
+              "y": 0.5079,
+              "width": 0.3305,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "130 families were included in reproductive screening",
+          "normalized": 130
+        },
+        "stress_category": {
+          "id": "prov-9-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-9-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3152,
+            "y": 0.5079,
+            "width": 0.1456,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3152,
+              "y": 0.5079,
+              "width": 0.1456,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "reproductive screening",
+          "normalized": "Reproductive stage (saline field soil)"
+        },
+        "association_type": {
+          "id": "prov-9-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-9-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-9-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-9-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A11"
+            }
+          },
+          "target_text": "PH",
+          "normalized": "Plant height"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-9-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B11"
+            }
+          },
+          "target_text": "qPH.5@144 * Cyto"
+        },
+        "chromosome": {
+          "id": "prov-9-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C11"
+            }
+          },
+          "target_text": "5",
+          "normalized": "Chr5"
+        },
+        "position_cm": {
+          "id": "prov-9-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D11"
+            }
+          },
+          "target_text": "144",
+          "normalized": 144.0
+        },
+        "lod_score": {
+          "id": "prov-9-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E11"
+            }
+          },
+          "target_text": "6.64",
+          "normalized": 6.64
+        },
+        "pve_pct": {
+          "id": "prov-9-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H11"
+            }
+          },
+          "target_text": "11",
+          "normalized": 11.0
+        },
+        "additive_effect": {
+          "id": "prov-9-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J11"
+            }
+          },
+          "target_text": "11.1725   (5.7313)",
+          "normalized": 11.1725
+        },
+        "crop_ontology_id": {
+          "id": "prov-9-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A11"
+            }
+          },
+          "target_text": "PH",
+          "normalized": "TO:0000207"
+        },
+        "crop_ontology_name": {
+          "id": "prov-9-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A11"
+            }
+          },
+          "target_text": "PH",
+          "normalized": "plant height"
+        },
+        "physical_pos_mb": {
+          "id": "prov-9-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 16,
+            "cell_coordinates": {
+              "Position_1": "E16"
+            }
+          },
+          "target_text": "26585282",
+          "normalized": 26.585
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-010",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 130,
+    "stress_category": "salinity",
+    "stress_condition": "Reproductive stage (saline field soil)",
+    "association_type": "QTL",
+    "trait_name": "Effective tiller number",
+    "crop_ontology_id": "TO:0000346",
+    "crop_ontology_name": "tiller number",
+    "locus_or_qtl_name": "qET.7@97 * Cyto",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr7",
+    "position_cm": 97.0,
+    "physical_pos_mb": 27.779,
+    "lod_score": 5.82,
+    "p_value": null,
+    "pve_pct": 17.7,
+    "additive_effect": 0.4337,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 85.83-104.41 cM; Positive allele: Horkuch; QTL*Cyto %Var: 5.5.",
+    "provenance": {
+      "id": "prov-PMC9569374-010",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 12
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-10-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-10-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-10-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-10-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-10-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-10-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-10-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-10-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-10-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.6038,
+            "y": 0.5079,
+            "width": 0.3305,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6038,
+              "y": 0.5079,
+              "width": 0.3305,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "130 families were included in reproductive screening",
+          "normalized": 130
+        },
+        "stress_category": {
+          "id": "prov-10-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-10-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3152,
+            "y": 0.5079,
+            "width": 0.1456,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3152,
+              "y": 0.5079,
+              "width": 0.1456,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "reproductive screening",
+          "normalized": "Reproductive stage (saline field soil)"
+        },
+        "association_type": {
+          "id": "prov-10-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-10-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-10-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-10-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A12"
+            }
+          },
+          "target_text": "ET",
+          "normalized": "Effective tiller number"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-10-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B12"
+            }
+          },
+          "target_text": "qET.7@97 * Cyto"
+        },
+        "chromosome": {
+          "id": "prov-10-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C12"
+            }
+          },
+          "target_text": "7",
+          "normalized": "Chr7"
+        },
+        "position_cm": {
+          "id": "prov-10-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D12"
+            }
+          },
+          "target_text": "97",
+          "normalized": 97.0
+        },
+        "lod_score": {
+          "id": "prov-10-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E12"
+            }
+          },
+          "target_text": "5.82",
+          "normalized": 5.82
+        },
+        "pve_pct": {
+          "id": "prov-10-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H12"
+            }
+          },
+          "target_text": "17.7",
+          "normalized": 17.7
+        },
+        "additive_effect": {
+          "id": "prov-10-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J12"
+            }
+          },
+          "target_text": "0.4337  (0.3199)",
+          "normalized": 0.4337
+        },
+        "crop_ontology_id": {
+          "id": "prov-10-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A12"
+            }
+          },
+          "target_text": "ET",
+          "normalized": "TO:0000346"
+        },
+        "crop_ontology_name": {
+          "id": "prov-10-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A12"
+            }
+          },
+          "target_text": "ET",
+          "normalized": "tiller number"
+        },
+        "physical_pos_mb": {
+          "id": "prov-10-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 17,
+            "cell_coordinates": {
+              "Position_1": "E17"
+            }
+          },
+          "target_text": "27778764",
+          "normalized": 27.779
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-011",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 130,
+    "stress_category": "salinity",
+    "stress_condition": "Reproductive stage (saline field soil)",
+    "association_type": "QTL",
+    "trait_name": "Filled grain number",
+    "crop_ontology_id": "TO:0000447",
+    "crop_ontology_name": "filled grain number",
+    "locus_or_qtl_name": "qFGN.10@58 * Cyto",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr10",
+    "position_cm": 58.48,
+    "physical_pos_mb": 17.938,
+    "lod_score": 7.72,
+    "p_value": null,
+    "pve_pct": 14.9,
+    "additive_effect": -96.8256,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 50.3-107.07 cM; Positive allele: IR29; QTL*Cyto %Var: 7.5.",
+    "provenance": {
+      "id": "prov-PMC9569374-011",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 13
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-11-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-11-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-11-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-11-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-11-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-11-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-11-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-11-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-11-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.6038,
+            "y": 0.5079,
+            "width": 0.3305,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6038,
+              "y": 0.5079,
+              "width": 0.3305,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "130 families were included in reproductive screening",
+          "normalized": 130
+        },
+        "stress_category": {
+          "id": "prov-11-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-11-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3152,
+            "y": 0.5079,
+            "width": 0.1456,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3152,
+              "y": 0.5079,
+              "width": 0.1456,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "reproductive screening",
+          "normalized": "Reproductive stage (saline field soil)"
+        },
+        "association_type": {
+          "id": "prov-11-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-11-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-11-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-11-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A13"
+            }
+          },
+          "target_text": "FGN",
+          "normalized": "Filled grain number"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-11-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B13"
+            }
+          },
+          "target_text": "qFGN.10@58 * Cyto"
+        },
+        "chromosome": {
+          "id": "prov-11-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C13"
+            }
+          },
+          "target_text": "10",
+          "normalized": "Chr10"
+        },
+        "position_cm": {
+          "id": "prov-11-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D13"
+            }
+          },
+          "target_text": "58.48",
+          "normalized": 58.48
+        },
+        "lod_score": {
+          "id": "prov-11-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E13"
+            }
+          },
+          "target_text": "7.72",
+          "normalized": 7.72
+        },
+        "pve_pct": {
+          "id": "prov-11-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H13"
+            }
+          },
+          "target_text": "14.9",
+          "normalized": 14.9
+        },
+        "additive_effect": {
+          "id": "prov-11-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J13"
+            }
+          },
+          "target_text": "-96.8256  (34.0733)",
+          "normalized": -96.8256
+        },
+        "crop_ontology_id": {
+          "id": "prov-11-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A13"
+            }
+          },
+          "target_text": "FGN",
+          "normalized": "TO:0000447"
+        },
+        "crop_ontology_name": {
+          "id": "prov-11-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A13"
+            }
+          },
+          "target_text": "FGN",
+          "normalized": "filled grain number"
+        },
+        "physical_pos_mb": {
+          "id": "prov-11-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 19,
+            "cell_coordinates": {
+              "Position_1": "E19"
+            }
+          },
+          "target_text": "17937955",
+          "normalized": 17.938
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-012",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 130,
+    "stress_category": "salinity",
+    "stress_condition": "Reproductive stage (saline field soil)",
+    "association_type": "QTL",
+    "trait_name": "Filled grain weight",
+    "crop_ontology_id": "TO:0000919",
+    "crop_ontology_name": "grain weight",
+    "locus_or_qtl_name": "qFGW.10@58 * Cyto",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr10",
+    "position_cm": 58.48,
+    "physical_pos_mb": 17.938,
+    "lod_score": 9.13,
+    "p_value": null,
+    "pve_pct": 17.6,
+    "additive_effect": -2.2525,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 50.3-107.07 cM; Positive allele: IR29; QTL*Cyto %Var: 9.1.",
+    "provenance": {
+      "id": "prov-PMC9569374-012",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 14
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-12-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-12-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-12-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-12-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-12-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-12-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-12-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-12-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-12-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.6038,
+            "y": 0.5079,
+            "width": 0.3305,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6038,
+              "y": 0.5079,
+              "width": 0.3305,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "130 families were included in reproductive screening",
+          "normalized": 130
+        },
+        "stress_category": {
+          "id": "prov-12-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-12-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3152,
+            "y": 0.5079,
+            "width": 0.1456,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3152,
+              "y": 0.5079,
+              "width": 0.1456,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "reproductive screening",
+          "normalized": "Reproductive stage (saline field soil)"
+        },
+        "association_type": {
+          "id": "prov-12-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-12-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-12-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-12-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A14"
+            }
+          },
+          "target_text": "FGW",
+          "normalized": "Filled grain weight"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-12-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B14"
+            }
+          },
+          "target_text": "qFGW.10@58 * Cyto"
+        },
+        "chromosome": {
+          "id": "prov-12-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C14"
+            }
+          },
+          "target_text": "10",
+          "normalized": "Chr10"
+        },
+        "position_cm": {
+          "id": "prov-12-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D14"
+            }
+          },
+          "target_text": "58.48",
+          "normalized": 58.48
+        },
+        "lod_score": {
+          "id": "prov-12-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E14"
+            }
+          },
+          "target_text": "9.13",
+          "normalized": 9.13
+        },
+        "pve_pct": {
+          "id": "prov-12-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H14"
+            }
+          },
+          "target_text": "17.6",
+          "normalized": 17.6
+        },
+        "additive_effect": {
+          "id": "prov-12-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J14"
+            }
+          },
+          "target_text": "-2.2525  (0.6864)",
+          "normalized": -2.2525
+        },
+        "crop_ontology_id": {
+          "id": "prov-12-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A14"
+            }
+          },
+          "target_text": "FGW",
+          "normalized": "TO:0000919"
+        },
+        "crop_ontology_name": {
+          "id": "prov-12-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A14"
+            }
+          },
+          "target_text": "FGW",
+          "normalized": "grain weight"
+        },
+        "physical_pos_mb": {
+          "id": "prov-12-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 21,
+            "cell_coordinates": {
+              "Position_1": "E21"
+            }
+          },
+          "target_text": "17937955",
+          "normalized": 17.938
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-013",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 130,
+    "stress_category": "salinity",
+    "stress_condition": "Reproductive stage (saline field soil)",
+    "association_type": "QTL",
+    "trait_name": "Spikelet fertility",
+    "crop_ontology_id": "TO:0000180",
+    "crop_ontology_name": "spikelet fertility",
+    "locus_or_qtl_name": "qSF.10@59 * Cyto",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr10",
+    "position_cm": 59.0,
+    "physical_pos_mb": 17.938,
+    "lod_score": 7.71,
+    "p_value": null,
+    "pve_pct": 17.0,
+    "additive_effect": -40.378,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 50.3-107.07 cM; Positive allele: IR29; QTL*Cyto %Var: 12.4.",
+    "provenance": {
+      "id": "prov-PMC9569374-013",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 15
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-13-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-13-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-13-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-13-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-13-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-13-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-13-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-13-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-13-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.6038,
+            "y": 0.5079,
+            "width": 0.3305,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6038,
+              "y": 0.5079,
+              "width": 0.3305,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "130 families were included in reproductive screening",
+          "normalized": 130
+        },
+        "stress_category": {
+          "id": "prov-13-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-13-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3152,
+            "y": 0.5079,
+            "width": 0.1456,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3152,
+              "y": 0.5079,
+              "width": 0.1456,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "reproductive screening",
+          "normalized": "Reproductive stage (saline field soil)"
+        },
+        "association_type": {
+          "id": "prov-13-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-13-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-13-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-13-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A15"
+            }
+          },
+          "target_text": "SF",
+          "normalized": "Spikelet fertility"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-13-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B15"
+            }
+          },
+          "target_text": "qSF.10@59 * Cyto"
+        },
+        "chromosome": {
+          "id": "prov-13-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C15"
+            }
+          },
+          "target_text": "10",
+          "normalized": "Chr10"
+        },
+        "position_cm": {
+          "id": "prov-13-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D15"
+            }
+          },
+          "target_text": "59",
+          "normalized": 59.0
+        },
+        "lod_score": {
+          "id": "prov-13-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E15"
+            }
+          },
+          "target_text": "7.71",
+          "normalized": 7.71
+        },
+        "pve_pct": {
+          "id": "prov-13-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H15"
+            }
+          },
+          "target_text": "17",
+          "normalized": 17.0
+        },
+        "additive_effect": {
+          "id": "prov-13-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J15"
+            }
+          },
+          "target_text": "-40.378  (10.423)",
+          "normalized": -40.378
+        },
+        "crop_ontology_id": {
+          "id": "prov-13-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A15"
+            }
+          },
+          "target_text": "SF",
+          "normalized": "TO:0000180"
+        },
+        "crop_ontology_name": {
+          "id": "prov-13-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A15"
+            }
+          },
+          "target_text": "SF",
+          "normalized": "spikelet fertility"
+        },
+        "physical_pos_mb": {
+          "id": "prov-13-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 22,
+            "cell_coordinates": {
+              "Position_1": "E22"
+            }
+          },
+          "target_text": "17937955",
+          "normalized": 17.938
+        }
+      }
+    }
+  },
+  {
+    "record_id": "PMC9569374-014",
+    "paper_id": "PMC9569374",
+    "doi": "10.1038/s41598-022-21737-9",
+    "license": "CC BY 4.0",
+    "permissive_license": true,
+    "species": "Oryza sativa",
+    "common_name": "rice",
+    "ncbi_taxon_id": 4530,
+    "germplasm_or_population": "Horkuch x IR29 (reciprocal)",
+    "population_type": "Reciprocal F2:3",
+    "population_size": 130,
+    "stress_category": "salinity",
+    "stress_condition": "Reproductive stage (saline field soil)",
+    "association_type": "QTL",
+    "trait_name": "Harvest index",
+    "crop_ontology_id": "TO:0000128",
+    "crop_ontology_name": "harvest index",
+    "locus_or_qtl_name": "qHI.10@104+ Cyto",
+    "gene_id": null,
+    "gene_symbol": null,
+    "marker_name": null,
+    "genome_assembly": "Nipponbare (Phytozome v9)",
+    "chromosome": "Chr10",
+    "position_cm": 103.75,
+    "physical_pos_mb": 21.615,
+    "lod_score": 8.48,
+    "p_value": null,
+    "pve_pct": 15.4,
+    "additive_effect": -0.004828,
+    "location_site": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)",
+    "notes": "Table S2 & Table S5; 1.5-LOD CI: 50.3-107.07 cM; Positive allele: IR29; QTL*Cyto %Var: 1.4.",
+    "provenance": {
+      "id": "prov-PMC9569374-014",
+      "paper_id": "PMC9569374",
+      "pmcid": "PMC9569374",
+      "file_path": "data/downloads/PMC9569374/41598_2022_21737_MOESM2_ESM.xlsx",
+      "source_type": "supplement_table",
+      "type": "text",
+      "page_number": 2,
+      "table_locator": {
+        "sheet_name": "Table S2",
+        "row_index": 16
+      },
+      "fields": {
+        "doi": {
+          "id": "prov-14-doi",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.382,
+            "y": 0.9642,
+            "width": 0.2542,
+            "height": 0.0173
+          },
+          "rects": [
+            {
+              "x": 0.382,
+              "y": 0.9642,
+              "width": 0.2542,
+              "height": 0.0173
+            }
+          ],
+          "target_text": "10.1038/s41598-022-21737-9"
+        },
+        "license": {
+          "id": "prov-14-license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": "CC BY 4.0"
+        },
+        "permissive_license": {
+          "id": "prov-14-permissive_license",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 13,
+          "box": {
+            "x": 0.6266,
+            "y": 0.1761,
+            "width": 0.3077,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6266,
+              "y": 0.1761,
+              "width": 0.3077,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Creative Commons Attribution 4.0 International",
+          "normalized": true
+        },
+        "species": {
+          "id": "prov-14-species",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": "Oryza sativa"
+        },
+        "common_name": {
+          "id": "prov-14-common_name",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4829,
+            "y": 0.4252,
+            "width": 0.0304,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4829,
+              "y": 0.4252,
+              "width": 0.0304,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "rice",
+          "normalized": "rice"
+        },
+        "ncbi_taxon_id": {
+          "id": "prov-14-ncbi_taxon_id",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 2,
+          "box": {
+            "x": 0.2884,
+            "y": 0.0588,
+            "width": 0.0878,
+            "height": 0.0208
+          },
+          "rects": [
+            {
+              "x": 0.2884,
+              "y": 0.0588,
+              "width": 0.0878,
+              "height": 0.0208
+            }
+          ],
+          "target_text": "Oryza sativa",
+          "normalized": 4530
+        },
+        "germplasm_or_population": {
+          "id": "prov-14-germplasm_or_population",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.6545,
+            "y": 0.3971,
+            "width": 0.2626,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.6545,
+              "y": 0.3971,
+              "width": 0.2626,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Horkuch and a high yielding rice variety",
+          "normalized": "Horkuch x IR29 (reciprocal)"
+        },
+        "population_type": {
+          "id": "prov-14-population_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3685,
+            "y": 0.3162,
+            "width": 0.0264,
+            "height": 0.0215
+          },
+          "rects": [
+            {
+              "x": 0.3685,
+              "y": 0.3162,
+              "width": 0.0264,
+              "height": 0.0215
+            }
+          ],
+          "target_text": "F2:3",
+          "normalized": "Reciprocal F2:3"
+        },
+        "population_size": {
+          "id": "prov-14-population_size",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.6038,
+            "y": 0.5079,
+            "width": 0.3305,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.6038,
+              "y": 0.5079,
+              "width": 0.3305,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "130 families were included in reproductive screening",
+          "normalized": 130
+        },
+        "stress_category": {
+          "id": "prov-14-stress_category",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.3408,
+            "width": 0.0569,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.3408,
+              "width": 0.0569,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "Salinity",
+          "normalized": "salinity"
+        },
+        "stress_condition": {
+          "id": "prov-14-stress_condition",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.3152,
+            "y": 0.5079,
+            "width": 0.1456,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.3152,
+              "y": 0.5079,
+              "width": 0.1456,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "reproductive screening",
+          "normalized": "Reproductive stage (saline field soil)"
+        },
+        "association_type": {
+          "id": "prov-14-association_type",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.2585,
+            "y": 0.5603,
+            "width": 0.0355,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.2585,
+              "y": 0.5603,
+              "width": 0.0355,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "QTL",
+          "normalized": "QTL"
+        },
+        "genome_assembly": {
+          "id": "prov-14-genome_assembly",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 3,
+          "box": {
+            "x": 0.5284,
+            "y": 0.6383,
+            "width": 0.2706,
+            "height": 0.0206
+          },
+          "rects": [
+            {
+              "x": 0.5284,
+              "y": 0.6383,
+              "width": 0.2706,
+              "height": 0.0206
+            }
+          ],
+          "target_text": "Nipponbare Genome from Phytozome (v9)",
+          "normalized": "Nipponbare (Phytozome v9)"
+        },
+        "location_site": {
+          "id": "prov-14-location_site",
+          "file_path": "data/downloads/PMC9569374/main.pdf",
+          "source_type": "pdf_text",
+          "type": "text",
+          "page_number": 1,
+          "box": {
+            "x": 0.4875,
+            "y": 0.3689,
+            "width": 0.1339,
+            "height": 0.0188
+          },
+          "rects": [
+            {
+              "x": 0.4875,
+              "y": 0.3689,
+              "width": 0.1339,
+              "height": 0.0188
+            }
+          ],
+          "target_text": "coastal Bangladesh",
+          "normalized": "Coastal Bangladesh (endemic landrace Horkuch; Univ. of Dhaka & BRRI)"
+        },
+        "trait_name": {
+          "id": "prov-14-trait_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A16"
+            }
+          },
+          "target_text": "HI",
+          "normalized": "Harvest index"
+        },
+        "locus_or_qtl_name": {
+          "id": "prov-14-locus_or_qtl_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL model": "B16"
+            }
+          },
+          "target_text": "qHI.10@104+ Cyto"
+        },
+        "chromosome": {
+          "id": "prov-14-chromosome",
+          "table_locator": {
+            "cell_coordinates": {
+              "Chromosome": "C16"
+            }
+          },
+          "target_text": "10",
+          "normalized": "Chr10"
+        },
+        "position_cm": {
+          "id": "prov-14-position_cm",
+          "table_locator": {
+            "cell_coordinates": {
+              "Position": "D16"
+            }
+          },
+          "target_text": "103.75",
+          "normalized": 103.75
+        },
+        "lod_score": {
+          "id": "prov-14-lod_score",
+          "table_locator": {
+            "cell_coordinates": {
+              "LOD": "E16"
+            }
+          },
+          "target_text": "8.48",
+          "normalized": 8.48
+        },
+        "pve_pct": {
+          "id": "prov-14-pve_pct",
+          "table_locator": {
+            "cell_coordinates": {
+              "%Variance by QTL": "H16"
+            }
+          },
+          "target_text": "15.4",
+          "normalized": 15.4
+        },
+        "additive_effect": {
+          "id": "prov-14-additive_effect",
+          "table_locator": {
+            "cell_coordinates": {
+              "QTL Additive effect(+-/SE)": "J16"
+            }
+          },
+          "target_text": "-0.004828  (0.052972)",
+          "normalized": -0.004828
+        },
+        "crop_ontology_id": {
+          "id": "prov-14-crop_ontology_id",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A16"
+            }
+          },
+          "target_text": "HI",
+          "normalized": "TO:0000128"
+        },
+        "crop_ontology_name": {
+          "id": "prov-14-crop_ontology_name",
+          "table_locator": {
+            "cell_coordinates": {
+              "Phenotypes": "A16"
+            }
+          },
+          "target_text": "HI",
+          "normalized": "harvest index"
+        },
+        "physical_pos_mb": {
+          "id": "prov-14-physical_pos_mb",
+          "table_locator": {
+            "sheet_name": "Table S5",
+            "row_index": 24,
+            "cell_coordinates": {
+              "Position_1": "E24"
+            }
+          },
+          "target_text": "21614851",
+          "normalized": 21.615
+        }
+      }
+    }
+  }
+]

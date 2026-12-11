@@ -1,5 +1,5 @@
 {
-  "merged_output": "/Users/jubayer/BioFM/aidar-bd/curation_outputs/aidar_bd_pilot1_biomedical.json",
+  "merged_output": "curation_outputs/aidar_bd_pilot1_biomedical.json",
   "source_files": [
     "PMC11813092.json",
     "PMC9477272.json",

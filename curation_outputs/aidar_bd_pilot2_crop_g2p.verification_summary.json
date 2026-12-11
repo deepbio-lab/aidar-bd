@@ -1,0 +1,50 @@
+{
+  "merged_output": "curation_outputs/aidar_bd_pilot2_crop_g2p.json",
+  "source_files": [
+    "PMC6692794.json",
+    "PMC7532450.json",
+    "PMC9569374.json"
+  ],
+  "total_records": 337,
+  "per_paper_record_counts": {
+    "PMC6692794": 27,
+    "PMC7532450": 296,
+    "PMC9569374": 14
+  },
+  "verification_reports_found": 3,
+  "total_verified_records": 337,
+  "total_rejected_records": 0,
+  "ungrounded_field_counts": {
+    "record_id": 337,
+    "notes": 337
+  },
+  "per_paper_verification": {
+    "PMC6692794": {
+      "verified_records": 27,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 27,
+        "notes": 27
+      },
+      "failure_count": 0
+    },
+    "PMC7532450": {
+      "verified_records": 296,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 296,
+        "notes": 296
+      },
+      "failure_count": 0
+    },
+    "PMC9569374": {
+      "verified_records": 14,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 14,
+        "notes": 14
+      },
+      "failure_count": 0
+    }
+  }
+}

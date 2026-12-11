@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://aidar-bd.org/schemas/crop_g2p_v1.schema.json",
+  "title": "AIDaR-BD Crop Resilience Genotype-to-Phenotype Record (v1.0)",
+  "description": "BioFM-ready, provenance-verified crop genetic association records (QTL, GWAS, candidate genes, stress DEGs, and CRISPR validations) for Bangladesh climate-resilient crops (rice salinity/submergence, wheat blast, jute, and pulses). Adapted from Willmore et al. (2026) with sequence/coordinate bridge fields.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "paper_id",
+    "doi",
+    "license",
+    "permissive_license",
+    "species",
+    "common_name",
+    "ncbi_taxon_id",
+    "germplasm_or_population",
+    "population_type",
+    "population_size",
+    "stress_category",
+    "stress_condition",
+    "association_type",
+    "trait_name",
+    "crop_ontology_id",
+    "crop_ontology_name",
+    "locus_or_qtl_name",
+    "gene_id",
+    "gene_symbol",
+    "marker_name",
+    "genome_assembly",
+    "chromosome",
+    "position_cm",
+    "physical_pos_mb",
+    "lod_score",
+    "p_value",
+    "pve_pct",
+    "additive_effect",
+    "location_site",
+    "provenance"
+  ],
+  "properties": {
+    "record_id": { "type": "string", "minLength": 1 },
+    "paper_id": { "type": "string", "minLength": 1 },
+    "doi": { "type": ["string", "null"] },
+    "license": { "type": ["string", "null"] },
+    "permissive_license": { "type": ["boolean", "null"] },
+    "species": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Canonical Latin binomial (e.g., Oryza sativa, Triticum aestivum, Corchorus olitorius)."
+    },
+    "common_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Lowercase common crop name (e.g., rice, wheat, jute)."
+    },
+    "ncbi_taxon_id": { "type": ["integer", "null"], "minimum": 1 },
+    "germplasm_or_population": { "type": ["string", "null"] },
+    "population_type": { "type": ["string", "null"] },
+    "population_size": { "type": ["integer", "null"], "minimum": 1 },
+    "stress_category": {
+      "type": "string",
+      "enum": [
+        "salinity",
+        "submergence",
+        "wheat_blast",
+        "drought",
+        "heat",
+        "biotic_other",
+        "agronomic_baseline"
+      ]
+    },
+    "stress_condition": { "type": ["string", "null"] },
+    "association_type": {
+      "type": "string",
+      "enum": ["QTL", "GWAS", "candidate_gene", "RNA_seq_DEG", "CRISPR_functional"]
+    },
+    "trait_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Expanded descriptive biological or agronomic trait name (never a bare table abbreviation or generic assay label)."
+    },
+    "crop_ontology_id": { "type": ["string", "null"] },
+    "crop_ontology_name": { "type": ["string", "null"] },
+    "locus_or_qtl_name": { "type": ["string", "null"] },
+    "gene_id": { "type": ["string", "null"] },
+    "gene_symbol": { "type": ["string", "null"] },
+    "marker_name": { "type": ["string", "null"] },
+    "genome_assembly": { "type": ["string", "null"] },
+    "chromosome": { "type": ["string", "null"] },
+    "position_cm": { "type": ["number", "null"], "minimum": 0 },
+    "physical_pos_mb": { "type": ["number", "null"], "minimum": 0 },
+    "lod_score": { "type": ["number", "null"], "minimum": 0 },
+    "p_value": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+    "pve_pct": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+    "additive_effect": { "type": ["number", "null"] },
+    "location_site": { "type": ["string", "null"] },
+    "notes": { "type": ["string", "null"] },
+    "provenance": {
+      "type": "object",
+      "required": ["paper_id", "file_path"],
+      "description": "Mandatory dataset-curator provenance object for deterministic verification and sidecar highlighting."
+    }
+  }
+}

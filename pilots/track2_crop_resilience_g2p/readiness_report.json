@@ -1,0 +1,65 @@
+{
+  "rubric_version": "2.0",
+  "dataset_path": "curation_outputs/aidar_bd_pilot2_crop_g2p.json",
+  "schema_path": "schemas/crop_g2p_v1.schema.json",
+  "readiness_level": "L4",
+  "readiness_label": "AI/ML & Discovery Ready (Strict v2.0)",
+  "total_score": 100.0,
+  "max_score": 100.0,
+  "dimension_scores": {
+    "schema_conformance": {
+      "score": 20.0,
+      "max": 20.0
+    },
+    "deterministic_provenance_and_portability": {
+      "score": 30.0,
+      "max": 30.0
+    },
+    "completeness_and_null_discipline": {
+      "score": 15.0,
+      "max": 15.0
+    },
+    "interoperability_and_metadata": {
+      "score": 15.0,
+      "max": 15.0
+    },
+    "ml_readiness_reproducibility_and_docs": {
+      "score": 20.0,
+      "max": 20.0
+    }
+  },
+  "summary_metrics": {
+    "total_records": 337,
+    "valid_schema_records": 337,
+    "unique_papers": [
+      "PMC6692794",
+      "PMC7532450",
+      "PMC9569374"
+    ],
+    "paper_count": 3,
+    "file_grounding_rate": 1.0,
+    "portable_path_rate": 1.0,
+    "field_quote_grounding_rate": 1.0,
+    "field_coordinate_grounding_rate": 1.0,
+    "core_field_completeness_rate": 1.0,
+    "verification_reports_checked": [
+      "PMC6692794.json.verification_report.json",
+      "PMC7532450.json.verification_report.json",
+      "PMC9569374.json.verification_report.json"
+    ],
+    "verification_rejected_records": 0,
+    "verification_ungrounded_fields": 674,
+    "ml_parquet_ready": true,
+    "leakage_free_splits_verified": true,
+    "checksums_verified": true,
+    "checksums_file_count": 9,
+    "checksum_errors": [],
+    "reproducible_extractor_present": true,
+    "discovered_sources_present": true,
+    "dataset_card_present": true,
+    "placeholder_violations": [],
+    "non_portable_paths": [],
+    "missing_source_files": [],
+    "schema_errors": []
+  }
+}

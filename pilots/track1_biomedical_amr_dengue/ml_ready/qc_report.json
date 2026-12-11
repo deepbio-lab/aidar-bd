@@ -1,0 +1,62 @@
+{
+  "dataset_path": "curation_outputs/aidar_bd_pilot1_biomedical.json",
+  "schema_path": "schemas/biomedical_surveillance_v1.schema.json",
+  "seed": 42,
+  "total_observations": 60,
+  "unique_entities": 60,
+  "redundancy_ratio": 0.0,
+  "split_group_fields": [
+    "paper_id",
+    "pathogen_or_condition"
+  ],
+  "dedup_key_fields": [
+    "paper_id",
+    "pathogen_or_condition",
+    "target_feature",
+    "metric_type",
+    "bangladesh_division",
+    "study_period_start_year",
+    "study_period_end_year"
+  ],
+  "split_row_counts": {
+    "train": 41,
+    "val": 9,
+    "test": 10
+  },
+  "split_group_counts": {
+    "train": 14,
+    "val": 2,
+    "test": 2
+  },
+  "group_overlap_count": 0,
+  "leakage_free_verified": true,
+  "heterogeneity_warnings": [
+    "Multiple metric_unit values present: ['%', 'count'] (filter or harmonize before numeric modeling)."
+  ],
+  "column_missingness": {
+    "record_id": 0.0,
+    "paper_id": 0.0,
+    "doi": 0.0,
+    "license": 0.0,
+    "permissive_license": 0.0,
+    "study_domain": 0.0,
+    "pathogen_or_condition": 0.0,
+    "ncbi_taxon_id": 0.0833,
+    "target_feature": 0.0,
+    "ontology_id": 0.0,
+    "ontology_name": 0.0,
+    "metric_type": 0.0,
+    "metric_value": 0.0,
+    "metric_unit": 0.0,
+    "n_positive": 0.65,
+    "sample_size": 0.4667,
+    "specimen_or_source": 0.0,
+    "population_group": 0.0,
+    "assay_or_method": 0.0,
+    "location_site": 0.0,
+    "bangladesh_division": 0.0,
+    "study_period_start_year": 0.0,
+    "study_period_end_year": 0.0,
+    "notes": 0.0
+  }
+}

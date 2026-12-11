@@ -28,7 +28,7 @@
       "id": "prov-PMC9477272-001",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -77,13 +77,13 @@
         "study_period_start_year": {
           "id": "prov-1-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-1-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -184,7 +184,7 @@
       "id": "prov-PMC9477272-002",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -233,13 +233,13 @@
         "study_period_start_year": {
           "id": "prov-2-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-2-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -346,7 +346,7 @@
       "id": "prov-PMC9477272-003",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -395,13 +395,13 @@
         "study_period_start_year": {
           "id": "prov-3-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-3-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -502,7 +502,7 @@
       "id": "prov-PMC9477272-004",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -551,13 +551,13 @@
         "study_period_start_year": {
           "id": "prov-4-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-4-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -658,7 +658,7 @@
       "id": "prov-PMC9477272-005",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -707,13 +707,13 @@
         "study_period_start_year": {
           "id": "prov-5-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-5-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -814,7 +814,7 @@
       "id": "prov-PMC9477272-006",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -863,13 +863,13 @@
         "study_period_start_year": {
           "id": "prov-6-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-6-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -970,7 +970,7 @@
       "id": "prov-PMC9477272-007",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -1019,13 +1019,13 @@
         "study_period_start_year": {
           "id": "prov-7-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-7-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -1126,7 +1126,7 @@
       "id": "prov-PMC9477272-008",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -1175,13 +1175,13 @@
         "study_period_start_year": {
           "id": "prov-8-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-8-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -1282,7 +1282,7 @@
       "id": "prov-PMC9477272-009",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -1331,13 +1331,13 @@
         "study_period_start_year": {
           "id": "prov-9-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-9-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -1438,7 +1438,7 @@
       "id": "prov-PMC9477272-010",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -1487,13 +1487,13 @@
         "study_period_start_year": {
           "id": "prov-10-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-10-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -1600,7 +1600,7 @@
       "id": "prov-PMC9477272-011",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -1649,13 +1649,13 @@
         "study_period_start_year": {
           "id": "prov-11-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-11-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -1756,7 +1756,7 @@
       "id": "prov-PMC9477272-012",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -1805,13 +1805,13 @@
         "study_period_start_year": {
           "id": "prov-12-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-12-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -1912,7 +1912,7 @@
       "id": "prov-PMC9477272-013",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -1961,13 +1961,13 @@
         "study_period_start_year": {
           "id": "prov-13-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-13-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -2068,7 +2068,7 @@
       "id": "prov-PMC9477272-014",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -2117,13 +2117,13 @@
         "study_period_start_year": {
           "id": "prov-14-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-14-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -2224,7 +2224,7 @@
       "id": "prov-PMC9477272-015",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -2273,13 +2273,13 @@
         "study_period_start_year": {
           "id": "prov-15-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-15-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -2386,7 +2386,7 @@
       "id": "prov-PMC9477272-016",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -2435,13 +2435,13 @@
         "study_period_start_year": {
           "id": "prov-16-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-16-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -2536,7 +2536,7 @@
       "id": "prov-PMC9477272-017",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -2585,13 +2585,13 @@
         "study_period_start_year": {
           "id": "prov-17-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-17-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -2686,7 +2686,7 @@
       "id": "prov-PMC9477272-018",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -2735,13 +2735,13 @@
         "study_period_start_year": {
           "id": "prov-18-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-18-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -2836,7 +2836,7 @@
       "id": "prov-PMC9477272-019",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -2885,13 +2885,13 @@
         "study_period_start_year": {
           "id": "prov-19-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-19-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -2986,7 +2986,7 @@
       "id": "prov-PMC9477272-020",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -3035,13 +3035,13 @@
         "study_period_start_year": {
           "id": "prov-20-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-20-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -3136,7 +3136,7 @@
       "id": "prov-PMC9477272-021",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -3185,13 +3185,13 @@
         "study_period_start_year": {
           "id": "prov-21-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-21-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -3286,7 +3286,7 @@
       "id": "prov-PMC9477272-022",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -3335,13 +3335,13 @@
         "study_period_start_year": {
           "id": "prov-22-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-22-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -3436,7 +3436,7 @@
       "id": "prov-PMC9477272-023",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -3485,13 +3485,13 @@
         "study_period_start_year": {
           "id": "prov-23-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-23-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -3586,7 +3586,7 @@
       "id": "prov-PMC9477272-024",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -3635,13 +3635,13 @@
         "study_period_start_year": {
           "id": "prov-24-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-24-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {
@@ -3736,7 +3736,7 @@
       "id": "prov-PMC9477272-025",
       "paper_id": "PMC9477272",
       "pmcid": "PMC9477272",
-      "file_path": "/Users/jubayer/BioFM/aidar-bd/data/downloads/PMC9477272/main.xml",
+      "file_path": "data/downloads/PMC9477272/main.xml",
       "source_type": "xml_text",
       "type": "text",
       "page_number": 1,
@@ -3785,13 +3785,13 @@
         "study_period_start_year": {
           "id": "prov-25-study_period_start_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2016
         },
         "study_period_end_year": {
           "id": "prov-25-study_period_end_year",
           "page_number": 1,
-          "target_text": "2016\u20132018",
+          "target_text": "2016–2018",
           "normalized": 2018
         },
         "pathogen_or_condition": {

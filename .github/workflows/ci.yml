@@ -1,0 +1,26 @@
+name: AIDaR-BD Pipeline CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Run Track 1 pipeline (CI mode)
+        run: uv run scripts/run_pipeline.py --config configs/track1_biomedical.json --ci-mode
+
+      - name: Run Track 2 pipeline (CI mode)
+        run: uv run scripts/run_pipeline.py --config configs/track2_crop_g2p.json --ci-mode
+
+      - name: Run automated pipeline test suite
+        run: uv run --with pytest --with pandas --with pyarrow --with jsonschema pytest -v tests/test_pipeline.py
