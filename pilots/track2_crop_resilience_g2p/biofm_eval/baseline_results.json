@@ -1,0 +1,57 @@
+{
+  "benchmark": "BD-CropResilience-BioFM-Eval v1.0",
+  "split_protocol": "strict_chromosome_held_out",
+  "tasks": {
+    "task1a_gc_shortcut_sanity_check": {
+      "description": "GC-content-only classifier on chromosome-held-out test split (expected ~0.50 AUROC confirming GC-matched controls remove base-composition shortcuts).",
+      "model": "GC-only LogisticRegression",
+      "n_eval": 102,
+      "n_pos": 51,
+      "n_neg": 51,
+      "auroc": 0.5473,
+      "auprc": 0.5672,
+      "f1_at_0.5": 0.5347
+    },
+    "task1b_dna_locus_classification": {
+      "description": "Binary classification of trait-associated 1,024 bp loci vs. GC-matched >=250 kb background controls on unseen chromosomes.",
+      "model": "DNA k-mer (k=4,5) TF-IDF + L2 LogisticRegression",
+      "n_train_val": 788,
+      "n_eval": 102,
+      "n_pos": 51,
+      "n_neg": 51,
+      "auroc": 0.609,
+      "auprc": 0.666,
+      "f1_at_0.5": 0.5686
+    },
+    "task1c_cross_species_rice_to_wheat": {
+      "description": "Zero-shot cross-species transfer: trained exclusively on Oryza sativa, evaluated on Triticum aestivum.",
+      "model": "DNA k-mer (k=4,5) TF-IDF + L2 LogisticRegression",
+      "n_train_rice": 766,
+      "n_eval": 124,
+      "n_pos": 62,
+      "n_neg": 62,
+      "auroc": 0.7466,
+      "auprc": 0.7593,
+      "f1_at_0.5": 0.6555
+    },
+    "task2_quantitative_neg_log10_p_ranking": {
+      "description": "Sequence-to-association-strength ranking (-log10(p-value)) on unseen test chromosomes.",
+      "model": "DNA k-mer (k=4,5) TF-IDF + Ridge",
+      "n_train_val": 290,
+      "n_test": 28,
+      "spearman_rho": 0.0411,
+      "spearman_pvalue": 0.8357
+    },
+    "task3_protein_stress_gene_classification": {
+      "description": "Binary classification of curated stress-associated crop proteins vs. chromosome-matched background proteins on unseen chromosomes (baseline for ESM-2/ProtTrans/SaProt).",
+      "model": "Protein AA 1-2mer TF-IDF + L2 LogisticRegression",
+      "n_train_val": 416,
+      "n_eval": 28,
+      "n_pos": 14,
+      "n_neg": 14,
+      "auroc": 0.3418,
+      "auprc": 0.4343,
+      "f1_at_0.5": 0.4667
+    }
+  }
+}

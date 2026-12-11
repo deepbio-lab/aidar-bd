@@ -1,0 +1,111 @@
+{
+  "benchmark_name": "BD-CropResilience-BioFM-Eval v1.0",
+  "source_dataset": "curation_outputs/aidar_bd_pilot2_crop_g2p.json",
+  "seed": 42,
+  "window_bp": 1024,
+  "ld_collapse_bp": 10000,
+  "negative_min_distance_bp": 250000,
+  "assembly_purity_policy": "Strict exact assembly match (IRGSP-1.0 for Oryza sativa; IWGSC RefSeq v1.0 for Triticum aestivum). Cross-assembly records are excluded from DNA coordinate windows.",
+  "excluded_non_matching_assembly_records": {
+    "Triticum aestivum | IWGSC RefSeq v2.1": 45,
+    "missing_physical_pos_mb": 27,
+    "unmapped_chrom:Triticum aestivum:UN": 17,
+    "Oryza sativa | Indica rice reference assembly (CM020682.1-CM020693.1)": 40
+  },
+  "chromosome_split_protocol": {
+    "oryza_sativa": {
+      "1": "train",
+      "2": "train",
+      "3": "train",
+      "4": "train",
+      "5": "train",
+      "6": "train",
+      "7": "train",
+      "8": "train",
+      "9": "val",
+      "10": "val",
+      "11": "test",
+      "12": "test"
+    },
+    "triticum_aestivum": {
+      "1A": "train",
+      "1B": "train",
+      "2A": "train",
+      "2B": "train",
+      "3B": "train",
+      "7B": "train",
+      "1D": "val",
+      "4A": "val",
+      "2D": "val",
+      "5B": "test",
+      "6D": "test"
+    },
+    "chromosome_leakage_verified": true
+  },
+  "dna_benchmark": {
+    "file": "pilots/track2_crop_resilience_g2p/biofm_eval/dna_locus_benchmark.parquet",
+    "total_sequences": 890,
+    "positive_loci": 445,
+    "negative_controls": 445,
+    "mean_positive_gc": 0.4538,
+    "mean_negative_gc": 0.441,
+    "gc_delta_abs": 0.0128,
+    "by_species": {
+      "Oryza sativa": {
+        "0": 383,
+        "1": 383
+      },
+      "Triticum aestivum": {
+        "0": 62,
+        "1": 62
+      }
+    },
+    "by_split": {
+      "test": {
+        "0": 51,
+        "1": 51
+      },
+      "train": {
+        "0": 350,
+        "1": 350
+      },
+      "val": {
+        "0": 44,
+        "1": 44
+      }
+    },
+    "with_quantitative_pvalue": 318
+  },
+  "protein_benchmark": {
+    "file": "pilots/track2_crop_resilience_g2p/biofm_eval/protein_eval_benchmark.parquet",
+    "total_proteins": 444,
+    "positive_stress_genes": 222,
+    "negative_background_genes": 222,
+    "by_species": {
+      "Oryza sativa": {
+        "0": 222,
+        "1": 222
+      }
+    },
+    "by_split": {
+      "test": {
+        "0": 14,
+        "1": 14
+      },
+      "train": {
+        "0": 194,
+        "1": 194
+      },
+      "val": {
+        "0": 14,
+        "1": 14
+      }
+    }
+  },
+  "target_foundation_models": [
+    "AgroNT (InstaDeep plant DNA LM)",
+    "PlantCAD / PlantCAD2 (plant genomic FM)",
+    "Evo 2 / Nucleotide Transformer v2 (general genomic FMs)",
+    "ESM-2 / ProtTrans / SaProt (protein FMs on protein_eval_benchmark.parquet)"
+  ]
+}

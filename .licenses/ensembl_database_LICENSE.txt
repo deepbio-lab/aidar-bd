@@ -1,0 +1,3 @@
+Ensembl REST API User Notification
+Timestamp: 2026-12-11T20:36:00+06:00
+Notice: Users must check the Ensembl terms of use and rate-limit policies at https://useast.ensembl.org/index.html and https://github.com/Ensembl/ensembl-rest/wiki before querying or redistributing Ensembl Plants genomic/protein sequences.

@@ -1,45 +1,56 @@
-# AIDaR-BD Dataset Card: Pilot 2 — Bangladesh Crop Resilience Genotype-to-Phenotype (`BD-CropResilience-G2P`)
+# AIDaR-BD Dataset Card: Track 2 — Bangladesh Crop Resilience Genotype-to-Phenotype & BioFM Evaluation Suite (`BD-CropResilience-G2P`)
 
 ## 1. Summary
 
-- **Dataset ID:** `aidar-bd-pilot2-crop-g2p-v1`
-- **Track:** Track 2 — Climate-Resilient Crops & Agriculture (DeepBio BioFM Wave 1)
-- **Version:** `v1.0`
-- **Release Date:** `2026-12-09`
-- **AIDaR-BD Readiness Level:** **L4 — Benchmark & Discovery Ready** (`100.0 / 100` automated score via `scripts/validate_and_score.py`)
+- **Dataset ID:** `aidar-bd-track2-crop-g2p-v2`
+- **Track:** Track 2 — Climate-Resilient Crops & Agriculture (DeepBio BioFM Evaluation Wave 2)
+- **Version:** `v2.0`
+- **Release Date:** `2026-12-11`
+- **AIDaR-BD Readiness Level:** **L4 — AI/ML & Discovery Ready (Strict v2.0)** (`100.0 / 100` automated score via `scripts/validate_and_score.py`)
 - **Primary Schema:** `schemas/crop_g2p_v1.schema.json`
-- **Records / Source Papers:** **337** provenance-verified QTL and GWAS genetic association records across **3** CC BY 4.0 open-access publications covering Bangladeshi coastal salinity-tolerant rice landraces (*Capsule* and *Horkuch*) and Jashore, Bangladesh wheat blast GWAS evaluations
+- **Curated Corpus:** **992** provenance-verified QTL and GWAS records (**678** unique loci) across **10** CC BY 4.0 open-access Bangladesh crop studies spanning **all 12 rice chromosomes** (*Oryza sativa*) and **14 wheat chromosomes** (*Triticum aestivum*) across 5 stress/trait domains (`salinity`, `submergence`/flooded, `drought`/AWD, `wheat_blast`, `biotic_other`/spot blotch, and `agronomic_baseline`).
+- **BioFM Evaluation Suite (`biofm_eval/`):**
+  - **DNA Locus Benchmark (`dna_locus_benchmark.parquet`):** **890** real 1,024 bp reference DNA windows from Ensembl Plants (`IRGSP-1.0` & `IWGSC RefSeq v1.0`): **445** LD-collapsed (≥10 kb) positive loci paired 1:1 with chromosome-matched, GC-matched background controls (≥250 kb away, `|ΔGC| = 0.0128`) under **strict chromosome-held-out** `train`/`val`/`test` splits.
+  - **Protein Stress-Gene Benchmark (`protein_eval_benchmark.parquet`):** **444** real canonical crop proteins from Ensembl Plants (**222** curated stress-associated `OsXXg...` genes paired 1:1 with **222** chromosome-matched background proteins ≥250 kb from associated loci).
 
-## 2. Scientific Purpose & BioFM Use Cases
+## 2. Foundation Model Evaluation Tasks & Zero-GPU Baselines
 
-Designed specifically for **DeepBio's Biological Foundation Models for Biology for Bangladesh**, this pilot pairs literature-extracted quantitative crop stress traits (`LOD`, `PVE %`, `p-value`, `additive_effect`) with **genomic bridge fields** (`genome_assembly`, `chromosome`, `position_cm`, `physical_pos_mb`, `marker_name`, `locus_or_qtl_name`, `ncbi_taxon_id`, Plant Trait Ontology `TO:` IDs) to power:
-- Fine-tuning and benchmarking plant genomic foundation models on Bangladesh salinity tolerance and wheat blast resistance
-- Cross-species synteny and candidate-gene prioritization for climate-resilient breeding (CRISPR / MAS)
-- Double-curated SUSL-style gold benchmark creation with Bangladeshi agronomy/biotech fellows
+Designed for benchmarking DNA and Protein Foundation Models (**AgroNT, PlantCAD/PlantCAD2, Evo 2, Nucleotide Transformer v2, ESM-2, ProtTrans, SaProt**) on Bangladesh climate-resilience genomics:
 
-## 3. Source Corpus & Open-Access Licensing
+| Eval Task | Split Protocol | Zero-GPU Reference Baseline | Test Metric |
+| :--- | :--- | :--- | :--- |
+| **Task 1A — GC-Shortcut Sanity Check** | Unseen chromosomes (`n=102`) | GC-only Logistic Regression | `AUROC = 0.5473` *(confirms GC-matched controls prevent base-composition shortcuts)* |
+| **Task 1B — DNA Locus Classification** | Unseen chromosomes (`Chr11/12`, `5B/6D`, `n=102`) | DNA 4–5mer TF-IDF + L2 LogReg | `AUROC = 0.6090`, `AUPRC = 0.6660` |
+| **Task 1C — Cross-Species Transfer (`Rice → Wheat`)** | Zero-shot across species (`n=124`) | DNA 4–5mer TF-IDF + L2 LogReg | `AUROC = 0.7466`, `AUPRC = 0.7593` |
+| **Task 2 — Quantitative `-log10(p)` Ranking** | Unseen chromosomes (`n=28`) | DNA 4–5mer TF-IDF + Ridge | `Spearman ρ = 0.0411` *(bag-of-k-mers fails; key BioFM challenge)* |
+| **Task 3 — Protein Stress-Gene Classification** | Unseen chromosomes (`n=28`) | Protein AA 1–2mer TF-IDF + L2 LogReg | `AUROC = 0.3418`, `AUPRC = 0.4343` *(baseline for ESM-2/ProtTrans/SaProt)* |
 
-> Discovered via **OpenAlex** (https://developers.openalex.org/) and retrieved via **`paper-finder`** (PMC S3 + OpenAlex). Users are responsible for complying with the terms of use of all external services and the CC BY 4.0 licenses of all original publications below.
+> **Strict Assembly Purity:** Only records matching live Ensembl Plants assemblies (`IRGSP-1.0` for rice, `IWGSC RefSeq v1.0` for wheat) enter DNA coordinate window extraction. Cross-assembly studies (`PMC13258015` IWGSC RefSeq v2.1; `PMC9569796` Indica `CM020682.1`), cM-only QTLs (`PMC6692794`), and unplaced `UN` markers are explicitly logged in `biofm_eval/eval_manifest.json` and excluded from DNA windows to prevent coordinate-shift artifacts.
 
-| Paper ID | DOI | Title | Year | License | URL | Source Modality | Verified Records |
-| :--- | :--- | :--- | :---: | :--- | :--- | :--- | :---: |
-| `PMC6692794` | `10.1186/s12284-019-0319-5` | Assessing trait contribution and mapping novel QTL for salinity tolerance using the Bangladeshi rice landrace Capsule | 2019 | CC BY 4.0 | https://doi.org/10.1186/s12284-019-0319-5 | `main.pdf` Table 3 (pp. 9–10) | 27 |
-| `PMC9569374` | `10.1038/s41598-022-21737-9` | Salt tolerance QTLs of an endemic rice landrace, Horkuch at seedling and reproductive stages | 2022 | CC BY 4.0 | https://doi.org/10.1038/s41598-022-21737-9 | `MOESM2_ESM.xlsx` (`Table S2` + `Table S5`) + `main.pdf` | 14 |
-| `PMC7532450` | `10.1038/s41598-020-72735-8` | Genome-wide association mapping for wheat blast resistance in CIMMYT’s international screening nurseries evaluated in Bolivia and Bangladesh | 2020 | CC BY 4.0 | https://doi.org/10.1038/s41598-020-72735-8 | `MOESM8_ESM.xlsx` (`Table S6`, Jashore 2019) + `main.pdf` | 296 |
+## 3. Source Corpus & Open-Access Licensing (10 CC BY 4.0 Studies)
 
-## 4. Curation & Provenance Verification Audit
+> Discovered via **OpenAlex** (https://developers.openalex.org/), retrieved via **`paper-finder`** (PMC S3 + OpenAlex), and grounded to reference sequences via **Ensembl Plants REST API** (https://useast.ensembl.org/index.html, https://github.com/Ensembl/ensembl-rest/wiki). Restrictive non-derivative papers (e.g., `PMC11182691`, CC BY-NC-ND) were explicitly excluded in `discovered_sources.json`.
 
-- **Discovery Manifest:** `pilots/track2_crop_resilience_g2p/discovered_sources.json`
-- **Retrieval & Decomposition:** DeepMind Science `paper-finder` (`get_papers.py`) + `paper-processing` (`process_paper.py` & `file_parsers.py`)
-- **Taxonomic & Trait Ontology Standardization:** EMBL-EBI OLS (`embl-ebi-ols` skill: `NCBITaxon` and Plant Trait Ontology `TO`)
-- **Deterministic Provenance Verification:** DeepMind Science `dataset-curator` (`verify_provenance.py`)
-  - **Verified Records:** `337 / 337` (`100%`)
-  - **Rejected Records:** `0`
-  - **Anti-Over-Inclusion Discipline:** Unvetted genome-wide QTL interval gene dumps (`PMC9569374` `MOESM3_ESM.xlsx`, ~6,000 background genes) were intentionally excluded per Willmore et al. (2026) Appendix B rules.
+| Paper ID | DOI | Crop / Stress | Population / Bangladesh Context | Year | License | Verified Records |
+| :--- | :--- | :--- | :--- | :---: | :--- | :---: |
+| `PMC6692794` | `10.1186/s12284-019-0319-5` | Rice / `salinity` | Capsule × BRRI dhan29 (Coastal BD) | 2019 | CC BY 4.0 | 27 |
+| `PMC9569374` | `10.1038/s41598-022-21737-9` | Rice / `salinity` | Horkuch × IR29 (Coastal BD; DU & BRRI) | 2022 | CC BY 4.0 | 14 |
+| `PMC7532450` | `10.1038/s41598-020-72735-8` | Wheat / `wheat_blast` | CIMMYT nurseries (Jashore, BD) | 2020 | CC BY 4.0 | 296 |
+| `PMC8570475` | `10.1371/journal.pone.0259456` | Rice / `salinity` | 176 Bangladesh rice landraces (DU, Dhaka; `OsXXg` genes) | 2021 | CC BY 4.0 | 313 |
+| `PMC6646650` | `10.1186/s12284-019-0307-9` | Rice / `submergence` & `drought` (CF/AWD) | BAAP (Mymensingh, BD; grain/shoot arsenic) | 2019 | CC BY 4.0 | 74 |
+| `PMC7841440` | `10.3389/fgene.2020.613217` | Wheat / `biotic_other` (Spot blotch) | 139 South Asia lines (BARI Jamalpur, BD & India; `TraesCS` genes) | 2021 | CC BY 4.0 | 44 |
+| `PMC13258015` | `10.1371/journal.pone.0349201` | Wheat / `wheat_blast` | 432 Bangladesh common wheat genotypes (Jashore, BD) | 2026 | CC BY 4.0 | 45 |
+| `PMC9569796` | `10.3390/ijms231911376` | Rice / `salinity` (reproductive) | Hasawi × BRRI dhan28 (BD mega-variety) | 2022 | CC BY 4.0 | 40 |
+| `PMC7644878` | `10.3389/fpls.2020.576479` | Rice / `salinity` (hydroponic & soil) | Bengal & Assam Aus Panel (300 cultivars) | 2020 | CC BY 4.0 | 94 |
+| `PMC6129953` | `10.3389/fpls.2018.01223` | Rice / `agronomic_baseline` (yield & flowering) | BAAP (Mymensingh & Madhupur, BD; AWD/CF) | 2018 | CC BY 4.0 | 45 |
 
-## 5. Files & Reproduction
+## 4. Verification & Reproduction
 
-- **Merged Verified Dataset (JSON + `provenance`):** `curation_outputs/aidar_bd_pilot2_crop_g2p.json`
-- **Aggregated Verification Summary:** `curation_outputs/aidar_bd_pilot2_crop_g2p.verification_summary.json`
-- **Automated Readiness Report:** `pilots/track2_crop_resilience_g2p/readiness_report.json`
-- **Tabular Exports:** `pilots/track2_crop_resilience_g2p/dataset.csv`, `pilots/track2_crop_resilience_g2p/dataset.jsonl`
+- **Deterministic Provenance Verification (`verify_provenance.py`):** `992 / 992` verified (`0` rejected), `100%` portable relative paths.
+- **Leakage-Free ML Splits (`ml_ready/`):** 99 `(chromosome, paper_id)` groups (`overlap = 0`): `train=694`, `val=149`, `test=149`.
+- **Reproduce End-to-End:**
+  ```bash
+  uv run scripts/run_pipeline.py --config configs/track2_crop_g2p.json
+  uv run scripts/build_biofm_eval.py
+  uv run scripts/eval_biofm_baseline.py
+  ```

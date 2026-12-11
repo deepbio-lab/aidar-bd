@@ -22,5 +22,8 @@ jobs:
       - name: Run Track 2 pipeline (CI mode)
         run: uv run scripts/run_pipeline.py --config configs/track2_crop_g2p.json --ci-mode
 
+      - name: Verify BioFM zero-GPU baseline evaluation harness
+        run: uv run scripts/eval_biofm_baseline.py
+
       - name: Run automated pipeline test suite
         run: uv run --with pytest --with pandas --with pyarrow --with jsonschema pytest -v tests/test_pipeline.py

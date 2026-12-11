@@ -1,24 +1,65 @@
 {
   "merged_output": "curation_outputs/aidar_bd_pilot2_crop_g2p.json",
   "source_files": [
+    "PMC13258015.json",
+    "PMC6129953.json",
+    "PMC6646650.json",
     "PMC6692794.json",
     "PMC7532450.json",
-    "PMC9569374.json"
+    "PMC7644878.json",
+    "PMC7841440.json",
+    "PMC8570475.json",
+    "PMC9569374.json",
+    "PMC9569796.json"
   ],
-  "total_records": 337,
+  "total_records": 992,
   "per_paper_record_counts": {
+    "PMC13258015": 45,
+    "PMC6129953": 45,
+    "PMC6646650": 74,
     "PMC6692794": 27,
     "PMC7532450": 296,
-    "PMC9569374": 14
+    "PMC7644878": 94,
+    "PMC7841440": 44,
+    "PMC8570475": 313,
+    "PMC9569374": 14,
+    "PMC9569796": 40
   },
-  "verification_reports_found": 3,
-  "total_verified_records": 337,
+  "verification_reports_found": 10,
+  "total_verified_records": 992,
   "total_rejected_records": 0,
   "ungrounded_field_counts": {
-    "record_id": 337,
-    "notes": 337
+    "record_id": 992,
+    "notes": 992
   },
   "per_paper_verification": {
+    "PMC13258015": {
+      "verified_records": 45,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 45,
+        "notes": 45
+      },
+      "failure_count": 0
+    },
+    "PMC6129953": {
+      "verified_records": 45,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 45,
+        "notes": 45
+      },
+      "failure_count": 0
+    },
+    "PMC6646650": {
+      "verified_records": 74,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 74,
+        "notes": 74
+      },
+      "failure_count": 0
+    },
     "PMC6692794": {
       "verified_records": 27,
       "rejected_records": 0,
@@ -37,12 +78,48 @@
       },
       "failure_count": 0
     },
+    "PMC7644878": {
+      "verified_records": 94,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 94,
+        "notes": 94
+      },
+      "failure_count": 0
+    },
+    "PMC7841440": {
+      "verified_records": 44,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 44,
+        "notes": 44
+      },
+      "failure_count": 0
+    },
+    "PMC8570475": {
+      "verified_records": 313,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 313,
+        "notes": 313
+      },
+      "failure_count": 0
+    },
     "PMC9569374": {
       "verified_records": 14,
       "rejected_records": 0,
       "ungrounded_field_counts": {
         "record_id": 14,
         "notes": 14
+      },
+      "failure_count": 0
+    },
+    "PMC9569796": {
+      "verified_records": 40,
+      "rejected_records": 0,
+      "ungrounded_field_counts": {
+        "record_id": 40,
+        "notes": 40
       },
       "failure_count": 0
     }

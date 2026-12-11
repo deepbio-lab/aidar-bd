@@ -32,16 +32,18 @@ aidar-bd/
 │   ├── merge_curation_outputs.py               # Deterministic per-paper merger + duplicate record_id check
 │   ├── prepare_ml_dataset.py                   # Deduplication QC, leakage-free group splits, Parquet & SHA-256
 │   ├── validate_and_score.py                   # Strict v2.0 JSON Schema + L0–L4 readiness scorer
-│   └── evaluate_benchmark.py                   # Programmatic 1-to-1 Precision/Recall/F1 & Human R1 vs. R2 evaluator
+│   ├── evaluate_benchmark.py                   # Programmatic 1-to-1 Precision/Recall/F1 & Human R1 vs. R2 evaluator
+│   ├── build_biofm_eval.py                     # Ensembl Plants DNA (1,024 bp + GC-matched neg) & Protein BioFM eval builder
+│   └── eval_biofm_baseline.py                  # Zero-GPU BioFM baseline harness (GC check, k-mer, Rice->Wheat, protein)
 ├── tests/
-│   └── test_pipeline.py                        # Automated pytest suite (schemas, portability, zero-leakage, F1)
-├── .github/workflows/ci.yml                    # Automated CI running both pipelines & pytest on every PR
+│   └── test_pipeline.py                        # Automated pytest suite (schemas, portability, zero-leakage, BioFM eval, F1)
+├── .github/workflows/ci.yml                    # Automated CI running both pipelines, BioFM baseline & pytest on every PR
 ├── pilots/
 │   ├── track1_biomedical_amr_dengue/           # Pilot 1: 60 verified AMR & arbovirus records (L4, 100/100)
-│   └── track2_crop_resilience_g2p/             # Pilot 2: 337 verified rice salinity & wheat blast QTL/GWAS records (L4, 100/100)
+│   └── track2_crop_resilience_g2p/             # Track 2: 992 verified crop G2P records across 10 papers + BioFM eval suite (L4, 100/100)
 ├── curation_outputs/
 │   ├── aidar_bd_pilot1_biomedical.json         # Merged Pilot 1 verified dataset (60/60)
-│   ├── aidar_bd_pilot2_crop_g2p.json           # Merged Pilot 2 verified dataset (337/337)
+│   ├── aidar_bd_pilot2_crop_g2p.json           # Merged Track 2 verified dataset (992/992 across 10 CC BY papers)
 │   └── <PMCID>.json                            # Per-paper verified outputs + .verification_report.json
 ├── paper_ids.txt                               # Pilot 1 PMCID list
 └── paper_ids_track2.txt                        # Pilot 2 PMCID list
@@ -65,31 +67,37 @@ See [pilots/track1_biomedical_amr_dengue/DATASET_CARD.md](pilots/track1_biomedic
 
 ---
 
-## Track 2 Pilot Summary (`BD-CropResilience-G2P` — DeepBio BioFM Wave 1)
+## Track 2 Summary (`BD-CropResilience-G2P` & BioFM Evaluation Suite)
 
-Pilot 2 curates **337 quantitative crop genotype-to-phenotype records** (QTL & GWAS) across **3 CC BY 4.0 open-access studies** discovered via OpenAlex and retrieved with full PDFs and supplementary Excel workbooks via `paper-finder`:
+Track 2 curates **992 quantitative crop genotype-to-phenotype records** (**678** unique loci) across **10 CC BY 4.0 open-access Bangladesh studies** (rice salinity, flooded/AWD arsenic, yield/flowering, wheat blast, and wheat spot blotch), grounded into a **DNA + Protein Foundation Model Evaluation Suite** (`pilots/track2_crop_resilience_g2p/biofm_eval/`) via Ensembl Plants (`IRGSP-1.0` & `IWGSC RefSeq v1.0`):
 
-| Metric | Pilot 2 Result |
+| Metric | Track 2 Result |
 | :--- | :--- |
-| **AIDaR-BD Readiness Level** | **L4 — Benchmark & Discovery Ready** (`100.0 / 100`) |
-| **Source Publications** | 3 open-access papers (`PMC6692794` *Capsule* rice, `PMC9569374` *Horkuch* rice, `PMC7532450` Jashore wheat blast GWAS) |
-| **Verified / Rejected Records** | `337 / 337` verified (`0` rejected across PDF Table 3 bounding boxes & Excel Table S2/S5/S6 cells) |
-| **Schema Conformance** | `337 / 337` valid against `crop_g2p_v1.schema.json` (with `NCBITaxon` + Plant Trait Ontology `TO:` IDs) |
+| **AIDaR-BD Readiness Level** | **L4 — AI/ML & Discovery Ready (Strict v2.0)** (`100.0 / 100`) |
+| **Source Publications** | **10** CC BY 4.0 papers (`PMC6692794`, `PMC9569374`, `PMC7532450`, `PMC8570475`, `PMC6646650`, `PMC7841440`, `PMC13258015`, `PMC9569796`, `PMC7644878`, `PMC6129953`) |
+| **Verified / Rejected Records** | `992 / 992` verified (`0` rejected across PDF tables & Excel supplements; `678` unique loci) |
+| **Leakage-Free ML Splits** | `train=694`, `val=149`, `test=149` across `99` `(chromosome, paper_id)` groups (`overlap=0`) |
+| **BioFM DNA Eval Benchmark** | **890** real 1,024 bp reference sequences (`445` LD-collapsed loci / `445` chromosome- & GC-matched ≥250 kb controls, `|ΔGC|=0.0128`, strict unseen-chromosome test split) |
+| **BioFM Protein Eval Benchmark** | **444** real canonical crop proteins (`222` curated stress genes / `222` chromosome-matched background genes) |
+| **Zero-GPU Baseline Floors** | DNA unseen-chr `AUROC=0.6090` (vs. GC-only `0.5473`), Rice→Wheat zero-shot `AUROC=0.7466`, `-log10(p)` `Spearman ρ=0.0411`, Protein unseen-chr `AUROC=0.3418` |
 
-See [pilots/track2_crop_resilience_g2p/DATASET_CARD.md](pilots/track2_crop_resilience_g2p/DATASET_CARD.md) for full citations, open-access licenses, and audit details.
+See [pilots/track2_crop_resilience_g2p/DATASET_CARD.md](pilots/track2_crop_resilience_g2p/DATASET_CARD.md) for full citations, assembly-purity policy, and BioFM benchmarking protocol.
 
 ---
 
-## Quickstart (One-Command Reproducible Pipeline & Tests)
+## Quickstart (One-Command Reproducible Pipeline, BioFM Eval & Tests)
 
 Requires [`uv`](https://docs.astral.sh/uv/) (Python >= 3.10).
 
 ```bash
-# Run the full 6-stage reproducible pipeline (Manifest -> Portability -> Merge -> Leakage-Free Splits/Parquet/SHA-256 -> Strict v2.0 L4 Score -> JSON/CSV F1 Check)
+# Run the full 6-stage reproducible curation & ML-readiness pipelines
 uv run scripts/run_pipeline.py --config configs/track1_biomedical.json
 uv run scripts/run_pipeline.py --config configs/track2_crop_g2p.json
 
-# Run the automated regression & zero-leakage test suite
+# Run the zero-GPU BioFM baseline evaluation harness on chromosome-held-out test splits
+uv run scripts/eval_biofm_baseline.py
+
+# Run the automated regression, zero-leakage & BioFM eval integrity test suite
 uv run --with pytest --with pandas --with pyarrow --with jsonschema pytest -v tests/test_pipeline.py
 ```
 

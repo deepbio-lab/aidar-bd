@@ -2,9 +2,9 @@
   "dataset_path": "curation_outputs/aidar_bd_pilot2_crop_g2p.json",
   "schema_path": "schemas/crop_g2p_v1.schema.json",
   "seed": 42,
-  "total_observations": 337,
-  "unique_entities": 80,
-  "redundancy_ratio": 0.7626,
+  "total_observations": 992,
+  "unique_entities": 678,
+  "redundancy_ratio": 0.3165,
   "split_group_fields": [
     "chromosome",
     "paper_id"
@@ -17,19 +17,19 @@
     "trait_name"
   ],
   "split_row_counts": {
-    "train": 271,
-    "val": 33,
-    "test": 33
+    "train": 694,
+    "val": 149,
+    "test": 149
   },
   "split_group_counts": {
-    "train": 1,
-    "val": 8,
-    "test": 10
+    "train": 59,
+    "val": 19,
+    "test": 21
   },
   "group_overlap_count": 0,
   "leakage_free_verified": true,
   "heterogeneity_warnings": [
-    "Multiple genome_assembly values present: ['IRGSP (Nipponbare)', 'IWGSC RefSeq v1.0 (Chinese Spring)', 'Nipponbare (Phytozome v9)'] (lift over per species before cross-study coordinate joins)."
+    "Multiple genome_assembly values present: ['IRGSP (Nipponbare)', 'IRGSP-1.0', 'IWGSC RefSeq v1.0 (Chinese Spring)', 'IWGSC RefSeq v2.1', 'Indica rice reference assembly (CM020682.1-CM020693.1)', 'Nipponbare (Phytozome v9)'] (lift over per species before cross-study coordinate joins)."
   ],
   "column_missingness": {
     "record_id": 0.0,
@@ -47,20 +47,20 @@
     "stress_condition": 0.0,
     "association_type": 0.0,
     "trait_name": 0.0,
-    "crop_ontology_id": 0.0178,
-    "crop_ontology_name": 0.0178,
-    "locus_or_qtl_name": 0.0772,
-    "gene_id": 1.0,
-    "gene_symbol": 1.0,
-    "marker_name": 0.0415,
+    "crop_ontology_id": 0.0988,
+    "crop_ontology_name": 0.0988,
+    "locus_or_qtl_name": 0.4163,
+    "gene_id": 0.6401,
+    "gene_symbol": 0.9335,
+    "marker_name": 0.0141,
     "genome_assembly": 0.0,
     "chromosome": 0.0,
-    "position_cm": 0.8783,
-    "physical_pos_mb": 0.0801,
-    "lod_score": 0.8783,
-    "p_value": 0.1217,
-    "pve_pct": 0.0,
-    "additive_effect": 0.0,
+    "position_cm": 0.9183,
+    "physical_pos_mb": 0.0272,
+    "lod_score": 0.9183,
+    "p_value": 0.2671,
+    "pve_pct": 0.62,
+    "additive_effect": 0.5302,
     "location_site": 0.0,
     "notes": 0.0
   }

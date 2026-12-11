@@ -2,11 +2,9 @@
 # /// script
 # requires-python = ">=3.10"
 # dependencies = [
-#   "office-oxide",
 #   "openpyxl",
 #   "pandas",
-#   "striprtf",
-#   "xlrd>=2.0.2",
+#   "pymupdf",
 # ]
 # ///
 """Build Pilot 2 (Track 2: BD-CropResilience-G2P) raw curation JSON files from downloaded PDFs and Excel supplements."""
@@ -19,8 +17,10 @@ import sys
 from pathlib import Path
 from typing import Any
 
+import argparse
 import os
 import openpyxl
+import pymupdf
 
 def _read_excel_sheets(xlsx_path: str):
     wb = openpyxl.load_workbook(xlsx_path, data_only=True)
@@ -99,6 +99,29 @@ TO_MAP: dict[str, tuple[str | None, str | None]] = {
     "Spikelet fertility": ("TO:0000180", "spikelet fertility"),
     "Harvest index": ("TO:0000128", "harvest index"),
     "Wheat blast disease index": ("TO:0000439", "fungal disease response"),
+    "Wheat spot blotch disease severity": ("TO:0020053", "wheat spot blotch disease response"),
+    "Grain arsenic concentration": ("TO:0006054", "arsenic content trait"),
+    "Shoot arsenic concentration": ("TO:1000052", "shoot system arsenic content"),
+    "Grain yield": ("TO:0000396", "grain yield trait"),
+    "Flowering time": ("TO:0002616", "flowering time trait"),
+    "Chlorophyll a content": ("TO:0000293", "chlorophyll a content"),
+    "Chlorophyll b content": ("TO:0000295", "chlorophyll b content"),
+    "Shoot weight": ("TO:0000568", "shoot axis weight"),
+    "Root weight": ("TO:0000279", "root weight"),
+    "Root thickness": ("TO:0000306", "root thickness"),
+    "Shoot thickness": ("TO:0000339", "stem thickness"),
+    "Unfilled spikelet number": ("TO:0000028", "unfilled grain number"),
+    "Percent filled spikelets": ("TO:0000180", "spikelet fertility"),
+    "Relative shoot biomass": ("TO:0000552", "shoot dry weight"),
+    "Relative root biomass": ("TO:0000078", "root dry weight"),
+    "Relative total biomass": ("TO:0000457", "biomass yield"),
+    "Relative shoot length": (None, None),
+    "Relative root length": ("TO:0000227", "root length"),
+    "Relative tiller number": ("TO:0000346", "tiller number"),
+    "Root potassium (K+) concentration": ("TO:0000513", "potassium concentration"),
+    "Root sodium (Na+) concentration": ("TO:0000526", "sodium concentration"),
+    "Shoot potassium (K+) concentration": ("TO:0000513", "potassium concentration"),
+    "Shoot sodium (Na+) concentration": ("TO:0000526", "sodium concentration"),
 }
 
 
@@ -645,13 +668,1130 @@ def build_pmc7532450() -> list[dict[str, Any]]:
     return recs
 
 
-def main() -> None:
-    papers = {
-        "PMC6692794": build_pmc6692794(),
-        "PMC9569374": build_pmc9569374(),
-        "PMC7532450": build_pmc7532450(),
+def build_pmc8570475() -> list[dict[str, Any]]:
+    """Extract all gene-mapped salinity GWAS associations from Alam et al. (2021) Supplementary Table 8 (pone.0259456.s016.xlsx)."""
+    pid = "PMC8570475"
+    pdf = f"data/downloads/{pid}/main.pdf"
+    xlsx = f"data/downloads/{pid}/pone.0259456.s016.xlsx"
+    doi = "10.1371/journal.pone.0259456"
+
+    sheets = {s.sheet_name: s for s in file_parsers.read_tabular_file(str(REPO / xlsx))}
+    ws = sheets["Sheet1"]
+
+    trait_map = {
+        "Chlorophyll_A": "Chlorophyll a content",
+        "Chlorophyll_B": "Chlorophyll b content",
+        "Lost_Chlorophyll_B": "Chlorophyll b content",
+        "Stress_Chlorophyll_A": "Chlorophyll a content",
+        "Stress_Chlorophyll_B": "Chlorophyll b content",
+        "Lost_Shoot_length": "Shoot length",
+        "Stress_Shoot_length": "Shoot length",
+        "Lost_Root_length": "Root length",
+        "Stress_Root_length": "Root length",
+        "Lost_Root_thickness": "Root thickness",
+        "Root_thickness": "Root thickness",
+        "Stress_Root_thickness": "Root thickness",
+        "Lost_Shoot_thickness": "Shoot thickness",
+        "Shoot_thickness": "Shoot thickness",
+        "Stress_Shoot_thickness": "Shoot thickness",
+        "Lost_Root_weight": "Root weight",
+        "Root_weight": "Root weight",
+        "Lost_Shoot_weight": "Shoot weight",
+        "Stress_Shoot_weight": "Shoot weight",
+        "Shoot_K..": "Shoot potassium (K+) concentration",
+        "Stress_Shoot_K..": "Shoot potassium (K+) concentration",
+        "Root_K..": "Root potassium (K+) concentration",
+        "Stress_Root_K..": "Root potassium (K+) concentration",
+        "Shoot_Na..": "Shoot sodium (Na+) concentration",
+        "Stress_Root_Na..": "Root sodium (Na+) concentration",
+        "SES": "Standard Evaluation System (SES) salt injury score",
     }
-    for pid, recs in papers.items():
+
+    shared_pdf: dict[str, Any] = {
+        "doi": {"file_path": pdf, "source_type": "pdf_text", "page_number": 1, "target_text": doi},
+        "license": {
+            "file_path": pdf,
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Creative Commons Attribution License",
+            "normalized": "CC BY 4.0",
+        },
+        "permissive_license": {
+            "file_path": pdf,
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Creative Commons Attribution License",
+            "normalized": True,
+        },
+        "species": {"file_path": pdf, "source_type": "pdf_text", "page_number": 4, "target_text": "Oryza sativa", "normalized": "Oryza sativa"},
+        "common_name": {"file_path": pdf, "source_type": "pdf_text", "page_number": 1, "target_text": "rice", "normalized": "rice"},
+        "ncbi_taxon_id": {"file_path": pdf, "source_type": "pdf_text", "page_number": 4, "target_text": "Oryza sativa", "normalized": 4530},
+        "population_type": {"file_path": pdf, "source_type": "pdf_text", "page_number": 1, "target_text": "genome-wide association studies", "normalized": "Landrace GWAS panel"},
+        "population_size": {"file_path": pdf, "source_type": "pdf_text", "page_number": 1, "target_text": "176 rice landraces from Bangladesh", "normalized": 176},
+        "stress_category": {"file_path": pdf, "source_type": "pdf_text", "page_number": 1, "target_text": "salinity tolerance", "normalized": "salinity"},
+        "stress_condition": {
+            "file_path": pdf,
+            "source_type": "pdf_text",
+            "page_number": 3,
+            "target_text": "starting from 4dS/m up to 12dS/m",
+            "normalized": "4 to 12 dS/m NaCl hydroponic (seedling stage)",
+        },
+        "association_type": {"file_path": pdf, "source_type": "pdf_text", "page_number": 4, "target_text": "GWAS", "normalized": "GWAS"},
+        "genome_assembly": {
+            "file_path": pdf,
+            "source_type": "pdf_text",
+            "page_number": 4,
+            "target_text": "IRGSP 1.0",
+            "normalized": "IRGSP-1.0",
+        },
+        "location_site": {
+            "file_path": pdf,
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "University of Dhaka, Dhaka, Bangladesh",
+            "normalized": "Dhaka, Bangladesh (176 Bangladeshi rice landraces; Univ. of Dhaka)",
+        },
+    }
+
+    recs: list[dict[str, Any]] = []
+    idx = 0
+    for r in ws.rows:
+        ch_raw = str(r.get("Chromosome", "")).strip()
+        pos_raw = str(r.get("Position", "")).strip()
+        locus_id = str(r.get("Locus_ID", "")).strip()
+        gwas_file = str(r.get("GWAS file", "")).strip()
+        pval_raw = str(r.get("P value", "")).strip()
+        pop_raw = str(r.get("Population", "")).strip()
+        desig_raw = str(r.get("Designation", "")).strip()
+        if not ch_raw or not pos_raw or not locus_id or not gwas_file:
+            continue
+        pos_num = parse_first_float(pos_raw)
+        pval_num = parse_first_float(pval_raw)
+        if pos_num is None or pval_num is None:
+            continue
+
+        idx += 1
+        m_trait = re.sub(r"^GAPIT\.Blink\.", "", gwas_file)
+        m_trait = re.sub(r"\.GWAS\.Results\.csv$", "", m_trait)
+        trait_full = trait_map.get(m_trait, m_trait.replace("_", " "))
+        onto_id, onto_name = TO_MAP.get(trait_full, (None, None))
+        phys_mb = round(pos_num / 1e6, 6)
+        ch_clean = str(int(float(ch_raw))) if ch_raw.replace(".", "", 1).isdigit() else ch_raw
+        marker = f"Chr{ch_clean}_{int(pos_num)}"
+
+        sym_raw = str(r.get("CGSNL Gene Symbol", "") or "").strip()
+        if not sym_raw or sym_raw == "_":
+            sym_raw = str(r.get("RAP-DB Gene Symbol Synonym(s)", "") or "").strip()
+        sym_clean = sym_raw.split(",")[0].strip() if sym_raw and sym_raw != "_" else None
+        desc = str(r.get("Description", "") or "").strip()
+
+        fields = dict(shared_pdf)
+        fields["germplasm_or_population"] = {
+            "target_text": pop_raw,
+            "normalized": f"176 Bangladesh rice landraces ({pop_raw} panel)",
+        }
+        fields["trait_name"] = {"target_text": gwas_file, "normalized": trait_full}
+        if onto_id:
+            fields["crop_ontology_id"] = {"target_text": gwas_file, "normalized": onto_id}
+            fields["crop_ontology_name"] = {"target_text": gwas_file, "normalized": onto_name}
+        fields["gene_id"] = {"target_text": locus_id}
+        if sym_clean:
+            fields["gene_symbol"] = {"target_text": sym_raw, "normalized": sym_clean}
+        fields["chromosome"] = {"target_text": ch_raw, "normalized": f"Chr{ch_clean}"}
+        fields["physical_pos_mb"] = {"target_text": pos_raw, "normalized": phys_mb}
+        fields["marker_name"] = {"target_text": pos_raw, "normalized": marker}
+        fields["p_value"] = {"target_text": pval_raw, "normalized": pval_num}
+
+        prov = {
+            "id": f"prov-{pid}-{idx:03d}",
+            "paper_id": pid,
+            "file_path": xlsx,
+            "source_type": "supplement_table",
+            "type": "text",
+            "table_locator": {"sheet_name": "Sheet1", "row_index": r["_row_index"]},
+            "fields": fields,
+        }
+        recs.append(
+            make_crop_record(
+                record_id=f"{pid}-{idx:03d}",
+                paper_id=pid,
+                doi=doi,
+                license_str="CC BY 4.0",
+                permissive=True,
+                species="Oryza sativa",
+                common_name="rice",
+                ncbi_taxon_id=4530,
+                germplasm=f"176 Bangladesh rice landraces ({pop_raw} panel)",
+                pop_type="Landrace GWAS panel",
+                pop_size=176,
+                stress_cat="salinity",
+                stress_cond="4 to 12 dS/m NaCl hydroponic (seedling stage)",
+                assoc_type="GWAS",
+                trait_name=trait_full,
+                onto_id=onto_id,
+                onto_name=onto_name,
+                qtl_name=None,
+                gene_id=locus_id,
+                gene_symbol=sym_clean,
+                marker_name=marker,
+                genome_assembly="IRGSP-1.0",
+                chromosome=f"Chr{ch_clean}",
+                pos_cm=None,
+                phys_mb=phys_mb,
+                lod=None,
+                p_value=pval_num,
+                pve=None,
+                add_eff=None,
+                location="Dhaka, Bangladesh (176 Bangladeshi rice landraces; Univ. of Dhaka)",
+                notes=f"S8 Table ({desig_raw}, GAPIT Blink, {m_trait}); RAP-DB transcript {r.get('RAP-DB Transcript', '')}; {desc[:120]}".strip(),
+                provenance=prov,
+            )
+        )
+    return recs
+
+
+def build_pmc6646650() -> list[dict[str, Any]]:
+    """Extract all 74 flooded (CF) and AWD grain/shoot arsenic GWAS loci from Norton et al. (2019) MOESM2_ESM.xlsx."""
+    pid = "PMC6646650"
+    pdf = f"data/downloads/{pid}/main.pdf"
+    xlsx = f"data/downloads/{pid}/12284_2019_307_MOESM2_ESM.xlsx"
+    doi = "10.1186/s12284-019-0307-9"
+
+    sheets = {s.sheet_name: s for s in file_parsers.read_tabular_file(str(REPO / xlsx))}
+    ws = sheets["Supplmentary table 1"]
+
+    shared_pdf: dict[str, Any] = {
+        "doi": {"file_path": pdf, "source_type": "pdf_text", "page_number": 1, "target_text": doi},
+        "license": {
+            "file_path": pdf,
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Creative Commons Attribution 4.0 International License",
+            "normalized": "CC BY 4.0",
+        },
+        "permissive_license": {
+            "file_path": pdf,
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Creative Commons Attribution 4.0 International License",
+            "normalized": True,
+        },
+        "species": {"file_path": pdf, "source_type": "pdf_text", "page_number": 2, "target_text": "Oryza sativa", "normalized": "Oryza sativa"},
+        "common_name": {"file_path": pdf, "source_type": "pdf_text", "page_number": 1, "target_text": "Rice", "normalized": "rice"},
+        "ncbi_taxon_id": {"file_path": pdf, "source_type": "pdf_text", "page_number": 2, "target_text": "Oryza sativa", "normalized": 4530},
+        "germplasm_or_population": {
+            "file_path": pdf,
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Bengal and Assam Aus Panel",
+            "normalized": "Bengal and Assam Aus Panel (BAAP)",
+        },
+        "population_type": {"file_path": pdf, "source_type": "pdf_text", "page_number": 1, "target_text": "genome wide association", "normalized": "Aus landrace GWAS panel"},
+        "population_size": {"file_path": pdf, "source_type": "pdf_text", "page_number": 2, "target_text": "Bengal and Assam Aus Panel", "normalized": 266},
+        "association_type": {"file_path": pdf, "source_type": "pdf_text", "page_number": 1, "target_text": "GWA", "normalized": "GWAS"},
+        "genome_assembly": {
+            "file_path": pdf,
+            "source_type": "pdf_text",
+            "page_number": 12,
+            "target_text": "reference genome of Nipponbare",
+            "normalized": "IRGSP-1.0",
+        },
+        "location_site": {
+            "file_path": pdf,
+            "source_type": "pdf_text",
+            "page_number": 13,
+            "target_text": "Mymensingh, Bangladesh",
+            "normalized": "Mymensingh, Bangladesh (BAU Boro field trials 2013-2014)",
+        },
+    }
+
+    recs: list[dict[str, Any]] = []
+    idx = 0
+    for r in ws.rows:
+        trt = str(r.get("Treatment", "")).strip()
+        mat = str(r.get("Material", "")).strip()
+        yr = str(r.get("year", "")).strip()
+        ch_raw = str(r.get("CHR", "")).strip()
+        snp = str(r.get("most significant SNP", "")).strip()
+        pos_raw = str(r.get("Position of most significant SNP (Mbp)", "")).strip()
+        pval_raw = str(r.get("P-value of most significant SNP", "")).strip()
+        if not trt or not ch_raw or not snp or not pos_raw:
+            continue
+
+        pos_mb = parse_first_float(pos_raw)
+        pval_num = parse_first_float(pval_raw)
+        if pos_mb is None or pval_num is None:
+            continue
+
+        idx += 1
+        stress_cat = "submergence" if trt == "CF" else "drought"
+        stress_cond = f"Continuously flooded (CF) paddy, Year {yr}" if trt == "CF" else f"Alternate wetting and drying (AWD) water-saving irrigation, Year {yr}"
+        trait_full = "Grain arsenic concentration" if mat == "Grain" else "Shoot arsenic concentration"
+        onto_id, onto_name = TO_MAP[trait_full]
+        ch_clean = str(int(float(ch_raw))) if ch_raw.replace(".", "", 1).isdigit() else ch_raw
+
+        fields = dict(shared_pdf)
+        fields["stress_category"] = {"target_text": trt, "normalized": stress_cat}
+        fields["stress_condition"] = {"target_text": trt, "normalized": stress_cond}
+        fields["trait_name"] = {"target_text": mat, "normalized": trait_full}
+        fields["crop_ontology_id"] = {"target_text": mat, "normalized": onto_id}
+        fields["crop_ontology_name"] = {"target_text": mat, "normalized": onto_name}
+        fields["chromosome"] = {"target_text": ch_raw, "normalized": f"Chr{ch_clean}"}
+        fields["marker_name"] = {"target_text": snp}
+        fields["physical_pos_mb"] = {"target_text": pos_raw, "normalized": round(pos_mb, 6)}
+        fields["p_value"] = {"target_text": pval_raw, "normalized": pval_num}
+
+        prov = {
+            "id": f"prov-{pid}-{idx:03d}",
+            "paper_id": pid,
+            "file_path": xlsx,
+            "source_type": "supplement_table",
+            "type": "text",
+            "table_locator": {"sheet_name": "Supplmentary table 1", "row_index": r["_row_index"]},
+            "fields": fields,
+        }
+        recs.append(
+            make_crop_record(
+                record_id=f"{pid}-{idx:03d}",
+                paper_id=pid,
+                doi=doi,
+                license_str="CC BY 4.0",
+                permissive=True,
+                species="Oryza sativa",
+                common_name="rice",
+                ncbi_taxon_id=4530,
+                germplasm="Bengal and Assam Aus Panel (BAAP)",
+                pop_type="Aus landrace GWAS panel",
+                pop_size=266,
+                stress_cat=stress_cat,
+                stress_cond=stress_cond,
+                assoc_type="GWAS",
+                trait_name=trait_full,
+                onto_id=onto_id,
+                onto_name=onto_name,
+                qtl_name=None,
+                gene_id=None,
+                gene_symbol=None,
+                marker_name=snp,
+                genome_assembly="IRGSP-1.0",
+                chromosome=f"Chr{ch_clean}",
+                pos_cm=None,
+                phys_mb=round(pos_mb, 6),
+                lod=None,
+                p_value=pval_num,
+                pve=None,
+                add_eff=None,
+                location="Mymensingh, Bangladesh (BAU Boro field trials 2013-2014)",
+                notes=f"Supplementary Table 1 (Year {yr}, {trt}, {mat}); additional significant SNPs in locus: {r.get('no of additional sig SNPs', '')}.",
+                provenance=prov,
+            )
+        )
+    return recs
+
+
+def build_pmc7841440() -> list[dict[str, Any]]:
+    """Extract all 40 wheat spot blotch GWAS SNP-environment records + nearest TraesCS gene IDs from Tomar et al. (2021) Tables 2 & 3."""
+    pid = "PMC7841440"
+    pdf = f"data/downloads/{pid}/main.pdf"
+    doi = "10.3389/fgene.2020.613217"
+
+    doc = pymupdf.open(str(REPO / pdf))
+
+    # Parse Table 3 (pages 12-13) for SNP -> nearest (gene_id, dist_bp, annotation, page_num)
+    snp_gene: dict[str, tuple[str, int, str, int]] = {}
+    cur_snp = None
+    for pg_num in (12, 13):
+        lines = [l.strip() for l in doc[pg_num - 1].get_text("text").splitlines() if l.strip()]
+        i = 0
+        while i < len(lines):
+            ln = lines[i]
+            m_snp = re.match(r"^(S\d[ABD]_\d+)$", ln)
+            if m_snp:
+                cur_snp = m_snp.group(1)
+                i += 1
+                continue
+            if re.match(r"^TraesCS\w+$", ln) and cur_snp and i + 2 < len(lines):
+                gid = ln
+                dist_str = lines[i + 1].replace("−", "-").replace(",", "").strip()
+                ann = lines[i + 2].strip()
+                if re.match(r"^[+-]?\d+$", dist_str):
+                    dist = abs(int(dist_str))
+                    if cur_snp not in snp_gene or dist < snp_gene[cur_snp][1]:
+                        snp_gene[cur_snp] = (gid, dist, ann, pg_num)
+                    i += 3
+                    continue
+            i += 1
+
+    # Parse Table 2 (page 9)
+    p9_lines = [l.strip() for l in doc[8].get_text("text").splitlines() if l.strip()]
+    cur_qtl = None
+    cur_snp = None
+    parsed_rows: list[tuple[str, str, str, str, str, str, str]] = []
+    i = 0
+    while i < len(p9_lines):
+        ln = p9_lines[i]
+        m_q = re.search(r"(Q\.Sb\.bisa-\d[ABD])", ln)
+        if m_q:
+            cur_qtl = m_q.group(1)
+        m_s = re.match(r"^(S(\d[ABD])_(\d+))$", ln)
+        if m_s:
+            cur_snp = m_s.group(1)
+        if ln in ("Env1", "Env2", "Env3") and cur_qtl and cur_snp and i + 4 < len(p9_lines):
+            env = ln
+            pos_s = p9_lines[i + 1]
+            pval_s = p9_lines[i + 2]
+            eff_s = p9_lines[i + 4]
+            if re.match(r"^0\.\d+$", pval_s):
+                ch = cur_snp[1:3]
+                parsed_rows.append((cur_qtl, cur_snp, ch, env, pos_s, pval_s, eff_s))
+                i += 5
+                continue
+        i += 1
+
+    shared_pdf: dict[str, Any] = {
+        "doi": {"source_type": "pdf_text", "page_number": 1, "target_text": doi},
+        "license": {
+            "source_type": "pdf_text",
+            "page_number": 16,
+            "target_text": "Creative Commons Attribution License (CC BY)",
+            "normalized": "CC BY 4.0",
+        },
+        "permissive_license": {
+            "source_type": "pdf_text",
+            "page_number": 16,
+            "target_text": "Creative Commons Attribution License (CC BY)",
+            "normalized": True,
+        },
+        "species": {"source_type": "pdf_text", "page_number": 1, "target_text": "Triticum aestivum", "normalized": "Triticum aestivum"},
+        "common_name": {"source_type": "pdf_text", "page_number": 1, "target_text": "Wheat", "normalized": "wheat"},
+        "ncbi_taxon_id": {"source_type": "pdf_text", "page_number": 1, "target_text": "Triticum aestivum", "normalized": 4565},
+        "germplasm_or_population": {
+            "source_type": "pdf_text",
+            "page_number": 2,
+            "target_text": "139 advanced breeding",
+            "normalized": "139 South Asia CIMMYT spring wheat advanced breeding lines",
+        },
+        "population_type": {"source_type": "pdf_text", "page_number": 2, "target_text": "advanced breeding", "normalized": "Spring wheat GWAS panel"},
+        "population_size": {"source_type": "pdf_text", "page_number": 2, "target_text": "139 advanced breeding", "normalized": 139},
+        "stress_category": {"source_type": "pdf_text", "page_number": 1, "target_text": "Spot Blotch", "normalized": "biotic_other"},
+        "association_type": {"source_type": "pdf_text", "page_number": 3, "target_text": "GWAS", "normalized": "GWAS"},
+        "trait_name": {"source_type": "pdf_text", "page_number": 3, "target_text": "spot blotch disease severity", "normalized": "Wheat spot blotch disease severity"},
+        "crop_ontology_id": {"source_type": "pdf_text", "page_number": 1, "target_text": "Spot Blotch", "normalized": "TO:0020053"},
+        "crop_ontology_name": {"source_type": "pdf_text", "page_number": 1, "target_text": "Spot Blotch", "normalized": "wheat spot blotch disease response"},
+        "genome_assembly": {
+            "source_type": "pdf_text",
+            "page_number": 3,
+            "target_text": "RefSeq v1.0",
+            "normalized": "IWGSC RefSeq v1.0 (Chinese Spring)",
+        },
+    }
+
+    env_meta = {
+        "Env1": ("BISA, Pusa, India (2019; South Asian spot blotch panel including BARI Jamalpur, BD)", "Env1 (Pusa 2019 natural spot blotch infection)"),
+        "Env2": ("BISA, Pusa, India (2020; South Asian spot blotch panel including BARI Jamalpur, BD)", "Env2 (Pusa 2020 natural spot blotch infection)"),
+        "Env3": ("BARI, Jamalpur, Bangladesh (2017)", "Env3 (BARI Jamalpur 2017 natural spot blotch infection)"),
+    }
+
+    recs: list[dict[str, Any]] = []
+    for idx, (qtl, snp, ch, env, pos_s, pval_s, eff_s) in enumerate(parsed_rows, 1):
+        bp_int = int(snp.split("_")[1])
+        phys_mb = round(bp_int / 1e6, 6)
+        loc_str, cond_str = env_meta[env]
+        gid_info = snp_gene.get(snp)
+        gid = gid_info[0] if gid_info else None
+        dist_bp = gid_info[1] if gid_info else None
+        ann = gid_info[2] if gid_info else ""
+        g_pg = gid_info[3] if gid_info else 12
+
+        # Row anchor on p. 9: use pval_s if env line doesn't contain snp text directly
+        anchor_env = pval_s
+        fields = dict(shared_pdf)
+        fields["locus_or_qtl_name"] = {"source_type": "pdf_table", "page_number": 9, "row_anchor": qtl, "target_text": qtl}
+        fields["marker_name"] = {"source_type": "pdf_table", "page_number": 9, "row_anchor": snp, "target_text": snp}
+        fields["chromosome"] = {"source_type": "pdf_table", "page_number": 9, "row_anchor": snp, "target_text": snp, "normalized": ch}
+        fields["physical_pos_mb"] = {"source_type": "pdf_table", "page_number": 9, "row_anchor": snp, "target_text": snp, "normalized": phys_mb}
+        fields["stress_condition"] = {"source_type": "pdf_table", "page_number": 9, "row_anchor": anchor_env, "target_text": env, "normalized": cond_str}
+        fields["location_site"] = {"source_type": "pdf_table", "page_number": 9, "row_anchor": anchor_env, "target_text": env, "normalized": loc_str}
+        fields["p_value"] = {"source_type": "pdf_table", "page_number": 9, "row_anchor": anchor_env, "target_text": pval_s, "normalized": float(pval_s)}
+        fields["additive_effect"] = {"source_type": "pdf_table", "page_number": 9, "row_anchor": anchor_env, "target_text": eff_s, "normalized": parse_first_float(eff_s)}
+        if gid:
+            fields["gene_id"] = {"source_type": "pdf_table", "page_number": g_pg, "row_anchor": gid, "target_text": gid}
+
+        prov = {
+            "id": f"prov-{pid}-{idx:03d}",
+            "paper_id": pid,
+            "file_path": pdf,
+            "source_type": "pdf_table",
+            "type": "text",
+            "page_number": 9,
+            "row_anchor": anchor_env,
+            "fields": fields,
+        }
+        recs.append(
+            make_crop_record(
+                record_id=f"{pid}-{idx:03d}",
+                paper_id=pid,
+                doi=doi,
+                license_str="CC BY 4.0",
+                permissive=True,
+                species="Triticum aestivum",
+                common_name="wheat",
+                ncbi_taxon_id=4565,
+                germplasm="139 South Asia CIMMYT spring wheat advanced breeding lines",
+                pop_type="Spring wheat GWAS panel",
+                pop_size=139,
+                stress_cat="biotic_other",
+                stress_cond=cond_str,
+                assoc_type="GWAS",
+                trait_name="Wheat spot blotch disease severity",
+                onto_id="TO:0020053",
+                onto_name="wheat spot blotch disease response",
+                qtl_name=qtl,
+                gene_id=gid,
+                gene_symbol=None,
+                marker_name=snp,
+                genome_assembly="IWGSC RefSeq v1.0 (Chinese Spring)",
+                chromosome=ch,
+                pos_cm=None,
+                phys_mb=phys_mb,
+                lod=None,
+                p_value=float(pval_s),
+                pve=None,
+                add_eff=parse_first_float(eff_s),
+                location=loc_str,
+                notes=f"Table 2 & Table 3 ({env}); exact SNP bp {bp_int}; nearest RefSeq v1.0 gene {gid} ({dist_bp} bp; {ann}).",
+                provenance=prov,
+            )
+        )
+    return recs
+
+
+def build_pmc13258015() -> list[dict[str, Any]]:
+    """Extract all 45 wheat blast QTLs (Qwb.cim-*) from Farhad et al. (2026) Table 3 (pages 15-20)."""
+    pid = "PMC13258015"
+    pdf = f"data/downloads/{pid}/main.pdf"
+    doi = "10.1371/journal.pone.0349201"
+
+    doc = pymupdf.open(str(REPO / pdf))
+
+    # Parse Table 3 across pages 15..20
+    # Pattern: "<SL> Qwb.cim- <suffix>\n<chr> <leading_snp> <beta> ..."
+    qtl_entries: list[tuple[int, int, str, str, str, str, bool]] = []
+    entry_re = re.compile(
+        r"(?m)^(\d{1,2})\s+Qwb\.cim-\s*\n?(\d[ABD]\.\d{2})\s*\n?(\d[ABD])\s+(\d{7,9})\s+([−-]?\d+(?:\.\d+)?)"
+    )
+    for pg_num in range(15, 21):
+        txt = doc[pg_num - 1].get_text("text")
+        matches = list(entry_re.finditer(txt))
+        for i, m in enumerate(matches):
+            sl = int(m.group(1))
+            qtl_name = f"Qwb.cim-{m.group(2)}"
+            ch = m.group(3)
+            lead_snp = m.group(4)
+            beta_s = m.group(5)
+            end_pos = matches[i + 1].start() if i + 1 < len(matches) else len(txt)
+            block = txt[m.start():end_pos]
+            has_jashore = "Jash" in block
+            qtl_entries.append((pg_num, sl, qtl_name, ch, lead_snp, beta_s, has_jashore))
+
+    shared_pdf: dict[str, Any] = {
+        "doi": {"source_type": "pdf_text", "page_number": 1, "target_text": doi},
+        "license": {
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Creative Commons Attribution License",
+            "normalized": "CC BY 4.0",
+        },
+        "permissive_license": {
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Creative Commons Attribution License",
+            "normalized": True,
+        },
+        "species": {"source_type": "pdf_text", "page_number": 3, "target_text": "Triticum aestivum", "normalized": "Triticum aestivum"},
+        "common_name": {"source_type": "pdf_text", "page_number": 1, "target_text": "wheat", "normalized": "wheat"},
+        "ncbi_taxon_id": {"source_type": "pdf_text", "page_number": 3, "target_text": "Triticum aestivum", "normalized": 4565},
+        "germplasm_or_population": {
+            "source_type": "pdf_text",
+            "page_number": 3,
+            "target_text": "432 common wheat",
+            "normalized": "432 Bangladesh common wheat genotypes panel",
+        },
+        "population_type": {"source_type": "pdf_text", "page_number": 5, "target_text": "GWAS", "normalized": "Bangladesh wheat GWAS panel"},
+        "population_size": {"source_type": "pdf_text", "page_number": 3, "target_text": "432 common wheat", "normalized": 432},
+        "stress_category": {"source_type": "pdf_text", "page_number": 1, "target_text": "wheat blast", "normalized": "wheat_blast"},
+        "stress_condition": {
+            "source_type": "pdf_text",
+            "page_number": 4,
+            "target_text": "Field inoculations",
+            "normalized": "MoT field inoculation across 14 environments (Jashore BD & Bolivia)",
+        },
+        "association_type": {"source_type": "pdf_text", "page_number": 5, "target_text": "GWAS", "normalized": "GWAS"},
+        "trait_name": {"source_type": "pdf_text", "page_number": 1, "target_text": "wheat blast resistance", "normalized": "Wheat blast disease index"},
+        "crop_ontology_id": {"source_type": "pdf_text", "page_number": 1, "target_text": "wheat blast", "normalized": "TO:0000439"},
+        "crop_ontology_name": {"source_type": "pdf_text", "page_number": 1, "target_text": "wheat blast", "normalized": "fungal disease response"},
+        "genome_assembly": {
+            "source_type": "pdf_text",
+            "page_number": 5,
+            "target_text": "IWGSC RefSeq v2.1",
+            "normalized": "IWGSC RefSeq v2.1",
+        },
+        "location_site": {
+            "source_type": "pdf_text",
+            "page_number": 8,
+            "target_text": "Jashore",
+            "normalized": "Jashore, Bangladesh (plus Okinawa & Quirusillas, Bolivia validation)",
+        },
+    }
+
+    recs: list[dict[str, Any]] = []
+    for idx, (pg_num, sl, qtl_name, ch, lead_snp, beta_s, has_jash) in enumerate(qtl_entries, 1):
+        phys_mb = round(int(lead_snp) / 1e6, 6)
+        qtl_suffix = qtl_name.replace("Qwb.cim-", "")
+        marker = f"Chr{ch}_{lead_snp}"
+
+        fields = dict(shared_pdf)
+        fields["locus_or_qtl_name"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": qtl_suffix, "target_text": qtl_suffix, "normalized": qtl_name}
+        fields["chromosome"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": lead_snp, "target_text": ch}
+        fields["marker_name"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": lead_snp, "target_text": lead_snp, "normalized": marker}
+        fields["physical_pos_mb"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": lead_snp, "target_text": lead_snp, "normalized": phys_mb}
+        fields["additive_effect"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": lead_snp, "target_text": beta_s, "normalized": parse_first_float(beta_s)}
+
+        prov = {
+            "id": f"prov-{pid}-{idx:03d}",
+            "paper_id": pid,
+            "file_path": pdf,
+            "source_type": "pdf_table",
+            "type": "text",
+            "page_number": pg_num,
+            "row_anchor": lead_snp,
+            "fields": fields,
+        }
+        recs.append(
+            make_crop_record(
+                record_id=f"{pid}-{idx:03d}",
+                paper_id=pid,
+                doi=doi,
+                license_str="CC BY 4.0",
+                permissive=True,
+                species="Triticum aestivum",
+                common_name="wheat",
+                ncbi_taxon_id=4565,
+                germplasm="432 Bangladesh common wheat genotypes panel",
+                pop_type="Bangladesh wheat GWAS panel",
+                pop_size=432,
+                stress_cat="wheat_blast",
+                stress_cond="MoT field inoculation across 14 environments (Jashore BD & Bolivia)",
+                assoc_type="GWAS",
+                trait_name="Wheat blast disease index",
+                onto_id="TO:0000439",
+                onto_name="fungal disease response",
+                qtl_name=qtl_name,
+                gene_id=None,
+                gene_symbol=None,
+                marker_name=marker,
+                genome_assembly="IWGSC RefSeq v2.1",
+                chromosome=ch,
+                pos_cm=None,
+                phys_mb=phys_mb,
+                lod=None,
+                p_value=None,
+                pve=None,
+                add_eff=parse_first_float(beta_s),
+                location="Jashore, Bangladesh (plus Okinawa & Quirusillas, Bolivia validation)",
+                notes=f"Table 3 SL={sl}; Leading SNP {lead_snp} bp (RefSeq v2.1); detected in Jashore BD: {has_jash}.",
+                provenance=prov,
+            )
+        )
+    return recs
+
+
+def build_pmc9569796() -> list[dict[str, Any]]:
+    """Extract all 40 reproductive-stage salinity QTLs from Mondal et al. (2022) Hasawi x BRRI dhan28 Table 1 (pp. 6-7)."""
+    pid = "PMC9569796"
+    pdf = f"data/downloads/{pid}/main.pdf"
+    doi = "10.3390/ijms231911376"
+
+    doc = pymupdf.open(str(REPO / pdf))
+    qtl_trait_prefix = {
+        "qPH": ("Plant height", "Plant height"),
+        "qPT": ("Effective tiller number", "Productive tillers"),
+        "qNFS": ("Filled grain number", "spikelets"),
+        "qNUFS": ("Unfilled spikelet number", "spikelets"),
+        "qPFS": ("Percent filled spikelets", "spikelets"),
+        "qGY": ("Grain yield", "Grain yield"),
+        "qNaK": ("Leaf Na+/K+ ratio", "Na-K ratio"),
+    }
+
+    row_re = re.compile(
+        r"(\d{1,2})\s+(\d+\.\d+)\s+(q[A-Za-z]+\d+\.\d+)\s+(CM\d+\.\d+_\d+_\d+)[;′']?\s+(CM\d+\.\d+_\d+_\d+)\s+(\d+\.\d+)\s+(\d+\.\d+)\s+([−-]?\d+\.\d+)\s+(Hasawi|BRRI dhan28)"
+    )
+    parsed: list[tuple[int, str, str, str, str, str, str, str, str, str]] = []
+    for pg_num in (6, 7):
+        txt = doc[pg_num - 1].get_text("text")
+        for m in row_re.finditer(txt):
+            parsed.append((pg_num, *m.groups()))
+
+    shared_pdf: dict[str, Any] = {
+        "doi": {"source_type": "pdf_text", "page_number": 1, "target_text": doi},
+        "license": {
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Creative Commons Attribution (CC BY) license",
+            "normalized": "CC BY 4.0",
+        },
+        "permissive_license": {
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Creative Commons Attribution (CC BY) license",
+            "normalized": True,
+        },
+        "species": {"source_type": "pdf_text", "page_number": 1, "target_text": "Oryza sativa", "normalized": "Oryza sativa"},
+        "common_name": {"source_type": "pdf_text", "page_number": 1, "target_text": "rice", "normalized": "rice"},
+        "ncbi_taxon_id": {"source_type": "pdf_text", "page_number": 1, "target_text": "Oryza sativa", "normalized": 4530},
+        "germplasm_or_population": {
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Hasawi and BRRI dhan28",
+            "normalized": "Hasawi x BRRI dhan28",
+        },
+        "population_type": {"source_type": "pdf_text", "page_number": 6, "target_text": "BC1F2", "normalized": "BC1F2"},
+        "population_size": {"source_type": "pdf_text", "page_number": 6, "target_text": "190 BC1F2", "normalized": 190},
+        "stress_category": {"source_type": "pdf_text", "page_number": 1, "target_text": "Salinity Tolerance", "normalized": "salinity"},
+        "stress_condition": {
+            "source_type": "pdf_text",
+            "page_number": 6,
+            "target_text": "EC 10 dS/m",
+            "normalized": "10 dS/m NaCl concrete tank (reproductive stage)",
+        },
+        "association_type": {"source_type": "pdf_text", "page_number": 6, "target_text": "QTLs", "normalized": "QTL"},
+        "genome_assembly": {
+            "source_type": "pdf_text",
+            "page_number": 14,
+            "target_text": "indica rice subgroup",
+            "normalized": "Indica rice reference assembly (CM020682.1-CM020693.1)",
+        },
+        "location_site": {
+            "source_type": "pdf_text",
+            "page_number": 12,
+            "target_text": "Bangladeshi rice variety, BRRI dhan28",
+            "normalized": "Bangladesh mega-variety BRRI dhan28 x Hasawi (phenotyped at IRRI)",
+        },
+    }
+
+    recs: list[dict[str, Any]] = []
+    for idx, (pg_num, ch_s, cm_s, qtl_name, mk1, mk2, lod_s, pve_s, add_s, allele) in enumerate(parsed, 1):
+        prefix = re.match(r"^(q[A-Za-z]+)", qtl_name).group(1)
+        trait_full, trait_q = qtl_trait_prefix[prefix]
+        onto_id, onto_name = TO_MAP.get(trait_full, (None, None))
+        bp1 = int(mk1.split("_")[1])
+        bp2 = int(mk2.split("_")[1])
+        phys_mb = round(((bp1 + bp2) / 2.0) / 1e6, 6)
+
+        fields = dict(shared_pdf)
+        fields["trait_name"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": trait_q, "normalized": trait_full}
+        if onto_id:
+            fields["crop_ontology_id"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": trait_q, "normalized": onto_id}
+            fields["crop_ontology_name"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": trait_q, "normalized": onto_name}
+        fields["locus_or_qtl_name"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": qtl_name, "target_text": qtl_name}
+        fields["chromosome"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": qtl_name, "target_text": ch_s, "normalized": f"Chr{ch_s}"}
+        fields["position_cm"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": qtl_name, "target_text": cm_s, "normalized": float(cm_s)}
+        fields["marker_name"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": qtl_name, "target_text": mk1}
+        fields["physical_pos_mb"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": qtl_name, "target_text": mk1, "normalized": phys_mb}
+        fields["lod_score"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": qtl_name, "target_text": lod_s, "normalized": float(lod_s)}
+        fields["pve_pct"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": qtl_name, "target_text": pve_s, "normalized": float(pve_s)}
+        fields["additive_effect"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": qtl_name, "target_text": add_s, "normalized": parse_first_float(add_s)}
+
+        prov = {
+            "id": f"prov-{pid}-{idx:03d}",
+            "paper_id": pid,
+            "file_path": pdf,
+            "source_type": "pdf_table",
+            "type": "text",
+            "page_number": pg_num,
+            "row_anchor": qtl_name,
+            "fields": fields,
+        }
+        recs.append(
+            make_crop_record(
+                record_id=f"{pid}-{idx:03d}",
+                paper_id=pid,
+                doi=doi,
+                license_str="CC BY 4.0",
+                permissive=True,
+                species="Oryza sativa",
+                common_name="rice",
+                ncbi_taxon_id=4530,
+                germplasm="Hasawi x BRRI dhan28",
+                pop_type="BC1F2",
+                pop_size=190,
+                stress_cat="salinity",
+                stress_cond="10 dS/m NaCl concrete tank (reproductive stage)",
+                assoc_type="QTL",
+                trait_name=trait_full,
+                onto_id=onto_id,
+                onto_name=onto_name,
+                qtl_name=qtl_name,
+                gene_id=None,
+                gene_symbol=None,
+                marker_name=mk1,
+                genome_assembly="Indica rice reference assembly (CM020682.1-CM020693.1)",
+                chromosome=f"Chr{ch_s}",
+                pos_cm=float(cm_s),
+                phys_mb=phys_mb,
+                lod=float(lod_s),
+                p_value=None,
+                pve=float(pve_s),
+                add_eff=parse_first_float(add_s),
+                location="Bangladesh mega-variety BRRI dhan28 x Hasawi (phenotyped at IRRI)",
+                notes=f"Table 1 (ICIMapping); flanking markers: {mk1} - {mk2}; allele effect source: {allele}.",
+                provenance=prov,
+            )
+        )
+    return recs
+
+
+def build_pmc7644878() -> list[dict[str, Any]]:
+    """Extract all major rice salt-tolerance GWAS loci from Chen et al. (2020) BAAP Tables 2 (hydroponic, p. 11) and 3 (soil, p. 13)."""
+    pid = "PMC7644878"
+    pdf = f"data/downloads/{pid}/main.pdf"
+    doi = "10.3389/fpls.2020.576479"
+
+    doc = pymupdf.open(str(REPO / pdf))
+
+    col_expand = {
+        "RSB": "Relative shoot biomass",
+        "RRB": "Relative root biomass",
+        "RTB": "Relative total biomass",
+        "RSL": "Relative shoot length",
+        "RRL": "Relative root length",
+        "RTN": "Relative tiller number",
+        "SIS": "Standard Evaluation System (SES) salt injury score",
+        "Na": "Shoot sodium (Na+) concentration",
+        "Na/K": "Leaf Na+/K+ ratio",
+        "K": "Shoot potassium (K+) concentration",
+    }
+    pval_tier = {
+        "a": "1e-5 <= P < 1e-4",
+        "b": "1e-6 <= P < 1e-5",
+        "c": "1e-7 <= P < 1e-6",
+        "d": "P < 1e-7",
+    }
+
+    shared_pdf: dict[str, Any] = {
+        "doi": {"source_type": "pdf_text", "page_number": 1, "target_text": doi},
+        "license": {
+            "source_type": "pdf_text",
+            "page_number": 18,
+            "target_text": "Creative Commons Attribution License (CC BY)",
+            "normalized": "CC BY 4.0",
+        },
+        "permissive_license": {
+            "source_type": "pdf_text",
+            "page_number": 18,
+            "target_text": "Creative Commons Attribution License (CC BY)",
+            "normalized": True,
+        },
+        "species": {"source_type": "pdf_text", "page_number": 2, "target_text": "Oryza sativa", "normalized": "Oryza sativa"},
+        "common_name": {"source_type": "pdf_text", "page_number": 1, "target_text": "Rice", "normalized": "rice"},
+        "ncbi_taxon_id": {"source_type": "pdf_text", "page_number": 2, "target_text": "Oryza sativa", "normalized": 4530},
+        "germplasm_or_population": {
+            "source_type": "pdf_text",
+            "page_number": 2,
+            "target_text": "Bengal and Assam Aus Panel (BAAP)",
+            "normalized": "Bengal and Assam Aus Panel (BAAP)",
+        },
+        "population_type": {"source_type": "pdf_text", "page_number": 1, "target_text": "Genome-Wide Association Mapping", "normalized": "Aus landrace GWAS panel"},
+        "population_size": {"source_type": "pdf_text", "page_number": 2, "target_text": "300 cultivars", "normalized": 300},
+        "stress_category": {"source_type": "pdf_text", "page_number": 1, "target_text": "Salt Tolerance", "normalized": "salinity"},
+        "association_type": {"source_type": "pdf_text", "page_number": 1, "target_text": "Genome-Wide Association Mapping", "normalized": "GWAS"},
+        "genome_assembly": {
+            "source_type": "pdf_text",
+            "page_number": 15,
+            "target_text": "Nipponbare",
+            "normalized": "IRGSP-1.0",
+        },
+        "location_site": {
+            "source_type": "pdf_text",
+            "page_number": 1,
+            "target_text": "Bangladesh",
+            "normalized": "Bengal & Assam Aus Panel (Bangladesh/Assam landraces; hydroponic & soil screens)",
+        },
+    }
+
+    recs: list[dict[str, Any]] = []
+    idx = 0
+
+    for pg_num, sys_name, max_y in [(11, "Hydroponic NaCl seedling system", 445), (13, "Saline soil seedling system", 388)]:
+        pg = doc[pg_num - 1]
+        words = pg.get_text("words")
+        # Locate header columns (y ~ 100-108)
+        hdr_cols: list[tuple[float, str]] = []
+        for w in words:
+            if 95 <= w[1] <= 110 and w[4] in col_expand:
+                hdr_cols.append(((w[0] + w[2]) / 2.0, w[4]))
+        hdr_cols.sort()
+
+        # Collect QTL interval rows (x0 in 70..135) and match chromosome (x0 < 60) + peak cells (x0 > 140) within +/- 5pt y
+        intervals = [w for w in words if 112 <= w[1] <= max_y and 75 <= w[0] <= 125 and "–" in w[4]]
+        intervals.sort(key=lambda w: w[1])
+
+        for iv in intervals:
+            y_mid = (iv[1] + iv[3]) / 2.0
+            iv_str = iv[4]
+            # Find chromosome token on same row
+            chr_toks = [w for w in words if w[0] < 65 and abs(((w[1] + w[3]) / 2.0) - y_mid) <= 5.0 and w[4].isdigit()]
+            if not chr_toks:
+                continue
+            ch_s = chr_toks[0][4]
+            # Find all peak SNP tokens on this row (e.g., 11.382b)
+            peaks = [
+                w for w in words
+                if w[0] > 140 and abs(((w[1] + w[3]) / 2.0) - y_mid) <= 5.0
+                and re.match(r"^\d+(?:\.\d+)?[abcd]$", w[4])
+            ]
+            peaks.sort(key=lambda w: w[0])
+            for pk in peaks:
+                pk_str = pk[4]
+                x_mid = (pk[0] + pk[2]) / 2.0
+                nearest_col = min(hdr_cols, key=lambda c: abs(c[0] - x_mid))[1]
+                trait_full = col_expand[nearest_col]
+                onto_id, onto_name = TO_MAP.get(trait_full, (None, None))
+                pos_mb = float(pk_str[:-1])
+                tier = pk_str[-1]
+                idx += 1
+
+                fields = dict(shared_pdf)
+                fields["stress_condition"] = {
+                    "source_type": "pdf_text",
+                    "page_number": pg_num,
+                    "target_text": "hydroponic system" if pg_num == 11 else "soil system",
+                    "normalized": sys_name,
+                }
+                fields["trait_name"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": nearest_col, "normalized": trait_full}
+                if onto_id:
+                    fields["crop_ontology_id"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": nearest_col, "normalized": onto_id}
+                    fields["crop_ontology_name"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": nearest_col, "normalized": onto_name}
+                fields["chromosome"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": iv_str, "target_text": ch_s, "normalized": f"Chr{ch_s}"}
+                fields["locus_or_qtl_name"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": iv_str, "target_text": iv_str, "normalized": f"BAAP_Chr{ch_s}_{iv_str}Mb"}
+                fields["physical_pos_mb"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": pk_str, "target_text": pk_str, "normalized": round(pos_mb, 6)}
+                fields["marker_name"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": pk_str, "target_text": pk_str, "normalized": f"Chr{ch_s}_{int(round(pos_mb * 1e6))}"}
+
+                prov = {
+                    "id": f"prov-{pid}-{idx:03d}",
+                    "paper_id": pid,
+                    "file_path": pdf,
+                    "source_type": "pdf_table",
+                    "type": "text",
+                    "page_number": pg_num,
+                    "row_anchor": iv_str,
+                    "fields": fields,
+                }
+                recs.append(
+                    make_crop_record(
+                        record_id=f"{pid}-{idx:03d}",
+                        paper_id=pid,
+                        doi=doi,
+                        license_str="CC BY 4.0",
+                        permissive=True,
+                        species="Oryza sativa",
+                        common_name="rice",
+                        ncbi_taxon_id=4530,
+                        germplasm="Bengal and Assam Aus Panel (BAAP)",
+                        pop_type="Aus landrace GWAS panel",
+                        pop_size=300,
+                        stress_cat="salinity",
+                        stress_cond=sys_name,
+                        assoc_type="GWAS",
+                        trait_name=trait_full,
+                        onto_id=onto_id,
+                        onto_name=onto_name,
+                        qtl_name=f"BAAP_Chr{ch_s}_{iv_str}Mb",
+                        gene_id=None,
+                        gene_symbol=None,
+                        marker_name=f"Chr{ch_s}_{int(round(pos_mb * 1e6))}",
+                        genome_assembly="IRGSP-1.0",
+                        chromosome=f"Chr{ch_s}",
+                        pos_cm=None,
+                        phys_mb=round(pos_mb, 6),
+                        lod=None,
+                        p_value=None,
+                        pve=None,
+                        add_eff=None,
+                        location="Bengal & Assam Aus Panel (Bangladesh/Assam landraces; hydroponic & soil screens)",
+                        notes=f"Table {'2' if pg_num == 11 else '3'} ({sys_name}); QTL interval {iv_str} Mb; peak SNP significance tier '{tier}' ({pval_tier[tier]}).",
+                        provenance=prov,
+                    )
+                )
+    return recs
+
+
+def build_pmc6129953() -> list[dict[str, Any]]:
+    """Extract notable Bangladesh BAAP rice grain yield (Table 4, p. 11) and flowering time (Table 5, p. 13) GWAS loci from Norton et al. (2018)."""
+    pid = "PMC6129953"
+    pdf = f"data/downloads/{pid}/main.pdf"
+    doi = "10.3389/fpls.2018.01223"
+
+    doc = pymupdf.open(str(REPO / pdf))
+
+    shared_pdf: dict[str, Any] = {
+        "doi": {"source_type": "pdf_text", "page_number": 1, "target_text": doi},
+        "license": {
+            "source_type": "pdf_text",
+            "page_number": 18,
+            "target_text": "Creative Commons Attribution License (CC BY)",
+            "normalized": "CC BY 4.0",
+        },
+        "permissive_license": {
+            "source_type": "pdf_text",
+            "page_number": 18,
+            "target_text": "Creative Commons Attribution License (CC BY)",
+            "normalized": True,
+        },
+        "species": {"source_type": "pdf_text", "page_number": 1, "target_text": "Oryza sativa", "normalized": "Oryza sativa"},
+        "common_name": {"source_type": "pdf_text", "page_number": 1, "target_text": "rice", "normalized": "rice"},
+        "ncbi_taxon_id": {"source_type": "pdf_text", "page_number": 1, "target_text": "Oryza sativa", "normalized": 4530},
+        "germplasm_or_population": {
+            "source_type": "pdf_text",
+            "page_number": 5,
+            "target_text": "298 cultivars from the BAAP population",
+            "normalized": "Bengal and Assam Aus Panel (BAAP, 298 sequenced cultivars)",
+        },
+        "population_type": {"source_type": "pdf_text", "page_number": 1, "target_text": "GWAS", "normalized": "Aus landrace GWAS panel"},
+        "population_size": {"source_type": "pdf_text", "page_number": 5, "target_text": "298 cultivars from the BAAP population", "normalized": 298},
+        "association_type": {"source_type": "pdf_text", "page_number": 1, "target_text": "GWAS", "normalized": "GWAS"},
+        "genome_assembly": {
+            "source_type": "pdf_text",
+            "page_number": 3,
+            "target_text": "IRGSP-1.0",
+            "normalized": "IRGSP-1.0",
+        },
+        "location_site": {
+            "source_type": "pdf_text",
+            "page_number": 10,
+            "target_text": "Madhupur (Md2), Bangladesh",
+            "normalized": "Mymensingh & Madhupur, Bangladesh (BAU 2013-2014 field trials)",
+        },
+    }
+
+    recs: list[dict[str, Any]] = []
+    idx = 0
+
+    table_specs = [
+        (11, "Grain yield", "yield", "agronomic_baseline", "AWD and CF Bangladesh field trials (Mymensingh 2013-2014 & Madhupur 2014)", "TABLE 4", 510),
+        (13, "Flowering time", "flowering time", "agronomic_baseline", "AWD and CF Bangladesh field trials (Mymensingh 2013-2014)", "TABLE 5", 455),
+    ]
+    for pg_num, trait_full, trait_q, stress_cat, stress_cond, tbl_label, max_y in table_specs:
+        onto_id, onto_name = TO_MAP[trait_full]
+        words = doc[pg_num - 1].get_text("words")
+        # Group table words by y-coordinate (table body starts around y=110)
+        pos_toks = [
+            w for w in words
+            if 108 <= w[1] <= max_y and 70 <= w[0] <= 145
+            and "." in w[4]
+            and re.match(r"^\d+\.\d+(?:–\d+\.\d+)?[∗*]?$", w[4])
+        ]
+        pos_toks.sort(key=lambda w: w[1])
+        for pt in pos_toks:
+            y_mid = (pt[1] + pt[3]) / 2.0
+            chr_toks = [w for w in words if w[0] < 70 and abs(((w[1] + w[3]) / 2.0) - y_mid) <= 4.5 and w[4].isdigit()]
+            if not chr_toks:
+                continue
+            ch_s = chr_toks[0][4]
+            ch_int = int(ch_s)
+            if ch_int < 1 or ch_int > 12:
+                continue
+            pos_raw_tok = pt[4]
+            pos_str = pos_raw_tok.rstrip("∗*")
+            count_toks = sorted(
+                [w for w in words if 170 < w[0] < 305 and abs(((w[1] + w[3]) / 2.0) - y_mid) <= 4.5 and w[4].isdigit()],
+                key=lambda w: w[0],
+            )
+            counts_rest = " ".join(w[4] for w in count_toks)
+            nums = [float(x) for x in pos_str.split("–")]
+            mid_mb = round(sum(nums) / len(nums), 6)
+            idx += 1
+
+            fields = dict(shared_pdf)
+            fields["stress_category"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": "AWD", "normalized": stress_cat}
+            fields["stress_condition"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": "AWD", "normalized": stress_cond}
+            fields["trait_name"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": trait_q, "normalized": trait_full}
+            fields["crop_ontology_id"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": trait_q, "normalized": onto_id}
+            fields["crop_ontology_name"] = {"source_type": "pdf_table", "page_number": pg_num, "target_text": trait_q, "normalized": onto_name}
+            fields["chromosome"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": pos_str, "target_text": ch_s, "normalized": f"Chr{ch_s}"}
+            fields["physical_pos_mb"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": pos_str, "target_text": pos_str, "normalized": mid_mb}
+            fields["marker_name"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": pos_str, "target_text": pos_str, "normalized": f"Chr{ch_s}_{int(round(mid_mb * 1e6))}"}
+            fields["locus_or_qtl_name"] = {"source_type": "pdf_table", "page_number": pg_num, "row_anchor": pos_str, "target_text": pos_str, "normalized": f"BAAP_{'GY' if pg_num == 11 else 'FT'}_Chr{ch_s}_{pos_str}Mb"}
+
+            prov = {
+                "id": f"prov-{pid}-{idx:03d}",
+                "paper_id": pid,
+                "file_path": pdf,
+                "source_type": "pdf_table",
+                "type": "text",
+                "page_number": pg_num,
+                "row_anchor": pos_str,
+                "fields": fields,
+            }
+            recs.append(
+                make_crop_record(
+                    record_id=f"{pid}-{idx:03d}",
+                    paper_id=pid,
+                    doi=doi,
+                    license_str="CC BY 4.0",
+                    permissive=True,
+                    species="Oryza sativa",
+                    common_name="rice",
+                    ncbi_taxon_id=4530,
+                    germplasm="Bengal and Assam Aus Panel (BAAP, 298 sequenced cultivars)",
+                    pop_type="Aus landrace GWAS panel",
+                    pop_size=298,
+                    stress_cat=stress_cat,
+                    stress_cond=stress_cond,
+                    assoc_type="GWAS",
+                    trait_name=trait_full,
+                    onto_id=onto_id,
+                    onto_name=onto_name,
+                    qtl_name=f"BAAP_{'GY' if pg_num == 11 else 'FT'}_Chr{ch_s}_{pos_str}Mb",
+                    gene_id=None,
+                    gene_symbol=None,
+                    marker_name=f"Chr{ch_s}_{int(round(mid_mb * 1e6))}",
+                    genome_assembly="IRGSP-1.0",
+                    chromosome=f"Chr{ch_s}",
+                    pos_cm=None,
+                    phys_mb=mid_mb,
+                    lod=None,
+                    p_value=None,
+                    pve=None,
+                    add_eff=None,
+                    location="Mymensingh & Madhupur, Bangladesh (BAU 2013-2014 field trials)",
+                    notes=f"{tbl_label}; interval {pos_str} Mbp; significant SNP counts across AWD/CF environments: {counts_rest}.",
+                    provenance=prov,
+                )
+            )
+    return recs
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Build Track 2 (BD-CropResilience-G2P) raw curation JSONs.")
+    parser.add_argument("--only", nargs="*", default=None, help="Optional subset of PMCIDs to extract.")
+    args = parser.parse_args()
+
+    builders = {
+        "PMC6692794": build_pmc6692794,
+        "PMC9569374": build_pmc9569374,
+        "PMC7532450": build_pmc7532450,
+        "PMC8570475": build_pmc8570475,
+        "PMC6646650": build_pmc6646650,
+        "PMC7841440": build_pmc7841440,
+        "PMC13258015": build_pmc13258015,
+        "PMC9569796": build_pmc9569796,
+        "PMC7644878": build_pmc7644878,
+        "PMC6129953": build_pmc6129953,
+    }
+    targets = args.only if args.only else list(builders.keys())
+    for pid in targets:
+        recs = builders[pid]()
         path = OUT / f"{pid}.raw.json"
         path.write_text(json.dumps(recs, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         print(f"Wrote {len(recs)} raw records -> {path}")

@@ -1,0 +1,10 @@
+{
+  "total_input_records": 313,
+  "verified_records": 313,
+  "rejected_records": 0,
+  "ungrounded_field_counts": {
+    "record_id": 313,
+    "notes": 313
+  },
+  "failures": []
+}

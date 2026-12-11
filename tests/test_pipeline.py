@@ -142,3 +142,57 @@ def test_merge_rejects_duplicate_record_ids(tmp_path: Path) -> None:
     )
     assert res.returncode != 0
     assert "Duplicate record_id" in (res.stderr + res.stdout)
+
+
+def test_biofm_eval_suite_integrity_and_zero_chromosome_leakage() -> None:
+    import hashlib
+
+    eval_dir = REPO_ROOT / "pilots/track2_crop_resilience_g2p/biofm_eval"
+    df_dna = pd.read_parquet(eval_dir / "dna_locus_benchmark.parquet")
+    df_prot = pd.read_parquet(eval_dir / "protein_eval_benchmark.parquet")
+    manifest = json.loads((eval_dir / "eval_manifest.json").read_text(encoding="utf-8"))
+    baseline = json.loads((eval_dir / "baseline_results.json").read_text(encoding="utf-8"))
+
+    # 1. DNA benchmark balance, exact window length, GC matching, and zero chromosome leakage
+    assert len(df_dna) >= 800
+    assert int((df_dna["label"] == 1).sum()) == int((df_dna["label"] == 0).sum())
+    assert (df_dna["dna_sequence"].str.len() == manifest["window_bp"]).all()
+    assert manifest["dna_benchmark"]["gc_delta_abs"] <= 0.03
+    assert manifest["chromosome_split_protocol"]["chromosome_leakage_verified"] is True
+
+    for sp in df_dna["species"].unique():
+        sub = df_dna[df_dna["species"] == sp]
+        c_tr = set(sub[sub["eval_split"] == "train"]["chromosome"])
+        c_va = set(sub[sub["eval_split"] == "val"]["chromosome"])
+        c_te = set(sub[sub["eval_split"] == "test"]["chromosome"])
+        assert c_tr.isdisjoint(c_va) and c_tr.isdisjoint(c_te) and c_va.isdisjoint(c_te)
+
+        # Verify negative controls are >= 250 kb from every positive locus on the same chromosome
+        for ch in sub["chromosome"].unique():
+            ch_sub = sub[sub["chromosome"] == ch]
+            pos_bps = ch_sub[ch_sub["label"] == 1]["pos_bp"].tolist()
+            neg_bps = ch_sub[ch_sub["label"] == 0]["pos_bp"].tolist()
+            for nb in neg_bps:
+                assert all(abs(nb - pb) >= 250_000 for pb in pos_bps)
+
+    # 2. Protein benchmark balance, valid lengths, zero gene & chromosome leakage
+    assert len(df_prot) >= 400
+    assert int((df_prot["label"] == 1).sum()) == int((df_prot["label"] == 0).sum())
+    assert (df_prot["protein_length_aa"] >= 30).all()
+    pos_g = set(df_prot[df_prot["label"] == 1]["gene_id"])
+    neg_g = set(df_prot[df_prot["label"] == 0]["gene_id"])
+    assert pos_g.isdisjoint(neg_g)
+    p_tr = set(df_prot[df_prot["eval_split"] == "train"]["chromosome"])
+    p_va = set(df_prot[df_prot["eval_split"] == "val"]["chromosome"])
+    p_te = set(df_prot[df_prot["eval_split"] == "test"]["chromosome"])
+    assert p_tr.isdisjoint(p_va) and p_tr.isdisjoint(p_te) and p_va.isdisjoint(p_te)
+
+    # 3. Baseline results and SHA-256 checksums verify
+    assert "task1b_dna_locus_classification" in baseline["tasks"]
+    assert "task3_protein_stress_gene_classification" in baseline["tasks"]
+    csum_lines = [l.strip() for l in (eval_dir / "checksums.sha256").read_text(encoding="utf-8").splitlines() if l.strip()]
+    assert len(csum_lines) >= 4
+    for line in csum_lines:
+        expected_hash, rel_path = line.split("  ", 1)
+        actual_hash = hashlib.sha256((REPO_ROOT / rel_path).read_bytes()).hexdigest()
+        assert actual_hash == expected_hash, f"Checksum mismatch for {rel_path}"

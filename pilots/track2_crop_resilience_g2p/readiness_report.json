@@ -29,26 +29,40 @@
     }
   },
   "summary_metrics": {
-    "total_records": 337,
-    "valid_schema_records": 337,
+    "total_records": 992,
+    "valid_schema_records": 992,
     "unique_papers": [
+      "PMC13258015",
+      "PMC6129953",
+      "PMC6646650",
       "PMC6692794",
       "PMC7532450",
-      "PMC9569374"
+      "PMC7644878",
+      "PMC7841440",
+      "PMC8570475",
+      "PMC9569374",
+      "PMC9569796"
     ],
-    "paper_count": 3,
+    "paper_count": 10,
     "file_grounding_rate": 1.0,
     "portable_path_rate": 1.0,
     "field_quote_grounding_rate": 1.0,
     "field_coordinate_grounding_rate": 1.0,
     "core_field_completeness_rate": 1.0,
     "verification_reports_checked": [
+      "PMC13258015.json.verification_report.json",
+      "PMC6129953.json.verification_report.json",
+      "PMC6646650.json.verification_report.json",
       "PMC6692794.json.verification_report.json",
       "PMC7532450.json.verification_report.json",
-      "PMC9569374.json.verification_report.json"
+      "PMC7644878.json.verification_report.json",
+      "PMC7841440.json.verification_report.json",
+      "PMC8570475.json.verification_report.json",
+      "PMC9569374.json.verification_report.json",
+      "PMC9569796.json.verification_report.json"
     ],
     "verification_rejected_records": 0,
-    "verification_ungrounded_fields": 674,
+    "verification_ungrounded_fields": 1984,
     "ml_parquet_ready": true,
     "leakage_free_splits_verified": true,
     "checksums_verified": true,

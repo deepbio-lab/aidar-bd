@@ -1,28 +1,44 @@
 {
   "pilot_name": "track2_crop_resilience_g2p",
-  "created_date": "2026-12-09",
-  "databases_queried": ["OpenAlex (is_oa:true, type:article, 2018-2026)"],
+  "created_date": "2026-12-11",
+  "databases_queried": [
+    "OpenAlex (is_oa:true, type:article, 2018-2026)"
+  ],
   "search_cohorts": [
     {
       "cohort_id": "Cohort_A_BD_Rice_Salinity_QTL_GWAS",
       "name": "Bangladeshi rice landraces salinity tolerance QTL & GWAS",
       "database": "OpenAlex",
-      "query": "title_and_abstract.search:(\"Bangladesh\" OR \"Bangladeshi\") AND (\"rice\" OR \"Oryza sativa\") AND (\"salinity\" OR \"salt\") AND (\"QTL\" OR \"GWAS\"),is_oa:true,type:article,publication_year:2018-2026",
-      "hit_count": 20
+      "query": "title_and_abstract.search:(\"Bangladesh\" OR \"Bangladeshi\" OR \"BRRI\") AND (\"rice\" OR \"Oryza sativa\") AND (\"salinity\" OR \"salt\") AND (\"GWAS\" OR \"QTL\"),is_oa:true,type:article,publication_year:2018-2026",
+      "hit_count": 21
     },
     {
-      "cohort_id": "Cohort_B_BD_Wheat_Blast_GWAS_QTL",
-      "name": "Bangladesh wheat blast resistance GWAS & QTL mapping",
+      "cohort_id": "Cohort_B_BD_Rice_Submergence_Drought_Heat",
+      "name": "Bangladeshi rice submergence, flooded/AWD, drought, heat & cold QTL/GWAS",
       "database": "OpenAlex",
-      "query": "title_and_abstract.search:(\"Bangladesh\" OR \"Bangladeshi\") AND (\"wheat blast\") AND (\"GWAS\" OR \"QTL\" OR \"association mapping\"),is_oa:true,type:article,publication_year:2018-2026",
-      "hit_count": 6
+      "query": "title_and_abstract.search:(\"Bangladesh\" OR \"Bangladeshi\" OR \"BRRI\") AND (\"rice\" OR \"Oryza sativa\") AND (\"submergence\" OR \"drought\" OR \"heat\" OR \"cold\" OR \"flooding\") AND (\"GWAS\" OR \"QTL\"),is_oa:true,type:article,publication_year:2018-2026",
+      "hit_count": 15
     },
     {
-      "cohort_id": "Cohort_C_BD_Jute_Genomics",
-      "name": "Bangladesh Corchorus / jute genomics, GWAS, QTL & salinity",
+      "cohort_id": "Cohort_C_BD_Rice_Disease_Yield_GWAS",
+      "name": "Bangladeshi rice disease resistance, arsenic & yield GWAS",
       "database": "OpenAlex",
-      "query": "title_and_abstract.search:(\"Corchorus\" OR \"jute\") AND (\"GWAS\" OR \"QTL\" OR \"salinity\" OR \"transcriptome\") AND (\"Bangladesh\" OR \"olitorius\" OR \"capsularis\"),is_oa:true,type:article,publication_year:2018-2026",
-      "hit_count": 43
+      "query": "title_and_abstract.search:(\"Bangladesh\" OR \"Bangladeshi\" OR \"BRRI\") AND (\"rice\" OR \"Oryza sativa\") AND (\"GWAS\" OR \"genome-wide association\") AND (\"blast\" OR \"blight\" OR \"yield\" OR \"grain\" OR \"arsenic\"),is_oa:true,type:article,publication_year:2018-2026",
+      "hit_count": 10
+    },
+    {
+      "cohort_id": "Cohort_D_BD_Wheat_Blast_Disease_GWAS",
+      "name": "Bangladesh wheat blast & spot blotch resistance GWAS & QTL mapping",
+      "database": "OpenAlex",
+      "query": "title_and_abstract.search:(\"Bangladesh\" OR \"Bangladeshi\" OR \"Jashore\" OR \"BARI\") AND (\"wheat\" OR \"Triticum aestivum\") AND (\"GWAS\" OR \"QTL\" OR \"genome-wide association\") AND (\"blast\" OR \"heat\" OR \"drought\" OR \"salinity\" OR \"spot blotch\"),is_oa:true,type:article,publication_year:2018-2026",
+      "hit_count": 14
+    },
+    {
+      "cohort_id": "Cohort_E_BD_Jute_Pulses_Genomics",
+      "name": "Bangladesh Corchorus/jute & pulse genomics, GWAS & QTL",
+      "database": "OpenAlex",
+      "query": "title_and_abstract.search:(\"Bangladesh\" OR \"Bangladeshi\" OR \"Corchorus\") AND (\"jute\" OR \"lentil\" OR \"mungbean\" OR \"mustard\" OR \"potato\") AND (\"GWAS\" OR \"QTL\" OR \"genome-wide association\"),is_oa:true,type:article,publication_year:2018-2026",
+      "hit_count": 12
     }
   ],
   "sources": [
@@ -39,7 +55,7 @@
       "permissive_license": true,
       "cohort_ids": ["Cohort_A_BD_Rice_Salinity_QTL_GWAS"],
       "decision": "include",
-      "reason": "Primary QTL mapping study of the Bangladeshi coastal rice landrace Capsule under salinity stress; CC BY 4.0 with full text & supplements."
+      "reason": "Primary QTL mapping study of the Bangladeshi coastal rice landrace Capsule under salinity stress; CC BY 4.0."
     },
     {
       "paper_id": "PMC9569374",
@@ -67,9 +83,129 @@
       "url": "https://doi.org/10.1038/s41598-020-72735-8",
       "license": "CC BY 4.0",
       "permissive_license": true,
-      "cohort_ids": ["Cohort_B_BD_Wheat_Blast_GWAS_QTL"],
+      "cohort_ids": ["Cohort_D_BD_Wheat_Blast_Disease_GWAS"],
       "decision": "include",
-      "reason": "Primary GWAS for wheat blast resistance with Jashore, Bangladesh field evaluations; CC BY 4.0."
+      "reason": "Primary GWAS for wheat blast resistance with Jashore, Bangladesh field evaluations and IWGSC RefSeq v1.0 physical bp coordinates; CC BY 4.0."
+    },
+    {
+      "paper_id": "PMC8570475",
+      "pmcid": "PMC8570475",
+      "pmid": null,
+      "doi": "10.1371/journal.pone.0259456",
+      "title": "Novel QTLs for salinity tolerance revealed by genome-wide association studies of biomass, chlorophyll and tissue ion content in 176 rice landraces from Bangladesh",
+      "pub_year": 2021,
+      "journal": "PLoS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0259456",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_A_BD_Rice_Salinity_QTL_GWAS", "Cohort_C_BD_Rice_Disease_Yield_GWAS"],
+      "decision": "include",
+      "reason": "176 Bangladeshi rice landraces (Univ. of Dhaka); 313 gene-mapped IRGSP-1.0 SNPs across all 12 rice chromosomes with exact RAP-DB gene IDs; CC BY 4.0."
+    },
+    {
+      "paper_id": "PMC6646650",
+      "pmcid": "PMC6646650",
+      "pmid": null,
+      "doi": "10.1186/s12284-019-0307-9",
+      "title": "Genetic loci regulating arsenic content in rice grains when grown flooded or under alternative wetting and drying irrigation",
+      "pub_year": 2019,
+      "journal": "Rice",
+      "url": "https://doi.org/10.1186/s12284-019-0307-9",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_B_BD_Rice_Submergence_Drought_Heat", "Cohort_C_BD_Rice_Disease_Yield_GWAS"],
+      "decision": "include",
+      "reason": "Bengal and Assam Aus Panel (Mymensingh, Bangladesh); 74 peak GWAS loci across 11 rice chromosomes under continuously flooded (CF) and AWD irrigation with exact IRGSP-1.0 bp coordinates; CC BY 4.0."
+    },
+    {
+      "paper_id": "PMC7841440",
+      "pmcid": "PMC7841440",
+      "pmid": null,
+      "doi": "10.3389/fgene.2020.613217",
+      "title": "New QTLs for Spot Blotch Disease Resistance in Wheat (Triticum aestivum L.) Using Genome-Wide Association Mapping",
+      "pub_year": 2021,
+      "journal": "Frontiers in Genetics",
+      "url": "https://doi.org/10.3389/fgene.2020.613217",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_D_BD_Wheat_Blast_Disease_GWAS"],
+      "decision": "include",
+      "reason": "South Asian spring wheat spot blotch GWAS including BARI Jamalpur, Bangladesh (Env3); 44 multi-chromosome SNP records with exact IWGSC RefSeq v1.0 bp coordinates and nearest TraesCS gene IDs; CC BY 4.0."
+    },
+    {
+      "paper_id": "PMC13258015",
+      "pmcid": "PMC13258015",
+      "pmid": null,
+      "doi": "10.1371/journal.pone.0349201",
+      "title": "Field screening and genetic mapping of wheat blast resistance for a panel of common wheat from Bangladesh",
+      "pub_year": 2026,
+      "journal": "PLoS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0349201",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_D_BD_Wheat_Blast_Disease_GWAS"],
+      "decision": "include",
+      "reason": "432 Bangladesh common wheat genotypes screened in Jashore, Bangladesh and Bolivia; 45 multi-chromosome Qwb.cim wheat blast QTLs across A/B/D subgenomes with exact RefSeq v2.1 bp and allelic effect sizes; CC BY 4.0."
+    },
+    {
+      "paper_id": "PMC9569796",
+      "pmcid": "PMC9569796",
+      "pmid": null,
+      "doi": "10.3390/ijms231911376",
+      "title": "Mapping QTLs for Reproductive Stage Salinity Tolerance in Rice Using a Cross between Hasawi and BRRI dhan28",
+      "pub_year": 2022,
+      "journal": "International Journal of Molecular Sciences",
+      "url": "https://doi.org/10.3390/ijms231911376",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_A_BD_Rice_Salinity_QTL_GWAS"],
+      "decision": "include",
+      "reason": "Reproductive-stage salinity QTL mapping of Bangladeshi mega-variety BRRI dhan28 x Hasawi; 40 QTLs across 11 rice chromosomes with flanking physical markers, LOD, and PVE; CC BY 4.0."
+    },
+    {
+      "paper_id": "PMC7644878",
+      "pmcid": "PMC7644878",
+      "pmid": null,
+      "doi": "10.3389/fpls.2020.576479",
+      "title": "Genome-Wide Association Mapping for Salt Tolerance of Rice Seedlings Grown in Hydroponic and Soil Systems Using the Bengal and Assam Aus Panel",
+      "pub_year": 2020,
+      "journal": "Frontiers in Plant Science",
+      "url": "https://doi.org/10.3389/fpls.2020.576479",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_A_BD_Rice_Salinity_QTL_GWAS"],
+      "decision": "include",
+      "reason": "Bengal and Assam Aus Panel (300 cultivars) screened under hydroponic and soil salinity; 94 trait-locus peak SNP associations across 11 rice chromosomes on IRGSP-1.0; CC BY 4.0."
+    },
+    {
+      "paper_id": "PMC6129953",
+      "pmcid": "PMC6129953",
+      "pmid": null,
+      "doi": "10.3389/fpls.2018.01223",
+      "title": "Genome Wide Association Mapping of Grain and Straw Biomass Traits in the Rice Bengal and Assam Aus Panel (BAAP)",
+      "pub_year": 2018,
+      "journal": "Frontiers in Plant Science",
+      "url": "https://doi.org/10.3389/fpls.2018.01223",
+      "license": "CC BY 4.0",
+      "permissive_license": true,
+      "cohort_ids": ["Cohort_B_BD_Rice_Submergence_Drought_Heat", "Cohort_C_BD_Rice_Disease_Yield_GWAS"],
+      "decision": "include",
+      "reason": "Bengal and Assam Aus Panel (298 cultivars) field GWAS for grain yield and flowering time in Mymensingh and Madhupur, Bangladesh under AWD and CF on IRGSP-1.0; CC BY 4.0."
+    },
+    {
+      "paper_id": "PMC11182691",
+      "pmcid": "PMC11182691",
+      "pmid": null,
+      "doi": "10.1002/pld3.593",
+      "title": "Genome wide association studies on seven yield-related traits of 183 rice varieties in Bangladesh",
+      "pub_year": 2024,
+      "journal": "Plant Direct",
+      "url": "https://doi.org/10.1002/pld3.593",
+      "license": "CC BY-NC-ND 4.0",
+      "permissive_license": false,
+      "cohort_ids": ["Cohort_C_BD_Rice_Disease_Yield_GWAS"],
+      "decision": "exclude",
+      "reason": "Excluded due to restrictive CC BY-NC-ND license (non-permissive for open derivative BioFM benchmark redistribution)."
     },
     {
       "paper_id": "10.1002/csc2.20418",
@@ -87,21 +223,6 @@
       "reason": "Editorial/special-issue overview without primary Bangladesh QTL/GWAS mapping tables."
     },
     {
-      "paper_id": "PMC9569796",
-      "pmcid": "PMC9569796",
-      "pmid": null,
-      "doi": "10.3390/ijms231911376",
-      "title": "Mapping QTLs for Reproductive Stage Salinity Tolerance in Rice Using a Cross between Hasawi and BRRI dhan28",
-      "pub_year": 2022,
-      "journal": "International Journal of Molecular Sciences",
-      "url": "https://doi.org/10.3390/ijms231911376",
-      "license": "CC BY 4.0",
-      "permissive_license": true,
-      "cohort_ids": ["Cohort_A_BD_Rice_Salinity_QTL_GWAS"],
-      "decision": "exclude",
-      "reason": "Strong candidate deferred to Wave 2 (50–150 paper scaling sprint); Pilot 2 caps at 3 primary papers for interactive provenance verification."
-    },
-    {
       "paper_id": "PMC8541789",
       "pmcid": "PMC8541789",
       "pmid": null,
@@ -112,9 +233,9 @@
       "url": "https://doi.org/10.1111/pbi.13652",
       "license": "CC BY 4.0",
       "permissive_license": true,
-      "cohort_ids": ["Cohort_C_BD_Jute_Genomics"],
+      "cohort_ids": ["Cohort_E_BD_Jute_Pulses_Genomics"],
       "decision": "exclude",
-      "reason": "Reference genome assembly resource (essential for downstream cross-species synteny mapping in Phase 4, not a stress QTL/GWAS association paper)."
+      "reason": "Reference genome assembly resource rather than a primary stress QTL/GWAS association table."
     }
   ]
 }
